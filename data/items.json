@@ -1,5 +1,2292 @@
 [
  {
+  "id": "6f66fdaedb44",
+  "brand": "리쥬란",
+  "channel": "공식몰",
+  "source_name": "리쥬란 국내 공식몰",
+  "page_url": "https://www.rejuran.co.kr/",
+  "image_src": "https://www.rejuran.co.kr/HTML/styleM/images/main/popup_app_mobile.png",
+  "collected_at": "2026-11-29",
+  "hash": "a0b69ea490c8c880",
+  "image": "images/6f66fdaedb44.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "리쥬란",
+   "product": "리쥬란 정품인증 / 멤버십 앱",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "리쥬란 정품인증, 이제 앱으로 만나요",
+    "sub": "인증부터 적립, 피부 케어까지 한 곳에서",
+    "cta": "2026. 12. 07 OPEN"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "좌측에 브랜드 로고·오픈일·메인 카피를 세로로 배치하고, 우측에 스마트폰 목업을 크게 띄워 정품인증 화면과 제품 이미지를 노출하는 구성",
+   "tone": [
+    "프리미엄",
+    "모던",
+    "신뢰감"
+   ],
+   "target": "리쥬란 제품을 구매했거나 정품 여부를 확인하고 싶은 기존 고객 및 멤버십 혜택을 원하는 재구매 고객",
+   "why_it_hooks": "어두운 청록 배경과 밝은 민트 포인트 컬러가 대비를 이루어 시선을 끌고, 스마트폰 화면 속 '총 3개 제품이 인증되었어요'와 '+20P' 뱃지가 정품인증과 적립 혜택을 한눈에 전달합니다.",
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 42
+    },
+    {
+     "hex": "#0D3231",
+     "pct": 26
+    },
+    {
+     "hex": "#F7F9F8",
+     "pct": 20
+    },
+    {
+     "hex": "#91AEAD",
+     "pct": 10
+    },
+    {
+     "hex": "#FFFEFF",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "앱 출시 및 약관 시행일 변경 안내",
+  "link_url": "",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "디바이스"
+ },
+ {
+  "id": "c1af7a768f76",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=2428&cate_no=501",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=2428&cate_no=501",
+  "collected_at": "2026-11-29",
+  "hash": "65cc363716968b2f",
+  "image": "images/c1af7a768f76.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 부스터 진동클렌저 헤드 (에이지알 부스터 진동클렌저)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "한교동 에디션 헤어핀·파우치 증정 및 블프 한정 특가",
+    "secondary": [
+     "할인율 강조",
+     "한정·마감",
+     "사은품",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "한정판 한교동 에디션 구매 시 헤어핀 2p 증정",
+    "sub": "부스터 진동클렌저 한교동 에디션 기존 회원가 158,000원 → 블프 행사가 148,000원, 최종 혜택가 134,000원",
+    "cta": "최종 혜택가 확인 / 구매 시 증정 받기"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 상세 상품 페이지 시작부에 한정 에디션과 증정 혜택을 크게 배치하고, 이후 에디션별 카드(제품 이미지 + 증정품 + 가격 박스)를 세로로 반복 나열하며 최종 혜택가를 빨간색 대형 숫자로 강조하는 구조.",
+   "tone": [
+    "트렌디·캐릭터 콜라보",
+    "블랙프라이데이 긴급성",
+    "프리미엄 클리닉"
+   ],
+   "target": "모공·피지 관리와 홈케어 기기에 관심 있으며, 한정판 굿즈와 할인 혜택에 반응하는 20~30대 여성 소비자",
+   "why_it_hooks": "산리오 캐릭터 한정 에디션과 빨간색 할인 배너가 결합되어 '지금 아니면 못 산다'는 긴급성을 만듭니다. 큰 할인 숫자와 사은품 조합이 첫 화면에서 혜택을 한눈에 전달합니다.",
+   "pdp": "{\"first_screen_hook\": \"블랙프라이데이 특가 배너와 '한교동 에디션 구매 시 헤어핀 2p 증정' 헤드라인이 파란 배경 위에 크게 떠서 한정 혜택을 즉시 전달합니다.\", \"sections\": [{\"name\": \"상단 프로모션 배너 및 에디션 헤드라인\", \"role\": \"공감 후킹·한정 혜택 제시\", \"copy\": \"인기 에이지알 ~50% 빅 세일 / ~76% 블랙프라이데이 / 한정판 한교동 에디션 구매 시 헤어핀 2p 증정\", \"share\": 8}, {\"name\": \"한교동 에디션 PDRN 젤패드 구매 카드\", \"role\": \"구매 결정 유도\", \"copy\": \"PDRN 콜라겐 겔 패드 한교동 에디션 / 회원특가 17,500원 / 한교동 PVC 파우치 증정\", \"share\": 7}, {\"name\": \"한교동 에디션 무드 컷\", \"role\": \"감성 브랜딩\", \"copy\": \"(글자 없음) 해변 모래 위 한교동 캐릭터 제품 연출\", \"share\": 4}, {\"name\": \"유통기한·리뉴얼 안내\", \"role\": \"신뢰 확보(고지)\", \"copy\": \"사은품 딥 비타C 앰플 유통기한 2026.11.14 / 제품 용기 리뉴얼 안내\", \"share\": 4}, {\"name\": \"수분크림·제로모공패드 할인 구성\", \"role\": \"추가 구매 유도\", \"copy\": \"PDRN 수분크림 회원가 18,500원~19,900원 / 제로 모공 패드 1개·2개 구성 특가 및 약국 입점·클리닉 입점 배지\", \"share\": 10}, {\"name\": \"블프 1+1 및 기획 특가 모음\", \"role\": \"가격 비교·긴급성\", \"copy\": \"글루타치온 앰플 1+1 블프 혜택가 19,900원 / PDRN 부스터 젤 1+1 15,000원 / 50% 배지\", \"share\": 6}, {\"name\": \"부스터 진동클렌저 한교동 에디션 혜택 카드\", \"role\": \"가격 근거·구매 결정\", \"copy\": \"주말 한정 혜택 -10,000원 / 카카오페이 4천원 혜택 / 최종 혜택가 134,000원\", \"share\": 7}, {\"name\": \"헬로키티·VVIP·여배우 PICK 등 에디션 카드 모음\", \"role\": \"선택지 확대·가격 앵커\", \"copy\": \"부스터 글로우 헬로키티 에디션 최종 235,000원 / VVIP 클리닉 6종 181,300원 / 여배우 PICK 3종 757,000원\", \"share\": 12}, {\"name\": \"V라인 얼굴형기기·홈케어 초음파 기기 카드\", \"role\": \"제품 대안 제시\", \"copy\": \"브이롤러 최종 혜택가 144,000원 / 부스터글로우 최종 혜택가 318,000원 / 타임특가 쿠폰\", \"share\": 8}, {\"name\": \"사용 주의 및 정품 안내\", \"role\": \"신뢰·고지\", \"copy\": \"분사 원활하지 않을 경우 토출구 30초 세척 / 메디큐브 공식 판매처 안내 / 비공식 판매처 주의\", \"share\": 4}, {\"name\": \"제품 구성 확인 안내\", \"role\": \"오구매 방지\", \"copy\": \"반드시 확인하세요! 클렌저 헤드는 단독 사용 불가, 부스트프로 미니플러스와 세트 구성 / 구모델 비호환\", \"share\": 5}, {\"name\": \"제품 소개 및 기술 설명\", \"role\": \"제품 이해·기술 근거\", \"copy\": \"경험해본적 없는 기술의 만남. 부스터프로 미니 플러스 + 부스터 진동 클렌저 / EMS 전극 · 초미세모 브러시 설명\", \"share\": 6}, {\"name\": \"문제 제기\", \"role\": \"공감 후킹·문제 정의\", \"copy\": \"손으로 피부 겉만 씻어내는 세안. 제대로 비워지지 않은 모공은 피지를 반복하고 트러블을 키웁니다.\", \"share\": 6}, {\"name\": \"해결책 및 비포애프터 암시\", \"role\": \"해결책 제시(일부 이미지 노출)\", \"copy\": \"모공 사진 클로즈업 이미지 하단 노출(본문 설명 추가 페이지 예상)\", \"share\": 3}]",
+   "proofs": {
+    "임상 시험": false,
+    "성분 설명": false,
+    "비포애프터": false,
+    "리뷰 캡처": false,
+    "수상·랭킹": false,
+    "전문가 추천": false,
+    "인증 마크": true,
+    "모델·셀럽": false
+   },
+   "palette": [
+    {
+     "hex": "#62A7E5",
+     "pct": 27
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 21
+    },
+    {
+     "hex": "#803C47",
+     "pct": 21
+    },
+    {
+     "hex": "#D2D7E1",
+     "pct": 17
+    },
+    {
+     "hex": "#FCF1F3",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "[메디큐브 부스터 진동클렌저 헤드] 8중 초미세모 모공 딥클렌징 & 피지 케어 브러시",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=2428&cate_no=501",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "cefa04937fcf",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=596&utm_source=onsite&utm_medium=categorybanner&utm_campaign=on_ban&utm_term=on_ban__1120%EB%B9%84%ED%83%80%EB%AF%B8%EC%8A%A4%ED%8A%B8(cb)_1_jyl&utm_content=jyl",
+  "image_src": "https://anua.kr/product/detail.html?product_no=596&utm_source=onsite&utm_medium=categorybanner&utm_campaign=on_ban&utm_term=on_ban__1120%EB%B9%84%ED%83%80%EB%AF%B8%EC%8A%A4%ED%8A%B8(cb)_1_jyl&utm_content=jyl",
+  "collected_at": "2026-11-29",
+  "hash": "ee79f6e6b499e6ec",
+  "image": "images/cefa04937fcf.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "비타 C 캡슐 브라이트닝 미스트 30mL",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "성분·효능",
+     "신제품",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "신상특가",
+    "sub": "VITA C + GLUTATHIONE / VITA C GLUTATHIONE BRIGHTENING CAPSULE MIST",
+    "cta": "COUPON 10,000원 / COUPON 3,000원"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "제품을 좌측 중앙에 배치하고, 우측 상단 '신상특가' 배지와 쿠폰 금액(10,000원·3,000원)을 세로로 나열해 혜택을 강조함. 배경은 노란 그라데이션과 캡슐 오브제로 성분 이미지를 연결함.",
+   "tone": [
+    "상큼함",
+    "맑은 광채",
+    "프레시"
+   ],
+   "target": "밝은 피부톤과 칙칙함 개선을 원하는 20~30대 여성 스킨케어 소비자",
+   "why_it_hooks": "대비가 강한 노란색 배경과 투명 캡슐 질감이 한눈에 들어오고, 주황색 쿠폰 배지가 금액 혜택을 즉시 전달해 클릭을 유도합니다.",
+   "pdp": {
+    "first_screen_hook": "노란 캡슐이 가득 찬 제품병과 주황색 '신상특가' 배지 및 쿠폰 금액이 동시에 보여 신제품 혜택을 즉시 인지시킨다.",
+    "sections": [
+     {
+      "name": "첫 화면 제품·혜택 훅",
+      "role": "공감 후킹",
+      "copy": "신상특가 / VITA C + GLUTATHIONE / COUPON 10,000원 · 3,000원",
+      "share": 12
+     },
+     {
+      "name": "제품 디테일 컷",
+      "role": "제품 이해",
+      "copy": "VITA C GLUTATHIONE BRIGHTENING CAPSULE MIST",
+      "share": 14
+     },
+     {
+      "name": "미스트 분사 연출",
+      "role": "사용감 전달",
+      "copy": "미스트가 퍼지는 장면으로 가볍고 촉촉한 사용감을 시각화",
+      "share": 12
+     },
+     {
+      "name": "모델 사용 컷",
+      "role": "해결책 제시",
+      "copy": "모델 얼굴에 빛나는 그리드 이펙트로 광채 효과를 연출",
+      "share": 14
+     },
+     {
+      "name": "제품 라인업 컷",
+      "role": "근거·신뢰",
+      "copy": "다수 제품을 나란히 배치해 용량과 디자인을 보여줌",
+      "share": 10
+     },
+     {
+      "name": "텍스처 클로즈업",
+      "role": "성분 근거",
+      "copy": "캡슐이 쏟아지는 텍스처 연출로 제형의 존재감 강조",
+      "share": 14
+     },
+     {
+      "name": "재노출 혜택·구매 결정",
+      "role": "행동 유도",
+      "copy": "신상특가 / COUPON 10,000원 · 3,000원",
+      "share": 14
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F7E873",
+     "pct": 28
+    },
+    {
+     "hex": "#FEFBB3",
+     "pct": 20
+    },
+    {
+     "hex": "#FEF57B",
+     "pct": 20
+    },
+    {
+     "hex": "#FCFCE2",
+     "pct": 16
+    },
+    {
+     "hex": "#D4AE47",
+     "pct": 16
+    }
+   ]
+  },
+  "page_title": "한국어 쇼핑몰 | 비타 C 캡슐 브라이트닝 미스트 30mL",
+  "height_px": 6294,
+  "link_url": "https://anua.kr/product/detail.html?product_no=596&utm_source=onsite&utm_medium=categorybanner&utm_campaign=on_ban&utm_term=on_ban__1120%EB%B9%84%ED%83%80%EB%AF%B8%EC%8A%A4%ED%8A%B8(cb)_1_jyl&utm_content=jyl",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f2c8bcd4c777",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=383&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=383&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "collected_at": "2026-11-29",
+  "hash": "cce8f8f8fce2ecf0",
+  "image": "images/f2c8bcd4c777.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 밸런스풀 시카 포어 컨트롤 팩 클렌저",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "임상·인증",
+     "사용 후 만족도 100%",
+     "공감 후킹(피지·각질 트러블 고민)"
+    ]
+   },
+   "copy": {
+    "main": "피지부터 각질까지 시원하고 말끔하게!",
+    "sub": "모공 속 피지, 각질 쏙쏙 부드럽고 말끔한 쉬벗 클렌징",
+    "cta": "사용 후 만족도 100%"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 고민을 말풍선 대화체로 나열해 공감을 유도하고, 중반에 제품 용기와 시카 성분·임상 수치를 큰 그래픽으로 배치한 뒤, 하단에 사용감과 만족도를 정리하는 세로 스크롤 구조.",
+   "tone": [
+    "청량함",
+    "친근한 공감",
+    "임상 신뢰"
+   ],
+   "target": "모공 피지와 각질 트러블이 반복되면서도 예민해 세안 후 건조함을 걱정하는 20~30대 여성 소비자",
+   "why_it_hooks": "상단 말풍선의 구체적인 고민 문장이 독자 자신의 이야기처럼 읽혀 스크롤을 멈추게 합니다. 초록 톤의 시원한 비주얼과 '쏙쏙', '말끔' 같은 감각적 키워드가 제형과 사용감을 즉시 떠올리게 합니다.",
+   "pdp": {
+    "first_screen_hook": "피지·각질 고민을 말풍선 대화체로 던진 뒤 '모공 속까지 촘촘한 클렌징'이라는 질문으로 이어 호기심을 자극합니다.",
+    "sections": [
+     {
+      "name": "고민 공감 말풍선",
+      "role": "공감 후킹",
+      "copy": "오돌토돌한 피지를 제대로 흡착해 줄 제품이 필요해요! / 세안 후에도 건조함 없이 촉촉하고 싶어요 / 피부 위 각질 때문에 트러블이 올라오는게 고민이에요 / 피부가 예민한데, 저자극 클렌징 제품이 있을까요?",
+      "share": 8
+     },
+     {
+      "name": "제품 소개 타이틀",
+      "role": "해결책 제시",
+      "copy": "모공 속까지 촘촘한 클렌징을 원한다면? / 모공 속 피지, 각질 쏙쏙 부드럽고 말끔한 쉬벗 클렌징 / 밸런스풀 시카 포어 컨트롤 팩 클렌저",
+      "share": 7
+     },
+     {
+      "name": "제형·성분 개요",
+      "role": "성분 설명",
+      "copy": "레드캡슐로 모공 속 피지까지 말끔하게! #시카쉬벗팩폼 / 5D 복합시카+LHA+스쿠알란, 모공 속 피지 케어, 트랜스포밍 쉬벗 제형",
+      "share": 8
+     },
+     {
+      "name": "피지·각질 원인 설명",
+      "role": "근거",
+      "copy": "반복되는 피부 트러블에 왜 피지/각질 관리가 필요할까요? 피지 분비량이 늘어나 모공을 막고 각질이 두꺼워져 트러블이 올라오기 쉬운 피부가 됩니다.",
+      "share": 7
+     },
+     {
+      "name": "임상 수치 비포애프터",
+      "role": "근거",
+      "copy": "모공 속 노폐물 개선(90.35%), 피부결 개선(20.57%) / 개인차 있음 / 시험 기관 및 기간 표기",
+      "share": 10
+     },
+     {
+      "name": "특허 원료 설명",
+      "role": "근거",
+      "copy": "5-Different Cica, 예민한 피부에도 편안하게 / 토리든 특허 원료 T-Percent Calming Complex 특허 제10-2167786호",
+      "share": 9
+     },
+     {
+      "name": "포인트 2 클렌징 기전",
+      "role": "성분 설명",
+      "copy": "모공 속 트러블 원인 피지, 유분, 각질에 효과적인 약알칼리성 클렌징 모공 청소",
+      "share": 5
+     },
+     {
+      "name": "포인트 3 쿨링 제형",
+      "role": "근거",
+      "copy": "청량 쿨 쉬벗 제형으로 외부 자극, 트러블 진정 / 열 오른 피부 쿨링 케어 피부 열감 완화 -7.84℃ / 트러블·피지·노폐물 모공 케어",
+      "share": 9
+     },
+     {
+      "name": "복합 기능 설명",
+      "role": "성분 설명",
+      "copy": "각질·피지 케어(LHA+박하가루) + 수분 케어(저분자 히알루론산+스쿠알란), 세안 후 건조하지 않도록 케어",
+      "share": 6
+     },
+     {
+      "name": "사용 후 만족도 및 안전성",
+      "role": "사회적 증거",
+      "copy": "사용 후 만족도 100% / 민감 피부 자극 테스트 완료로 안심하고 사용 가능",
+      "share": 6
+     },
+     {
+      "name": "텍스처와 사용법",
+      "role": "행동 유도",
+      "copy": "TEXTURE: 쉬벗처럼 시원한 롤링감으로 부드럽게 닿아 촘촘한 거품으로 매끈하게 마무리 / 팩 클렌저 1~2분 후 거품 내며 헹구기 / 폼 클렌저 사용법 안내",
+      "share": 8
+     },
+     {
+      "name": "라인 선택 가이드와 상품 정보",
+      "role": "구매 결정",
+      "copy": "피부타입·고민에 맞는 클렌징 선택 가이드(폼·젤·팩) / 제품 요약 정보, 성분, 용량 120g, 사용기한 12개월 이상",
+      "share": 7
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#ABD3AE",
+     "pct": 24
+    },
+    {
+     "hex": "#75AC7B",
+     "pct": 22
+    },
+    {
+     "hex": "#D2EACE",
+     "pct": 21
+    },
+    {
+     "hex": "#F0F6E8",
+     "pct": 19
+    },
+    {
+     "hex": "#FAFCF8",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 39761,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=383&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "9a5e659795fb",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2552&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2552&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "collected_at": "2026-11-29",
+  "hash": "f0f0c8e8f0d8f870",
+  "image": "images/9a5e659795fb.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 밸런스풀 시카 진정 세럼",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "인증·임상",
+    "secondary": [
+     "리뷰·랭킹",
+     "할인율 강조",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "찐으로 사용해 본 소비자 REAL 사용후기!",
+    "sub": "민감하고 속상한 피부 집중진정, 번들거리고 예민해지는 피부 고민 관리",
+    "cta": "프로모션 보러가기"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단 블프 빅세일 배너(UP TO~69%)로 할인 혜택을 먼저 노출한 뒤, 제품 3병을 기울여 배치한 히어로 컷 아래에 '찐으로 사용해 본 소비자 REAL 사용후기' 헤드카피를 크게 두고, 말풍선형 리뷰 카드를 세로로 나열하는 구조입니다.",
+   "tone": [
+    "청량·진정",
+    "신뢰·임상",
+    "미니멀 그린"
+   ],
+   "target": "민감성·복합성 피지 고민이 있어 저자극 진정 제품을 찾는 20~30대 여성 (남성 사용자도 일부 포함)",
+   "why_it_hooks": "상단 블프 할인 배너와 그린 톤의 제품 이미지가 대비를 이루며 시선을 모읍니다. 이어서 '찐 사용후기'라는 카피와 별점 말풍선이 실사용 신뢰감을 주어 스크롤을 멈추게 합니다.",
+   "pdp": {
+    "first_screen_hook": "블프 빅세일 UP TO~69%의 큰 할인 숫자와 제품 3병이 상단에 나란히 노출되어 혜택을 먼저 보게 한 뒤, 그린 톤 히어로 컷과 '찐으로 사용해 본 소비자 REAL 사용후기!' 헤드카피로 진정 제품의 신뢰를 강조합니다.",
+    "sections": [
+     {
+      "name": "할인 배너",
+      "role": "구매 동기 부여(혜택 노출)",
+      "copy": "블프 빅세일 UP TO~69% / 프로모션 보러가기",
+      "share": 6
+     },
+     {
+      "name": "히어로 및 리뷰 헤드",
+      "role": "공감 후킹·사회적 증거 도입",
+      "copy": "밸런스풀 시카 진정 세럼 / 찐으로 사용해 본 소비자 REAL 사용후기!",
+      "share": 8
+     },
+     {
+      "name": "소비자 리뷰 모음",
+      "role": "사회적 증거",
+      "copy": "피부가 예민해서 로션만 발라도 붉게 올라오는 타입인데 자극 없이 편하고 좋아요 / 따가움 없고 끈적임 없이 촉촉 / 붉은기가 많이 사라진 느낌 등",
+      "share": 22
+     },
+     {
+      "name": "민감 복합성 피지 고민 공감",
+      "role": "문제 제기(공감 후킹)",
+      "copy": "번들거리고 예민해지는 반복적인 피부 고민, 민감 복합성 피지 관리가 필요할 때! / 과도한 피지 분비, 두꺼운 피부 각질층, 모공 속 갇힌 피지",
+      "share": 8
+     },
+     {
+      "name": "임상 결과: 피지량 변화",
+      "role": "근거 제시",
+      "copy": "단 4주 사용으로 피지량 변화 18.7% 감소 (70.5→57.3) / 여드름 피부도 안심 사용 전/후",
+      "share": 9
+     },
+     {
+      "name": "제품 기술 소개",
+      "role": "해결책 제시(차별점)",
+      "copy": "민감하고 속상한 피부 집중진정, 밀착 진정 / 특허 원료 T-Percent Calming Complex 특허 제10-2167786호 / 모공보다 작은 진정 성분 T-TECA(평균 모공 1/10,000 사이즈)",
+      "share": 12
+     },
+     {
+      "name": "손상 피부 진정 임상",
+      "role": "근거 제시",
+      "copy": "쉽게 자극 받는 피부를 위해 손상 피부 진정 인체적용시험 완료 / 무도포 부위 대비 3배 개선 (6.73%→21.16%, 사용 2일 후)",
+      "share": 7
+     },
+     {
+      "name": "만족도 설문",
+      "role": "사회적 증거·신뢰 보강",
+      "copy": "사용 후 만족도 100% / 자극받은 피부 진정에 도움, 붉은기 완화 등 4문항 100%",
+      "share": 6
+     },
+     {
+      "name": "저자극 성분 및 사용법",
+      "role": "차별점 보강·사용 안내",
+      "copy": "과도한 유분 NO, 저자극 케어 / 클린&비건 처방 / TIP & USE 골고루 펴 바르고 톡톡 두드려 흡수, 필요 시 레이어링",
+      "share": 6
+     },
+     {
+      "name": "라인업 및 마무리",
+      "role": "구매 결정·브랜드 마무리",
+      "copy": "밸런스풀 시카 진정 크림(수분 진정 케어)과 세럼(진정 집중 케어) 함께 사용 제안 / YOUR SKIN IS OUR PLANET / Torriden",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": true,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFCF4",
+     "pct": 23
+    },
+    {
+     "hex": "#D4E2CC",
+     "pct": 23
+    },
+    {
+     "hex": "#F0F8E5",
+     "pct": 21
+    },
+    {
+     "hex": "#3B4F5F",
+     "pct": 20
+    },
+    {
+     "hex": "#FAFAF9",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 40000,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2552&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b788461dd1b9",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2554&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2554&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "collected_at": "2026-11-29",
+  "hash": "45f4f1c8e07ad060",
+  "image": "images/b788461dd1b9.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 셀메이징 비타 씨 브라이트닝 앰플",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "비포애프터",
+     "할인율 강조"
+    ]
+   },
+   "copy": {
+    "main": "잡티흔적.모공.톤 3중 브라이트닝!",
+    "sub": "자극은 줄이고, 효능은 더한 처음 만나는 뚝뚝한 비타민! 5D 리포좀 비타민 콤플렉스",
+    "cta": "프로모션 보러가기"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 블프 빅세일 배너 후 긴 세로 상세페이지로, 말풍선식 공감 문구에 이어 제품컷과 임상 수치 카드가 번갈아 배치되고, 제품 중앙 배치 컷 아래 큰 헤드라인 카피를 배치함",
+   "tone": [
+    "신뢰·임상",
+    "따뜻한 오렌지 무드",
+    "친근한 공감"
+   ],
+   "target": "잡티·모공·칙칙한 피부톤이 고민이지만 고함량 비타민 제품의 자극이 걱정되는 20~40대 여성",
+   "why_it_hooks": "블랙프라이데이 할인 배너로 구매 동기를 먼저 주고, 오렌지 톤과 말풍선 공감 문구로 피부 고민을 바로 건드립니다. 임상 수치(모공 면적 -46.05% 등)가 구체적이어서 설득력이 큽니다.",
+   "pdp": {
+    "first_screen_hook": "블프 빅세일 UP TO~69% 할인 문구와 제품 3종을 네이비 배경에 크게 배치해 할인 혜택으로 시선을 먼저 잡습니다.",
+    "sections": [
+     {
+      "name": "할인 배너",
+      "role": "구매 동기 제시",
+      "copy": "블프 빅세일 UP TO~69% / 프로모션 보러가기",
+      "share": 5
+     },
+     {
+      "name": "공감 후킹",
+      "role": "공감 후킹",
+      "copy": "점점 신경 쓰이고 진해지는 잡티흔적부터 모공까지 맑고 매끈한 피부를 원한다면? / 잡티 흔적, 피부결 모공, 고함량 비타민 자극 걱정",
+      "share": 15
+     },
+     {
+      "name": "제품 소개 및 콘셉트",
+      "role": "해결책 제시",
+      "copy": "3중 브라이트닝 케어! #근본토닝앰플 / 자극은 줄이고 효능은 더한 처음 만나는 뚝뚝한 비타민!",
+      "share": 8
+     },
+     {
+      "name": "성분 근거·임상 표기",
+      "role": "근거",
+      "copy": "5D 리포좀 비타민 / 순수 비타민 + 유도체 / 겉·속 잡티흔적 개선, 모공 브라이트닝 (인체적용시험 완료)",
+      "share": 7
+     },
+     {
+      "name": "체크포인트",
+      "role": "대상 확인",
+      "copy": "CHECK POINT! 피부 잡티 흔적이 신경 쓰이기 시작할 때 / 피부 결, 모공까지 매끈하게 밝히고 싶을 때 / 끈적임, 자극 없는 비타민 제품이 필요할 때 / 칙칙한, 붉은 피부 톤 개선이 필요한 분",
+      "share": 7
+     },
+     {
+      "name": "고객 고민 공감 및 안정성",
+      "role": "공감 후킹",
+      "copy": "나는 비타민이 안 맞는 것 같아 / 효과(순수 비타민 C+미백 성분)와 안정성(비타민 유도체+리포좀 공법)이 만나는 5D 리포좀 비타민",
+      "share": 6
+     },
+     {
+      "name": "제품 비주얼·구성",
+      "role": "제품 노출",
+      "copy": "Torriden CELLMAZING Brightening Ampoule / 잡티흔적.모공.톤 3중 브라이트닝! / 5D 리포좀 비타민 콤플렉스",
+      "share": 6
+     },
+     {
+      "name": "작동 원리",
+      "role": "근거",
+      "copy": "5D 비타민C 성분을 마이크로캡슐(리포좀)에 담아 흡수까지 효과적으로!",
+      "share": 5
+     },
+     {
+      "name": "모공 임상 비포애프터",
+      "role": "사회적 증거·근거",
+      "copy": "모공 수 -31.71% / 모공 면적 -46.05% / 모공 볼륨 -48.94% / 모공 깊이 -20.00% / 피부결 +34.26% (사용 2주 후, 20명, 일시적 효과)",
+      "share": 10
+     },
+     {
+      "name": "3중 피부 톤 고민",
+      "role": "문제 재환기",
+      "copy": "여기저기 균일하지 않고 얼룩덜룩했던 3중 피부 톤 고민까지! (어두운톤, 붉은톤, 노란톤)",
+      "share": 4
+     },
+     {
+      "name": "사용감 만족도",
+      "role": "사회적 증거",
+      "copy": "사용감 만족도 100% / 눈에 띄던 기미가 줄어든 느낌 100% / 울긋불긋 잡티 개선 100% / 거칠었던 결 매끄러워진 느낌 100% / 도드라져 보이던 모공 줄어든 느낌 100%",
+      "share": 7
+     },
+     {
+      "name": "안전성 시험",
+      "role": "근거",
+      "copy": "민감 피부 자극 인체적용시험 완료 / 안심하고 바르실 수 있습니다",
+      "share": 4
+     },
+     {
+      "name": "텍스처·사용법",
+      "role": "사용 장벽 해소",
+      "copy": "끈적이고 답답한 비타민 앰플은 NO! 수분감 가득 워터리 제형 / 세안 후 토너 다음 단계, 얼굴 전체에 톡톡 흡수",
+      "share": 5
+     },
+     {
+      "name": "지속가능성·스펙·구매 유도",
+      "role": "구매 결정",
+      "copy": "POSITIVE TO OUR PLANET (FSC 승인 재활용 지류, PCR 소재) / 용량 30ml, 기능성 미백·주름개선 2중 기능성 화장품 / 소비자상담실 1600-3584",
+      "share": 6
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#E7B88C",
+     "pct": 30
+    },
+    {
+     "hex": "#FAE4CB",
+     "pct": 23
+    },
+    {
+     "hex": "#56484A",
+     "pct": 17
+    },
+    {
+     "hex": "#FFFBF4",
+     "pct": 17
+    },
+    {
+     "hex": "#FDFBF3",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 40000,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2554&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5173671636dc",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2556&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2556&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "collected_at": "2026-11-29",
+  "hash": "d0f8e8e8e879f0fc",
+  "image": "images/5173671636dc.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 클렌징 오일 (저분자 히알루론산 클렌징 오일)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "성분·효능",
+     "인증·임상",
+     "공감 후킹"
+    ]
+   },
+   "copy": {
+    "main": "블프 빅세일 UP TO~69%",
+    "sub": "모공 속 촉촉 말끔 세정! 깊은 모공 속 피지는 쏙쏙, 촉촉한 수분감만 남기는",
+    "cta": "프로모션 보러가기 ▶"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 블프 할인율 헤드라인과 제품 3종을 배치하고, 중단부는 말풍선 형태의 고객 불만 문장을 세로로 나열한 뒤 하단에 해결책 헤드라인을 크게 배치한다. 상세페이지 본문은 공감→해결→근거→구매 순으로 이어지며, 제품 컷과 수치 그래프가 교차한다.",
+   "tone": [
+    "청량함",
+    "신뢰·임상 중심",
+    "깔끔한 미니멀"
+   ],
+   "target": "모공 속 피지와 메이크업 잔여감이 고민이지만 자극은 피하고 싶은 민감·복합성 피부 사용자",
+   "why_it_hooks": "상단의 'UP TO~69%' 할인 숫자가 가장 큰 글자로 노출되고, 말풍선 형태의 소비자 불만 문장이 \"내 얘기다\"라는 공감을 만들어 스크롤을 멈추게 합니다. 파란 톤의 청량한 배경과 제품 3종이 함께 시선을 모읍니다.",
+   "pdp": {
+    "first_screen_hook": "블프 빅세일 UP TO~69%라는 큰 할인 숫자와 파란 배경 위 제품 3종이 한 화면에 들어와 즉시 구매 혜택을 인지시킨다.",
+    "sections": [
+     {
+      "name": "프로모션 헤더",
+      "role": "할인 후킹",
+      "copy": "블프 빅세일 UP TO~69% / 프로모션 보러가기",
+      "share": 6
+     },
+     {
+      "name": "고객 불만 공감",
+      "role": "공감 후킹",
+      "copy": "무겁고 미끈거리는 잔여감이 부담스러워요! / 꽉 찬 모공 속 피지를 깔끔 촉촉하게 녹이고 싶어요 / 세정력이 강한 제품은 자극적이에요! / 가벼운데 피지 케어나 세정력이 아쉬워요",
+      "share": 10
+     },
+     {
+      "name": "문제 제기 및 콘셉트 선언",
+      "role": "문제 제기",
+      "copy": "가볍지만 모공 속까지 강력한 세정을 원한다면? / 깊은 모공 속 피지는 쏙쏙! 촉촉한 수분감만 남기는 모공 속촉 말끔 세정!",
+      "share": 6
+     },
+     {
+      "name": "제품 소개 및 핵심 성분",
+      "role": "해결책 제시",
+      "copy": "#모공속촉촉 클렌징 오일 / 8D 복합 히알루론산 · 썬+메이크업+모공 3중 딥 클렌징 · 모공 속 피지 케어",
+      "share": 8
+     },
+     {
+      "name": "저분자 오일 원리",
+      "role": "성분·효능 근거",
+      "copy": "더 작아진 저분자 오일이 사이사이 녹아 들어 모공 속까지 깨끗하게! / 8가지 고·중·저분자 히알루론산이 세안 후에도 당김 없는 촉촉함을 선사",
+      "share": 10
+     },
+     {
+      "name": "세정력 임상 결과",
+      "role": "임상 근거",
+      "copy": "선크림+워터프루프 메이크업 세정 99% / 모공 속 노폐물 세정 99% / 모공 면적 개선 29.25% (27.79→19.66)",
+      "share": 12
+     },
+     {
+      "name": "수분 충전 임상 결과",
+      "role": "임상 근거",
+      "copy": "딥 클렌징 후에도 건조함 없이 수분만 남기는 촉촉한 클렌징 / 수분 충전 +92.60% (6.63→12.77)",
+      "share": 10
+     },
+     {
+      "name": "제형·사용감 시연",
+      "role": "사용감 증명",
+      "copy": "피지·노폐물 순식간에 녹이는 가볍고 빠른 급속유화! / 촉촉한 워터 제형이 물에 닿자마자 쉽게 유화",
+      "share": 10
+     },
+     {
+      "name": "텍스처 및 사용법",
+      "role": "사용 가이드",
+      "copy": "TEXTURE: 부드럽고 촉촉한 롤링감 / TIP & USE: Daily 촉촉 밀착 클렌징, Special 과잉 피지 멜팅 클렌징",
+      "share": 9
+     },
+     {
+      "name": "브랜드 철학",
+      "role": "브랜드 신뢰",
+      "copy": "토리든의 POSITIVE TO OUR PLANET / FSC 승인 100% 재활용 지류, 수분리 라벨 / YOUR SKIN IS OUR PLANET",
+      "share": 6
+     },
+     {
+      "name": "상품 정보 및 주의사항",
+      "role": "구매 전 고지",
+      "copy": "전성분, 제조사·판매사, 사용 시 주의사항, 소비자상담실 1600-3584, 품질보증기준",
+      "share": 5
+     },
+     {
+      "name": "제품 재소개 및 마무리",
+      "role": "행동 유도",
+      "copy": "DIVE IN CLEANSING FOAM: 모공을 말끔하게 씻어내고 촉촉함만 남기는 약산성 수분 클렌징 / #수분버블폼 #수분만클렌징",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#EEF7FE",
+     "pct": 26
+    },
+    {
+     "hex": "#C0DFF1",
+     "pct": 24
+    },
+    {
+     "hex": "#E5F4FF",
+     "pct": 20
+    },
+    {
+     "hex": "#334A6A",
+     "pct": 20
+    },
+    {
+     "hex": "#F7FCFE",
+     "pct": 10
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 40000,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2556&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "4a7f9f41a25a",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=51",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=51",
+  "collected_at": "2026-11-29",
+  "hash": "7f2f62c8b198ecf4",
+  "image": "images/4a7f9f41a25a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "오일 컨트롤 라이트 선크림 (지성·복합성 피부용, SPF50+ PA++++, 40ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "OIL CONTROL LIGHT SUNSCREEN",
+    "sub": "FOR COMBINATION / OILY SKIN · Anti Sebum P · Niacinamide · 4-terpineol · SPF50+ PA++++",
+    "cta": "포토후기 ₩1,000 / ₩2,000 (텍스트 후기 ₩500 등 후기 리워드 안내)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 선크림 질감 클로즈업으로 시선을 잡고, 자외선 차단 원리 도식으로 기능을 설명한 뒤, 모델 사용컷과 제품 단독컷을 거쳐 하단에서 후기 리워드 안내로 마무리하는 세로 긴 구조.",
+   "tone": [
+    "클린·미니멀",
+    "산뜻함",
+    "전문적 신뢰감"
+   ],
+   "target": "번들거림과 밀림이 고민인 지성·복합성 피부 사용자로, 가볍고 산뜻한 선크림을 찾는 20~30대 여성",
+   "why_it_hooks": "흰색 제형 질감이 화면 전체를 채워 가볍고 산뜻한 사용감을 직관적으로 전달하며, 자외선 차단 원리 도식이 기능을 한눈에 이해시킵니다. 밝고 여백이 많은 화이트 톤이 피부 고민 제품의 청결함을 강조합니다.",
+   "pdp": {
+    "first_screen_hook": "흰색 선크림 질감이 번지듯 펼쳐진 대형 클로즈업으로 제형의 가벼움과 산뜻함을 즉시 보여줍니다.",
+    "sections": [
+     {
+      "name": "제형 질감 클로즈업",
+      "role": "공감 후킹",
+      "copy": "(글자 없음) 흰색 선크림 질감 컷",
+      "share": 15
+     },
+     {
+      "name": "기능 원리 도식",
+      "role": "해결책 제시",
+      "copy": "혼합 자외선 차단제 — 자외선 반사·소열 원리 설명",
+      "share": 12
+     },
+     {
+      "name": "사용 장면 모델컷",
+      "role": "사용 장면 제시",
+      "copy": "(글자 없음) 모델이 뺨에 선크림을 바르는 장면",
+      "share": 13
+     },
+     {
+      "name": "제품 소개 컷",
+      "role": "제품 신뢰 형성",
+      "copy": "OIL CONTROL LIGHT SUNSCREEN / FOR COMBINATION / OILY SKIN / Anti Sebum P · Niacinamide · 4-terpineol / SPF50+ SPF/PA++++",
+      "share": 25
+     },
+     {
+      "name": "제품 디테일 컷",
+      "role": "제품 신뢰 형성",
+      "copy": "celimax 로고 및 용기 디테일 (글자 없음)",
+      "share": 10
+     },
+     {
+      "name": "무드 콜라주",
+      "role": "브랜드 세계관",
+      "copy": "oil control / sunscreen 태그 콜라주, 제형·용기 연출",
+      "share": 12
+     },
+     {
+      "name": "후기 리워드 안내",
+      "role": "사회적 증거·행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. / ₩500 텍스트후기(100자 이상) / ₩1,000 포토후기(100자 이상+사진 1장) / ₩2,000 포토후기(200자 이상+사진 1장)",
+      "share": 13
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 34
+    },
+    {
+     "hex": "#EAEAEA",
+     "pct": 25
+    },
+    {
+     "hex": "#E8E8E7",
+     "pct": 24
+    },
+    {
+     "hex": "#F4F5F6",
+     "pct": 10
+    },
+    {
+     "hex": "#86766F",
+     "pct": 5
+    }
+   ]
+  },
+  "page_title": "오일 컨트롤 선크림 40ml",
+  "height_px": 5779,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=51",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "ff858e1cb8a3",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=47",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=47",
+  "collected_at": "2026-11-29",
+  "hash": "326d862b6ddc3394",
+  "image": "images/ff858e1cb8a3.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "프레시 클렌징 오일 150ml (DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상·효과 수치 (모공 부피 4주 사용 후 변화 없음 수치 제시 및 설문 만족도 97%)",
+    "secondary": [
+     "리뷰·랭킹 (올리브영 등 랭킹, 2020 화해 뷰티 어워드)",
+     "성분·효능 (호호바씨오일, 블랙헤드 케어)",
+     "리뷰 보상 (포토 후기 적립 안내)"
+    ]
+   },
+   "copy": {
+    "main": "DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL",
+    "sub": "COMPLETELY REMOVES MAKEUP. PERFECTLY FRESH. DEEPLY CLEANSES BLACKHEAD. 호호바 씨드 오일",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다 (텍스트 후기 500원 / 포토 후기 1,000원 / 2,000원)"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 보라색 제품컷을 중앙 배치하고, 이어서 물결 질감 이미지, 제품 3면 나열, 설문·랭킹 캡처, 임상 그래프와 before/after, 피부 단면 일러스트, 모델 사진과 리뷰 보상 안내 순으로 세로 나열된 구조.",
+   "tone": [
+    "청량",
+    "깨끗함",
+    "임상 신뢰"
+   ],
+   "target": "모공·블랙헤드 고민이 있고 클렌징 오일 사용 후 땀구멍 관리를 원하는 20~30대 여성",
+   "why_it_hooks": "연보라 투명 용기와 맑은 오일 물결 이미지가 깔끔한 첫인상을 주고, 설문 만족도 97%와 임상 수치가 구매 전 신뢰를 빠르게 확보합니다.",
+   "pdp": {
+    "first_screen_hook": "연보라 투명 펌프 제품을 흰 배경 중앙에 크게 보여주어 제품 정체성과 깔끔한 이미지를 먼저 각인시킵니다.",
+    "sections": [
+     {
+      "name": "제품 등장",
+      "role": "제품 소개",
+      "copy": "DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL",
+      "share": 8
+     },
+     {
+      "name": "제형 연출",
+      "role": "감각 전달",
+      "copy": "맑은 오일 물결 이미지 (텍스트 없음)",
+      "share": 7
+     },
+     {
+      "name": "제품 다각도 나열",
+      "role": "제품 확신",
+      "copy": "제품명 반복 노출 (텍스트 없음)",
+      "share": 8
+     },
+     {
+      "name": "설문 만족도",
+      "role": "사회적 증거",
+      "copy": "2019 NOVEMBER 설문단 293인 제품 만족도 97% (트렌드 설문, 2주 무료 체험 후 응답)",
+      "share": 9
+     },
+     {
+      "name": "랭킹·수상 캡처",
+      "role": "사회적 증거",
+      "copy": "평점 4.08 (794), 클렌징 오일 15위, 2020 화해 뷰티 어워드 수상",
+      "share": 9
+     },
+     {
+      "name": "임상 수치",
+      "role": "근거 제시",
+      "copy": "평균 모공 부피 0.00147 mm, 시험 제품 사용 전후 수치 비교 (4주 사용 후)",
+      "share": 11
+     },
+     {
+      "name": "비포애프터",
+      "role": "효과 증명",
+      "copy": "before / after 모공 이미지 비교 (점선 원 표시)",
+      "share": 9
+     },
+     {
+      "name": "작용 원리 설명",
+      "role": "성분·원리 설명",
+      "copy": "피부 단면 도식 (피지·노폐물 제거 개념, 텍스트 없음)",
+      "share": 9
+     },
+     {
+      "name": "사용 장면",
+      "role": "라이프스타일 공감",
+      "copy": "수건을 얼굴에 대고 있는 모델 컷 (텍스트 없음)",
+      "share": 7
+     },
+     {
+      "name": "리뷰 보상 안내",
+      "role": "행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트 후기 ₩500 / 포토 후기 ₩1,000 / 포토 후기(200자 이상) ₩2,000",
+      "share": 13
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F9FAFF",
+     "pct": 43
+    },
+    {
+     "hex": "#E6E6E7",
+     "pct": 38
+    },
+    {
+     "hex": "#A09EA3",
+     "pct": 12
+    },
+    {
+     "hex": "#F1F2F4",
+     "pct": 6
+    },
+    {
+     "hex": "#FCFDFE",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "프레시 클렌징 오일 150ml",
+  "height_px": 9436,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=47",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6dab6db40eac",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=48",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=48",
+  "collected_at": "2026-11-29",
+  "hash": "7290ccc851bc6232",
+  "image": "images/6dab6db40eac.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "셀리맥스 더마 네이처 릴리프 마데시카 pH 밸런싱 폼 클렌징 (150ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "DERMA NATURE RELIEF MADECICA pH BALANCING FOAM CLEANSING",
+    "sub": "SENSITIVE SKIN 마데카소사이드 & 센텔라아시아티카 / 피부 장벽을 지키며 딥 클렌징 (텍스트 일부 흐림)",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. (후기 적립금 ₩500 / ₩1,000 / ₩2,000)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단 중앙에 흰색 튜브 제품을 크게 배치하고, 하단으로 거품 텍스처 클로즈업, 모델 세안 컷, 제품 연출컷, pH 밸런스 차트, 후기 적립 안내 순으로 세로 나열한 구조",
+   "tone": [
+    "청결·순함",
+    "맑고 깨끗함",
+    "약산성 케어"
+   ],
+   "target": "민감하거나 건조함을 느끼는 피부를 위해 자극 없이 깨끗하게 세안하고 싶은 20~40대 여성",
+   "why_it_hooks": "흰 배경과 보라색 포인트 컬러로 깔끔하고 순한 인상을 주며, 거품 텍스처 클로즈업이 제형의 부드러움을 즉각 전달합니다. 제품명 속 마데카소사이드·센텔라 성분 키워드가 민감 피부 고민과 바로 연결됩니다.</p>\n<parameter name=\"pdp\">{\"first_screen_hook\": \"흰 배경 위 보라색 로고와 제품명이 돋보이는 튜브 제품컷과 '마데카소사이드 & 센텔라' 성분 키워드로 민감 피부 케어 제품임을 바로 인지시킨다.\", \"sections\": [{\"name\": \"제품 히어로\", \"role\": \"제품 노출\", \"copy\": \"celimax / DERMA NATURE RELIEF MADECICA pH BALANCING FOAM CLEANSING\", \"share\": 12}, {\"name\": \"텍스처 클로즈업\", \"role\": \"감각 전달\", \"copy\": \"(글자 없음) 풍성한 거품과 크림 텍스처 클로즈업\", \"share\": 10}, {\"name\": \"모델 세안 컷\", \"role\": \"공감 후킹·라이프스타일\", \"copy\": \"(글자 없음) 눈을 감고 수건에 얼굴을 기대는 모델\", \"share\": 9}, {\"name\": \"제품 연출·구성\", \"role\": \"제품 신뢰 강화\", \"copy\": \"패키지 박스와 튜브 2종 구성 연출\", \"share\": 10}, {\"name\": \"사용 연출\", \"role\": \"사용법·제형 증명\", \"copy\": \"튜브에서 흘러내리는 거품 연출\", \"share\": 12}, {\"name\": \"세안 후 케어\", \"role\": \"사용 장면\", \"copy\": \"(글자 없음) 수건으로 얼굴을 닦는 모습\", \"share\": 8}, {\"name\": \"pH 밸런스 근거\", \"role\": \"근거 제시\", \"copy\": \"ph 4.2~6 약산성존 / 마데시카 약산성 폼 클렌징 (pH 차트: 산성~알카리성 구간 중 건강한 피부 영역 강조)\", \"share\": 17}, {\"name\": \"후기 적립 안내\", \"role\": \"사회적 증거·행동 유도\", \"copy\": \"솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 ₩500 / 포토후기 ₩1,000 / 포토후기(200자) ₩2,000\", \"share\": 22}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": true}}",
+   "palette": [
+    {
+     "hex": "#E8E8E9",
+     "pct": 42
+    },
+    {
+     "hex": "#F9FAFF",
+     "pct": 40
+    },
+    {
+     "hex": "#F1F1F3",
+     "pct": 9
+    },
+    {
+     "hex": "#ABABAB",
+     "pct": 8
+    },
+    {
+     "hex": "#FCFCFD",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "마데시카 폼 클렌징 150ml",
+  "height_px": 7771,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=48",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "82a84f36eeed",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202607/16b6453619536fced0fc21bdeace667e.png",
+  "collected_at": "2026-11-29",
+  "hash": "000013003b3b3b1f",
+  "image": "images/82a84f36eeed.jpg",
+  "analysis": null,
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=723",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "ecfe475fff9f"
+ },
+ {
+  "id": "ecfe475fff9f",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=723",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=723",
+  "collected_at": "2026-11-29",
+  "hash": "7cb1997c1f1bf4b3",
+  "image": "images/ecfe475fff9f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 비타 나이아신아마이드 아이패치 (30쌍)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "다크서클 & 기미 눈가 집중 케어",
+    "secondary": [
+     "비타 나이아신아마이드 성분",
+     "컨실러로도 안 가려지는 눈 밑 고민",
+     "블랙프라이데이 프로모션",
+     "1위 랭킹",
+     "모델 사용컷"
+    ]
+   },
+   "copy": {
+    "main": "다크서클 & 기미 눈가 집중 케어",
+    "sub": "바이오던스 시그니처 멀티 비타 믹스 노하우로! / 컨실러로도 가려지지 않는 눈 밑 다크서클 & 기미 고민 / 가리는 사이, 더 짙어져요 / 지금 관리하지 않으면 더 짙어지는 다크서클과 속기미",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 노란 제품 통을 크게 배치하고, 패치의 젤 질감과 모델 사용컷을 번갈아 보여주며, 중간에 3가지 고민 아이콘과 텍스트로 문제를 제시한 뒤 하단에 해결 메시지를 배치",
+   "tone": [
+    "화사하고 발랄함",
+    "깨끗하고 프리미엄한 무드",
+    "친근한 공감형"
+   ],
+   "target": "눈 밑 다크서클과 기미로 고민하는 20~40대 여성 소비자",
+   "why_it_hooks": "비타민 컬러의 선명한 노란색 제품 통과 촉촉한 젤 패치의 질감이 시선을 빠르게 끌며, '컨실러로도 안 가려진다'는 구체적 고민 문구가 공감을 유발합니다.",
+   "pdp": {
+    "first_screen_hook": "노란 젤 패치 질감과 제품 통이 어우러진 비주얼로 시선을 잡고, 하단의 '다크서클 & 기미 눈가 집중 케어' 헤드카피로 문제를 바로 제시합니다.",
+    "sections": [
+     {
+      "name": "오프닝 제품 비주얼",
+      "role": "제품 노출",
+      "copy": "Biodance Vita Niacinamide Eye Patches",
+      "share": 12
+     },
+     {
+      "name": "브랜드 라인업 및 프로모션 배너",
+      "role": "브랜드 신뢰·프로모션",
+      "copy": "블랙프라이데이 티켓, 1위 배지, 라인업 제품 노출",
+      "share": 10
+     },
+     {
+      "name": "메인 헤드카피",
+      "role": "공감 후킹",
+      "copy": "바이오던스 시그니처 멀티 비타 믹스 노하우로! 다크서클 & 기미 눈가 집중 케어",
+      "share": 6
+     },
+     {
+      "name": "고민 제시 및 설명",
+      "role": "문제 제기",
+      "copy": "컨실러로도 가려지지 않는 눈 밑 다크서클 & 기미 고민 (01 눈 밑 다크서클, 02 겉 기미, 03 속 기미)",
+      "share": 12
+     },
+     {
+      "name": "방치 경고",
+      "role": "긴박감 조성",
+      "copy": "가리는 사이, 더 짙어져요. 지금 관리하지 않으면 더 짙어지는 다크서클과 속기미",
+      "share": 8
+     },
+     {
+      "name": "제품 상세 정보",
+      "role": "제품 설명",
+      "copy": "바이오던스 비타 나이아신아마이드 아이패치 제품명 노출",
+      "share": 8
+     },
+     {
+      "name": "사용 장면 모델컷",
+      "role": "사용 경험 제시",
+      "copy": "패치를 눈 밑에 붙인 모델 사용컷",
+      "share": 22
+     },
+     {
+      "name": "제형 및 텍스처 클로즈업",
+      "role": "제품 신뢰·감각 전달",
+      "copy": "젤 패치 질감과 에센스 흐름 클로즈업",
+      "share": 14
+     },
+     {
+      "name": "마무리 제품 노출",
+      "role": "행동 유도",
+      "copy": "제품 통 단독 노출",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F9DF96",
+     "pct": 29
+    },
+    {
+     "hex": "#FCEBAE",
+     "pct": 23
+    },
+    {
+     "hex": "#C49E55",
+     "pct": 17
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 16
+    },
+    {
+     "hex": "#F6F3DE",
+     "pct": 15
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 11074,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=723",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "82a84f36eeed"
+ },
+ {
+  "id": "c6c86005c7b3",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=662",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=662",
+  "collected_at": "2026-11-29",
+  "hash": "0fbc870f9cd6c660",
+  "image": "images/c6c86005c7b3.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 콜라겐 펩타이드 아이패치 (30쌍)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "리뷰·랭킹",
+     "임상·인증",
+     "비포애프터"
+    ]
+   },
+   "copy": {
+    "main": "No.1 콜라겐 & 하이드로겔 비법을 그대로 담은 주름 탄력 리프팅 케어",
+    "sub": "눈가 주름 탄력 고민, 243Da 저분자 콜라겐으로 이미 생긴 눈가 주름부터 콜라겐 생성까지 케어!",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 누끼와 모델 사진 중심으로 시선을 잡고, 중단부에 헤드카피와 비포애프터 3단 고민 원형컷을 배치한 뒤, 하단에 임상·만족도 수치 그래프와 성분 설명을 세로로 쌓는 구조",
+   "tone": [
+    "핑크·청순",
+    "프리미엄 뷰티",
+    "임상 신뢰"
+   ],
+   "target": "눈가 주름과 탄력 저하가 고민인 20~50대 여성",
+   "why_it_hooks": "파스텔 핑크 톤의 제품과 투명한 하이드로겔 패치 질감이 강렬한 색감 대비를 만들고, 'No.1'과 임상 수치가 신뢰를 빠르게 줍니다.",
+   "pdp": {
+    "first_screen_hook": "핑크 톤 제품 누끼와 투명 하이드로겔 패치를 큰 화면에 배치해 질감과 제품 존재감을 동시에 보여줍니다.",
+    "sections": [
+     {
+      "name": "제품 인트로 이미지",
+      "role": "브랜드 무드 형성",
+      "copy": "Biodance / Collagen Peptide Eye Patches",
+      "share": 8
+     },
+     {
+      "name": "제품 질감 클로즈업",
+      "role": "제형 신뢰 형성",
+      "copy": "투명 하이드로겔 패치 디테일",
+      "share": 7
+     },
+     {
+      "name": "메인 헤드카피",
+      "role": "핵심 가치 제시",
+      "copy": "No.1 콜라겐 & 하이드로겔 비법을 그대로 담은 주름 탄력 리프팅 케어",
+      "share": 6
+     },
+     {
+      "name": "눈가 고민 공감",
+      "role": "공감 후킹",
+      "copy": "깊게 자리잡은 눈가 주름 / 꺼지고 푹 패인 눈가 / 불룩하게 튀어나온 눈밑",
+      "share": 10
+     },
+     {
+      "name": "성분 해결책",
+      "role": "해결책 제시",
+      "copy": "모공보다 작은 243Da 저분자 콜라겐으로 이미 생긴 눈가 주름부터 콜라겐 생성까지 케어",
+      "share": 12
+     },
+     {
+      "name": "모델 사용 장면",
+      "role": "사용감 연상",
+      "copy": "눈밑에 패치를 붙인 모델 컷",
+      "share": 10
+     },
+     {
+      "name": "임상 근거",
+      "role": "근거",
+      "copy": "세포 내 콜라겐 생성 효능평가 in-vitro 시험결과 / P&K피부임상센터",
+      "share": 8
+     },
+     {
+      "name": "실사용 만족도",
+      "role": "사회적 증거",
+      "copy": "눈가 주름과 탄력이 개선된 느낌 100% 외 5개 항목, 22명 대상 평가",
+      "share": 12
+     },
+     {
+      "name": "핵심 특장점 정리",
+      "role": "구매 근거 정리",
+      "copy": "243Da 초저분자 콜라겐 / 10중 펩타이드 / 눈가 탄력 10.538% 개선 / 눈밑 처진 부위 14.262% 개선 / 숨쉬는 하이드로겔",
+      "share": 12
+     },
+     {
+      "name": "제품 집합 연출",
+      "role": "구매 욕구 자극",
+      "copy": "패치가 담긴 제품 통컷",
+      "share": 6
+     },
+     {
+      "name": "브랜드 라인업·프로모션",
+      "role": "행동 유도",
+      "copy": "1위 뱃지, 블랙프라이데이 티켓 배너 등 라인업 노출",
+      "share": 9
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 52
+    },
+    {
+     "hex": "#F0C7BE",
+     "pct": 33
+    },
+    {
+     "hex": "#B88280",
+     "pct": 11
+    },
+    {
+     "hex": "#020000",
+     "pct": 4
+    },
+    {
+     "hex": "#000001",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 14377,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=662",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "8e817294fb41",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=699",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=699",
+  "collected_at": "2026-11-29",
+  "hash": "272727e49c3c3cfa",
+  "image": "images/8e817294fb41.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 리저너레이팅 캐비어 PDRN 리얼 딥 마스크 (16매) 및 바이오 콜라겐 리얼 딥 마스크 시리즈",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "인증·임상",
+    "secondary": [
+     "리뷰·랭킹",
+     "성분·효능",
+     "모델·셀럽",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "Biodance / REJUVENATING CAVIAR PDRN REAL DEEP MASK",
+    "sub": "2024 남성기 hwahae awards 호불호 우수 1위 / 16매",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 좌측에 화해 어워즈 1위 배지, 중앙에 보라색 캐비어 PDRN 마스크 패키지와 투명 마스크 시트를 겹쳐 배치하고, 우하단에 16매 빨간 원형 배지를 둔 구성. 이후 캐비어 스푼 연출, 핑크 바이오 콜라겐 패키지 적층, 마스크 시트 클로즈업, 모델 사용컷 순으로 이어짐.",
+   "tone": [
+    "청량한 뷰티",
+    "미니멀",
+    "프리미엄"
+   ],
+   "target": "수분·탄력 케어에 관심 있고 시트마스크 구매를 고민하는 20~30대 여성 소비자",
+   "why_it_hooks": "화해 어워즈 1위 배지와 16매 원형 배지가 색상 대비로 강조되어 첫 화면에서 수상과 구성 정보를 즉시 전달합니다. 투명 마스크 시트와 캐비어 질감 연출이 프리미엄 이미지를 만듭니다.",
+   "pdp": {
+    "first_screen_hook": "좌상단 화해 어워즈 1위 배지와 우하단 16매 배지가 보라색 패키지 위에서 대비를 이루며 수상 이력과 구성량을 한눈에 알려줍니다.",
+    "sections": [
+     {
+      "name": "퍼스트 비주얼 (제품 + 수상 배지)",
+      "role": "후킹",
+      "copy": "Biodance / REJUVENATING CAVIAR PDRN REAL DEEP MASK / 2024 hwahae awards 1위 / 16매",
+      "share": 15
+     },
+     {
+      "name": "캐비어 질감 연출",
+      "role": "성분 이미지 연상",
+      "copy": "(글자 없음, 캐비어를 스푼에 담은 연출)",
+      "share": 10
+     },
+     {
+      "name": "바이오 콜라겐 라인업 제시",
+      "role": "제품 확장·구매 선택지",
+      "copy": "Biodance BIO COLLAGEN REAL DEEP MASK / NET WT. 4.79 oz (136 g)",
+      "share": 15
+     },
+     {
+      "name": "마스크 시트 질감 클로즈업",
+      "role": "제형 근거",
+      "copy": "(글자 없음, 투명하고 밀착력 있는 시트를 손으로 들어 보임)",
+      "share": 15
+     },
+     {
+      "name": "모델 사용 연출",
+      "role": "라이프스타일 공감·사용 이미지",
+      "copy": "Biodance FACIAL SHEET MASK / 핑크 패키지 (글자 일부 식별 어려움)",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 36
+    },
+    {
+     "hex": "#B29FD1",
+     "pct": 35
+    },
+    {
+     "hex": "#E1CFDF",
+     "pct": 21
+    },
+    {
+     "hex": "#8B6983",
+     "pct": 6
+    },
+    {
+     "hex": "#010002",
+     "pct": 2
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 5160,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=699",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "155bf269d84e"
+ },
+ {
+  "id": "3a70d9e16579",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=504",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=504",
+  "collected_at": "2026-11-29",
+  "hash": "0e1fdbf276a9ec64",
+  "image": "images/3a70d9e16579.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 포어 퍼펙팅 콜라겐 펩타이드 크림",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "선착순 매일 100명 비밀특가",
+    "secondary": [
+     "블랙프라이데이 티켓 증정 사은품",
+     "순위 1위 랭킹",
+     "검색해도 안 나오는 비공개 최저가",
+     "200시간 수분 충전 탄력 플럼핑",
+     "피부 윤기(광채) 164% 증가"
+    ]
+   },
+   "copy": {
+    "main": "고객님께만 알려드리는 역대급 할인! 선착순 매일 100명 비밀특가",
+    "sub": "검색해도 안 나오는 비공개 최저가 · 더 이상 가격 비교는 필요 없습니다",
+    "cta": "이 페이지를 벗어나면 다시 돌아올 수 없어요!"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 배너에서 제품과 사은품 연출을 나열한 뒤, 검은 배경 중앙에 '비밀특가' 문구를 최대 크기로 배치하고, 이후 낮/밤 분할 비교와 제품 클로즈업, 피부 비교 사진, 모델컷으로 세로 스크롤 전개",
+   "tone": [
+    "긴급·한정감",
+    "프리미엄 미니멀",
+    "청초한 핑크 뷰티"
+   ],
+   "target": "모공·탄력 저하와 메이크업 밀착력 고민이 있는 20~40대 여성 소비자",
+   "why_it_hooks": "'선착순 100명', '비밀특가', '이 페이지를 벗어나면 다시 돌아올 수 없어요'처럼 희소성과 이탈 불안을 자극하는 문구가 큰 글씨로 배치되어 있습니다. 여기에 블랙프라이데이 티켓, 사은품, 1위 표시 등 여러 혜택 이미지가 연달아 나와 구매 결정을 서두르게 합니다.",
+   "pdp": {
+    "first_screen_hook": "블랙프라이데이 티켓이 담긴 우체통과 '1위' 숫자 이미지로 혜택·랭킹을 먼저 던진 뒤 검은 배경의 '비밀특가' 문구로 긴급성을 강조합니다.",
+    "sections": [
+     {
+      "name": "프로모션 배너 및 사은품 안내",
+      "role": "혜택 후킹",
+      "copy": "블랙프라이데이 티켓, 순위 1위, 증정 사은품(씨 켈프 또는 세라놀 리얼 딥 마스크 1매)",
+      "share": 12
+     },
+     {
+      "name": "한정 특가 고지",
+      "role": "긴급성 유도",
+      "copy": "이 페이지를 벗어나면 다시 돌아올 수 없어요! / 선착순 매일 100명 비밀특가 / 검색해도 안 나오는 비공개 최저가",
+      "share": 10
+     },
+     {
+      "name": "유의사항",
+      "role": "법적 고지",
+      "copy": "ID당 구매수량 제한, 쿠폰 적용 제외 가능, 사전 안내 없이 종료 또는 변경 가능",
+      "share": 3
+     },
+     {
+      "name": "낮/밤 사용 제안",
+      "role": "루틴 제안",
+      "copy": "피부 컨디션에 맞춰 메이크업을 하는 낮과 휴식이 필요한 밤에는 크림을 다르게 추천드려요 (낮: 포어 퍼펙팅 콜라겐 펩타이드 크림 / 밤: 스킨 글로우 에센스 크림)",
+      "share": 10
+     },
+     {
+      "name": "제품 소개 헤드카피",
+      "role": "해결책 제시",
+      "copy": "탄력 코팅막으로 오랫동안 매끈하게 / 200시간 수분 충전 탄력 플럼핑 크림",
+      "share": 8
+     },
+     {
+      "name": "제품 디테일",
+      "role": "제품 신뢰",
+      "copy": "제품 클로즈업 및 패키지 컷",
+      "share": 7
+     },
+     {
+      "name": "고민 공감",
+      "role": "공감 후킹",
+      "copy": "화장 전 마지막 한 겹, 착붙 메이크업의 시작! / 파데 모공 부각이 점점 심해져요 / 점심부터 뜨기 시작해요 / 피부결이 거칠어요",
+      "share": 10
+     },
+     {
+      "name": "핵심 효능 제시",
+      "role": "해결책 제시",
+      "copy": "들뜸 없는 매끈한 메이크업의 핵심은 속부터 꽉 채운 탄력·수분막!",
+      "share": 5
+     },
+     {
+      "name": "임상 비교",
+      "role": "근거",
+      "copy": "탄력 저하형 피부 vs 탄력이 채워진 피부 (P&K 피부임상연구센터, 20~59세 여성 21명, 25.02.19~25.03.25)",
+      "share": 8
+     },
+     {
+      "name": "임상 수치",
+      "role": "근거",
+      "copy": "단 한 번만 사용해도 피부 윤기(광채) 164% 증가",
+      "share": 6
+     },
+     {
+      "name": "모델 사용감",
+      "role": "사회적 증거",
+      "copy": "모델 클로즈업 이미지 (광채 피부 연출)",
+      "share": 6
+     },
+     {
+      "name": "밀착력 강조",
+      "role": "구매 결정",
+      "copy": "메이크업 전 딱 3초만 투자하세요 / 볼륨 탄력이 도톰하게 감싸는 밀착력의 차이",
+      "share": 5
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#181412",
+     "pct": 34
+    },
+    {
+     "hex": "#F0EFEB",
+     "pct": 28
+    },
+    {
+     "hex": "#E9D397",
+     "pct": 19
+    },
+    {
+     "hex": "#6C5B35",
+     "pct": 11
+    },
+    {
+     "hex": "#F6ECD0",
+     "pct": 8
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 9196,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=504",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "753bdec9df09"
+ },
+ {
+  "id": "19630b5892c0",
+  "brand": "에스네이처",
+  "channel": "상세페이지",
+  "source_name": "에스네이처 국내 공식몰",
+  "page_url": "https://snature.co.kr/product/detail.html?product_no=229&cate_no=1&display_group=4",
+  "image_src": "https://snature.co.kr/product/detail.html?product_no=229&cate_no=1&display_group=4",
+  "collected_at": "2026-11-29",
+  "hash": "8ccca6a2f6d0c8e4",
+  "image": "images/19630b5892c0.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "에스네이처",
+   "product": "아쿠아 라이스 모공 쌀떡팩폼 120ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "노폐물 흡착세정 후 모공 타이트닝",
+    "secondary": [
+     "모공 노폐물 세정력 99.85%",
+     "스킨팩 to 클렌징폼 트랜스포밍 제형",
+     "화해 어워드 94관왕 수분천재"
+    ]
+   },
+   "copy": {
+    "main": "쫀-득! 쌀떡팩폼으로 노폐물 흡착세정 후 모공 타이트닝까지!",
+    "sub": "모공 노폐물 세정력 99.85% / 모공 개선 만족도 100% / 80만 번 치대어 더 쫀쫀한 쌀떡팩폼",
+    "cta": "How to Use 안내 및 제품 구매 유도(상세 CTA 문구 미확인)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 큰 헤드카피와 제품 튜브를 중앙 배치하고, 분홍 쫀득 제형과 흰 거품을 배경으로 깔아 텍스처를 강조. 하단 섹션부터 수치 그래프와 전후 비교 이미지로 전환.",
+   "tone": [
+    "청초한 핑크 무드",
+    "임상 신뢰감",
+    "쫀득·촉촉 감성"
+   ],
+   "target": "모공과 블랙헤드, 피지·노폐물 고민이 있으면서 클렌징 후 피부결 개선을 원하는 20~30대 여성",
+   "why_it_hooks": "분홍 쫀득 제형이 튜브에서 흘러나오는 시각 연출과 '99.85%', '100%' 같은 큰 수치 배지가 한눈에 효과를 전달합니다. 쌀떡 텍스처라는 독특한 비주얼도 시선을 붙잡습니다.",
+   "pdp": {
+    "first_screen_hook": "분홍 쫀득 팩이 흘러내리는 연출과 '노폐물 흡착세정 후 모공 타이트닝까지!' 헤드카피로 제형과 효능을 동시에 전달",
+    "sections": [
+     {
+      "name": "히어로·헤드카피",
+      "role": "공감 후킹",
+      "copy": "쫀-득! 쌀떡팩폼으로 노폐물 흡착세정 후 모공 타이트닝까지! / 모공 노폐물 세정력 99.85% / 모공 개선 만족도 100%",
+      "share": 12
+     },
+     {
+      "name": "기능 3대 포인트",
+      "role": "해결책 제시",
+      "copy": "모공 세정 +100%, 피지 흡착 +100%, 촉촉함 +100% / Texture 1 쫀득 흡착 팩폼 / Texture 2 크리미 폼 클렌저",
+      "share": 8
+     },
+     {
+      "name": "원료 소개",
+      "role": "성분 설명",
+      "copy": "쌀 X 0.000 / 80만 번 치대어 더욱 쫀쫀하게 / 비타민·미네랄 풍부한 쌀 에너지",
+      "share": 6
+     },
+     {
+      "name": "사용 전후 및 피부 변화",
+      "role": "비포애프터",
+      "copy": "모공 뽑아내고 타이트닝까지 / 모공결점 없는 쌀떡팩 클렌징 레시피 / 사용 전후 코 사진",
+      "share": 8
+     },
+     {
+      "name": "흡착 세정 수치 증명",
+      "role": "근거",
+      "copy": "노폐물 흡착, 모공 쫀쫀! 마일드 DEEP 클렌징 / 1. 단, 한 번에 흡착 세정 -99.85% / 모공 면적 -18.1%, 모공 깊이 -13.79%, 모공 탄력 개선, 모공 진료 -10.4%",
+      "share": 22
+     },
+     {
+      "name": "세안 후 피부결 수치",
+      "role": "근거",
+      "copy": "3. 세안 후 매끈결! 피부 각질 개선 -27.94% / 피부 결·요철 개선 -10.34%",
+      "share": 12
+     },
+     {
+      "name": "제형 및 제품 특징",
+      "role": "해결책 제시",
+      "copy": "스킨팩 to 클렌징폼 쫀-득! 흡착! 트랜스포밍 제형 / 약산성 안심 팩폼, 장벽은 지키고 노폐물만 쏙쏙 / 순한 식물유래 아미노산 계면활성제",
+      "share": 10
+     },
+     {
+      "name": "제품 라인업·인증",
+      "role": "인증 및 라인업",
+      "copy": "Vegan 인증, FSC 인증 지류, Soy ink / 라이스 클렌징 라인업 #모공타이트닝 #팩투폼클렌저 #쫀득쌀떡팩폼",
+      "share": 7
+     },
+     {
+      "name": "수상·사용법",
+      "role": "사회적 증거 및 행동 유도",
+      "copy": "화해 어워드 94관왕 #1등 #수분천재 #믿쓰네처 / How to Use Daily Cleanser·Pack Cleanser / 120ml 사용법과 사용기간 정보",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F1E2E3",
+     "pct": 29
+    },
+    {
+     "hex": "#FEFDFE",
+     "pct": 24
+    },
+    {
+     "hex": "#F8F6F7",
+     "pct": 18
+    },
+    {
+     "hex": "#D0AAAE",
+     "pct": 17
+    },
+    {
+     "hex": "#FCFDFD",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "S.NATURE | 아쿠아 라이스 모공 쌀떡팩폼 120ml",
+  "height_px": 30856,
+  "link_url": "https://snature.co.kr/product/detail.html?product_no=229&cate_no=1&display_group=4",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "9a9a528dbcff",
+  "brand": "에스네이처",
+  "channel": "상세페이지",
+  "source_name": "에스네이처 국내 공식몰",
+  "page_url": "https://snature.co.kr/product/detail.html?product_no=226&cate_no=1&display_group=4",
+  "image_src": "https://snature.co.kr/product/detail.html?product_no=226&cate_no=1&display_group=4",
+  "collected_at": "2026-11-29",
+  "hash": "d8c8377ff0c0c0f4",
+  "image": "images/9a9a528dbcff.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "에스네이처",
+   "product": "아쿠아 스쿠알란 립밤",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "리뷰·랭킹",
+     "모델·셀럽",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "24시간 속촉촉 입술천재립밤",
+    "sub": "스쿠알란 300,000ppm 압도적 진한 보습",
+    "cta": "입술이 건조할 때마다 수시로 사용"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 비주얼과 큰 헤드카피를 배치하고, 이후 문제 제기→해결 성분→임상 수치→사용법 순서로 카드형 섹션을 세로로 쌓는 구조",
+   "tone": [
+    "청량",
+    "신뢰",
+    "담백한 전문성"
+   ],
+   "target": "건조하고 각질·갈라짐이 잦아 매번 립밤을 바꿔 써온 20~30대 립 케어 고민 소비자 (남녀 모두)",
+   "why_it_hooks": "파란색 계열 배경과 물방울·올리브 비주얼로 '속촉촉' 이미지를 즉시 전달하고, 큰 숫자(300,000ppm, 100%)로 효능을 직관적으로 보여줍니다.",
+   "pdp": {
+    "first_screen_hook": "'AQUA SQUALANE LIP BALM'과 물방울·올리브 제품 컷, '속까지 촉촉한 수분천재'라는 카피로 보습 효능을 첫 화면에서 바로 제시합니다.",
+    "sections": [
+     {
+      "name": "퍼스트 비주얼·헤드카피",
+      "role": "제품 노출 후킹",
+      "copy": "속까지 촉촉한 수분천재 / '하나'를 써도 제대로 입술천재립밤",
+      "share": 8
+     },
+     {
+      "name": "문제 제기",
+      "role": "공감 후킹",
+      "copy": "매번 사는 립밤, 정말 충분하신가요? (건조, 끈적임, 각질, 민감 등 6가지 불편)",
+      "share": 7
+     },
+     {
+      "name": "효능 헤드라인",
+      "role": "해결책 제시",
+      "copy": "보습력의 급이 다른 24시간 속촉촉 입술천재립밤",
+      "share": 6
+     },
+     {
+      "name": "모델 사용 컷",
+      "role": "모델 신뢰",
+      "copy": "스쿠알란 300,000ppm + 입술 장벽 / 매끈 생기",
+      "share": 6
+     },
+     {
+      "name": "임상 결과",
+      "role": "근거",
+      "copy": "24시간 속보습 · 촉촉함·거칠기·경피수분손실량·사용감 만족도 100% (GSC안티에이징랩 19~60세 20명)",
+      "share": 12
+     },
+     {
+      "name": "성분 1: 스쿠알란",
+      "role": "성분 설명",
+      "copy": "건강한 올리브에서 0.2%만 얻을 수 있는 스쿠알란 300,000ppm 압도적 진한 보습",
+      "share": 10
+     },
+     {
+      "name": "성분 2: 세라마이드·콜레스테롤·지방산",
+      "role": "성분 설명",
+      "copy": "세콜지 천연보습인자로 집중보습&탄탄장벽 케어, 입술 각질·거칠기·수분장벽 개선 수치",
+      "share": 9
+     },
+     {
+      "name": "사용 시나리오",
+      "role": "행동 유도",
+      "copy": "SOS 긴급케어 매끈생기 탱글 화잘먹 립 효과 / 데일리·나이트·화장먹 케어 팁",
+      "share": 10
+     },
+     {
+      "name": "성분 3: 비타민 A,E·식물유래 오일",
+      "role": "근거",
+      "copy": "해바라기씨·호호바씨·토코페롤, 안전한 천연 식물유래 성분",
+      "share": 6
+     },
+     {
+      "name": "안전성·비건 인증",
+      "role": "신뢰 보증",
+      "copy": "12가지 최소 성분·향료무·색소무, 비건 인증, 민감 피부 저자극 테스트 완료",
+      "share": 6
+     },
+     {
+      "name": "사용법·브랜드 철학·인증",
+      "role": "구매 결정",
+      "copy": "How to use, Skin Likes Nature, 비건·FSC 인증, 용량·사용기간 정보",
+      "share": 5
+     },
+     {
+      "name": "브랜드 라인업 및 수상",
+      "role": "사회적 증거",
+      "copy": "화해 어워즈 94관왕 #1등 #수분천재, 아쿠아 스쿠알란 라인업 추천",
+      "share": 9
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F3F3F3",
+     "pct": 35
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 20
+    },
+    {
+     "hex": "#A29690",
+     "pct": 19
+    },
+    {
+     "hex": "#DEE2E4",
+     "pct": 15
+    },
+    {
+     "hex": "#FAFAF9",
+     "pct": 10
+    }
+   ]
+  },
+  "page_title": "에스네이처 공식 온라인 스토어",
+  "height_px": 24121,
+  "link_url": "https://snature.co.kr/product/detail.html?product_no=226&cate_no=1&display_group=4",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "e34d38b00eb0",
+  "brand": "웰라쥬",
+  "channel": "상세페이지",
+  "source_name": "웰라쥬 국내 공식몰",
+  "page_url": "https://wellage.co.kr/product/detail.html?product_no=1583",
+  "image_src": "https://wellage.co.kr/product/detail.html?product_no=1583",
+  "collected_at": "2026-11-29",
+  "hash": "3901ed4da0f2b6f4",
+  "image": "images/e34d38b00eb0.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "웰라쥬",
+   "product": "하이퍼 펩타이드 보툴리들 앰플 50ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상·성분 기반 모공 탄력 케어",
+    "secondary": [
+     "첫 구매 특가 9,900원·5만원 쿠폰팩",
+     "보툴리들 150만샷 독보적 연구",
+     "특허 펩타이드 성분 (보툴리눔 유래)",
+     "2주 만에 모공 수·부피·면적 수치 개선",
+     "민감성 피부 24시간 첩포 저자극 인증"
+    ]
+   },
+   "copy": {
+    "main": "모공 속 탄력 앰플",
+    "sub": "독보적인 연구 결실 보툴리들 150만샷 · NEW 하이퍼 펩타이드 보툴리들 앰플",
+    "cta": "첫 구매 특가 9,900원 · 5만원 쿠폰팩"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 할인·쿠폰 배너, 중앙에 앰플 드롭퍼 이미지와 모공 감소 수치를 크게 배치하고, 하단에 3대 수치(모공 수·부피·면적)를 나열",
+   "tone": [
+    "시크·테크니컬",
+    "블루 하이테크 프리미엄",
+    "전문 임상 신뢰감"
+   ],
+   "target": "모공과 탄력 고민이 있어 전문적인 성분·임상 근거를 중시하는 20~40대 여성 소비자",
+   "why_it_hooks": "짙은 블루 조명과 드롭퍼에서 떨어지는 액적이 과학적이고 세련된 이미지를 주며, 큰 수치(-39.6% 등)와 '모공 속 탄력'이라는 구체적 약속이 바로 시선을 붙잡습니다.",
+   "pdp": {
+    "first_screen_hook": "모델이 앰플을 얼굴 옆에 들어 올린 컷과 '모공 속 탄력 앰플'이라는 굵은 카피로 제품 정체성과 효능 약속을 한 번에 전달합니다.",
+    "sections": [
+     {
+      "name": "상단 혜택 배너",
+      "role": "구매 유도(혜택 제시)",
+      "copy": "단 한 번의 신규회원 혜택 / 첫 구매 특가 9,900원 · 5만원 쿠폰팩",
+      "share": 5
+     },
+     {
+      "name": "메인 히어로",
+      "role": "제품 정체성·핵심 약속",
+      "copy": "독보적인 연구 결실 보툴리들 150만샷*** / 모공 속 탄력 앰플 / NEW 하이퍼 펩타이드 보툴리들 앰플",
+      "share": 12
+     },
+     {
+      "name": "수치 요약",
+      "role": "핵심 효능 수치 제시",
+      "copy": "모공 수 -22.6% / 모공 부피 -39.6% / 모공 면적 -20.5%",
+      "share": 6
+     },
+     {
+      "name": "공감 후킹",
+      "role": "소비자 고민 공감",
+      "copy": "모공 관리 좀 해본 사람이라면, 한번쯤 고민해본 특수 케어 / 울퉁불퉁 모공만 보여요 / 탄력이 떨어지면서 모공도 더 커져요 / 화장이 모공에 자꾸 껴요 / 커진 모공이 피부 결을 거칠어 보이게 해요",
+      "share": 10
+     },
+     {
+      "name": "비포애프터 사례",
+      "role": "공감 후 시각적 문제 제시",
+      "copy": "CASE 01 / CASE 02 (모공 피부 사례 이미지)",
+      "share": 4
+     },
+     {
+      "name": "특허·원료 신뢰",
+      "role": "근거·차별성",
+      "copy": "휴젤 최초 특허 펩타이드 / 보툴리눔 유래 펩타이드 / 하이퍼 펩타이드 메인 성분 / 특허번호 제10-2449119호",
+      "share": 6
+     },
+     {
+      "name": "기술 설명",
+      "role": "작용 원리 설명",
+      "copy": "고민 부위에 SHOOTING Botuleedle 샷 테크놀로지 / 특허 펩타이드 함유 독자 3중 스피큘 콤플렉스 / Botul-peptide, Real HA, Sodium DNA(PDRN) / 전문적인 모공 관리 구현",
+      "share": 12
+     },
+     {
+      "name": "POINT1 차별화",
+      "role": "차별성 제시",
+      "copy": "차원이 다른 웰라쥬 모공 처방 / 독자 특허 펩타이드와 건강한 피부케어 성분으로 따끔하게 탄탄해지는 모공 탄력",
+      "share": 6
+     },
+     {
+      "name": "POINT2 임상 근거",
+      "role": "임상 근거·결과 증명",
+      "copy": "2주 만에 확실한 모공 자신감 / 울퉁불퉁 모공 결 개선 -13.4% / 5대 고민 개선(면적·부피·깊이·밀도·수) / 인체적용시험 2주 사용 후",
+      "share": 13
+     },
+     {
+      "name": "POINT3 사용감",
+      "role": "사용 경험 설득",
+      "copy": "따끔하게 스며드는 속 탄력 앰플 / 모공 사이사이 스며들어 탄탄한 마무리감 선사 / 제형 클로즈업",
+      "share": 7
+     },
+     {
+      "name": "저자극 인증",
+      "role": "안전성 근거",
+      "copy": "민감성 피부도 편안한 저자극 포뮬라 / 피부 자극지수(0.00) 저자극성 판단 / 민감성 피부 일차자극 시험",
+      "share": 8
+     },
+     {
+      "name": "사용법 안내",
+      "role": "사용 방법 안내·구매 전 불안 해소",
+      "copy": "HOW TO USE 토너 사용 후, 적당량을 덜어 피부 결을 따라 펴 발라준 후 손바닥으로 지그시 누르 듯 흡수",
+      "share": 5
+     },
+     {
+      "name": "하단 행동 유도",
+      "role": "구매 결정 유도",
+      "copy": "(하단 구매 유도 영역, 텍스트 일부 잘림)",
+      "share": 2
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#625B55",
+     "pct": 28
+    },
+    {
+     "hex": "#1C1818",
+     "pct": 23
+    },
+    {
+     "hex": "#E8C8B3",
+     "pct": 18
+    },
+    {
+     "hex": "#999389",
+     "pct": 18
+    },
+    {
+     "hex": "#ACC7D0",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "하이퍼 펩타이드 보툴리들 앰플 50ml - 웰라쥬",
+  "height_px": 26845,
+  "link_url": "https://wellage.co.kr/product/detail.html?product_no=1583",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "8f47950d5964",
+  "brand": "클리오, 페리페라",
+  "channel": "공식몰",
+  "source_name": "클럽클리오 국내 공식몰",
+  "page_url": "https://clubclio.co.kr/",
+  "image_src": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/931882964_18479483800184669_477315994592906015_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=aVcHNWPMLrAQ7kNvwG_XgAH&_nc_oc=Adr6NkSv-4qFr7a9O8njB42hjda4LBqrOTQPr-VBgA36W31Kd217fKUKRvm1YvXKW5I&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=sVue-2XYgBUl4-MKqee6ow&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVDSvWVJ1nhdNWz_jewBMaMn59t60fRBCUxi4BxBRet8A&oe=6B10873D",
+  "collected_at": "2026-11-29",
+  "hash": "b4b3634e1d3cf0f1",
+  "image": "images/8f47950d5964.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "클리오, 페리페라",
+   "product": "굽굽블러셔 BEIGE 컬러 비교 (클리오 에센셜 블러쉬 탭 M107, 페리페라 사랑피 톡 치크 14, 페리페라 블러리 톡 치크 03, 페리페라 맑게 물든 선샤인 치크 36)</product>\n<parameter name=\"product_type\">화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "리뷰·랭킹",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "굽굽블러셔 BEIGE",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "팔뚝 피부에 여러 블러셔 컬러를 원형 점선 구역별로 발라 비교하고, 각 제품 사진을 해당 발색 옆에 배치하여 좌우·상하로 흩어진 구성",
+   "tone": [
+    "내추럴",
+    "부드러운 파스텔",
+    "비교·테스트 느낌"
+   ],
+   "target": "베이지·코랄 계열 블러셔로 자연스러운 혈색을 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "팔뚝에 실제 발색을 나란히 보여줘 피부톤별 발색 차이를 한눈에 비교할 수 있어 구매 판단에 도움을 줍니다. 파스텔 배경과 점선 원형 구도가 시선을 자연스럽게 따라가게 합니다.",
+   "palette": [
+    {
+     "hex": "#E7BDB0",
+     "pct": 32
+    },
+    {
+     "hex": "#F0CCC0",
+     "pct": 21
+    },
+    {
+     "hex": "#D1A394",
+     "pct": 19
+    },
+    {
+     "hex": "#ECD6D5",
+     "pct": 18
+    },
+    {
+     "hex": "#F4E8F0",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.instagram.com/p/DgRIekOIyLe/",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "db2ae34dfecc",
+  "brand": "롬앤",
+  "channel": "공식몰",
+  "source_name": "롬앤 국내 공식몰",
+  "page_url": "https://romand.co.kr/",
+  "image_src": "https://cdn.romand.io/romand/insta_site/DgR39X8hcTK/display_img.jpg",
+  "collected_at": "2026-11-29",
+  "hash": "d43179e8e8f0e0f0",
+  "image": "images/db2ae34dfecc.jpg",
+  "analysis": null,
+  "alt": "인스타그램 사진",
+  "link_url": "https://www.instagram.com/p/DgR39X8hcTK",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "4e4bb9ea4322",
   "brand": "메디큐브",
   "channel": "상세페이지",
@@ -1668,7 +3955,140 @@
   "collected_at": "2026-11-28",
   "hash": "dcc9cc1733711106",
   "image": "images/6618b950df11.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "셀리맥스 더 리얼 노니 에너지 앰플 (30ml/50ml/100ml, 노니진정위크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "랭킹·수상(올리브영 1위, 전체 카테고리 1등)",
+    "secondary": [
+     "글로벌 50여개국 판매",
+     "임상·실험 근거(민감성 피부 일차자극 0%, 누적광채·속보습 수치)",
+     "대용량 100ml 출시(고객 성원)",
+     "Allure Editor's Pick 수상",
+     "리뷰 평점 4.8"
+    ]
+   },
+   "copy": {
+    "main": "올리브영 1위 앰플",
+    "sub": "노니 앰플1에 이어 노니 앰플2까지 진정보습 1등 노니앰플",
+    "cta": "[단독기획] 셀리맥스 더 리얼 노니 에너지 앰플 90ml 에디션 (80ml+10ml)"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 랭킹 헤드카피와 제품 클로즈업을 배치하고, 이후 섹션마다 큰 숫자·굵은 헤드라인과 제품컷, 임상 그래프를 세로로 나열하는 구조",
+   "tone": [
+    "청량·자연",
+    "신뢰·과학적",
+    "프리미엄 미니멀"
+   ],
+   "target": "민감하고 건조하며 자극에 예민한 피부를 가진 20~40대 여성 중 제품 선택 시 랭킹과 임상 근거를 중시하는 소비자",
+   "why_it_hooks": "'올리브영 1위'와 '전체 1등'이라는 랭킹 숫자가 첫 화면에서 가장 크게 보여 신뢰를 빠르게 만들고, 연두·그린 톤의 제품 클로즈업이 시각적으로 선명하게 눈에 띕니다.",
+   "pdp": {
+    "first_screen_hook": "'올리브영 1위 앰플' 헤드카피와 그린 병 클로즈업으로 랭킹 신뢰를 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "랭킹 헤더",
+      "role": "사회적 증거 후킹",
+      "copy": "올리브영 1위 앰플 / 올리브영 전체 카테고리 1등 / 노니앰플 진정보습 1등",
+      "share": 8
+     },
+     {
+      "name": "글로벌 판매 및 랭킹 캡처",
+      "role": "사회적 증거",
+      "copy": "한국을 뛰어넘어 전세계로 글로벌 50여개국 판매 / 판매 랭킹 캡처",
+      "share": 8
+     },
+     {
+      "name": "해시태그 및 공감 키워드",
+      "role": "공감 후킹",
+      "copy": "#진정보습 #요철 매끈 #화잘먹앰플",
+      "share": 3
+     },
+     {
+      "name": "대용량 출시 스토리",
+      "role": "고객 반응·제품 확장",
+      "copy": "고객 성원으로 용량 UP! 대용량 100ml 런칭 / 리뷰 인용 '대용량 플리즈' / 공식몰 단독 판매",
+      "share": 8
+     },
+     {
+      "name": "피부 고민 공감",
+      "role": "공감 후킹",
+      "copy": "자극민감, 속당김, 푸석푸석, 칙칙한 피부톤, 울퉁불퉁, 속광채, 촉촉 쫀쫀, 매끈 피부",
+      "share": 9
+     },
+     {
+      "name": "수상·평점",
+      "role": "권위 근거",
+      "copy": "Allure Editor's Pick September 2019 / 평점 4.8",
+      "share": 4
+     },
+     {
+      "name": "업그레이드 및 제품 근거 요약",
+      "role": "해결책 제시·근거",
+      "copy": "2세대 Up-Grade / 깊게 차오르는 누적 속광채 / 오래가는 진한 속보습 / 자극 0% 긴급진정 케어 / 매끈 톤+결 케어",
+      "share": 12
+     },
+     {
+      "name": "임상 데이터",
+      "role": "근거 제시",
+      "copy": "누적광채 109.80%·119.06% (2주·4주) / 깊은 피부 수분량 개선 / 피부 밝기 100.88% / 메이크업 묻어남 감소 / 민감성 피부 일차자극 시험 피부 자극지수 0.00",
+      "share": 17
+     },
+     {
+      "name": "리뷰 후기 캡처",
+      "role": "사회적 증거·체감 후기",
+      "copy": "바르자마자 피부가 탱탱 촉촉 / 웨딩촬영 앞두고 피부 광이 뿜뿜 / 내돈내산 #n통템 / 지인 추천",
+      "share": 9
+     },
+     {
+      "name": "2주 기준 개선 수치 비교표",
+      "role": "차별점 근거",
+      "copy": "속보습 개선율 2.1배 / 자극 진정 개선율 1.7배 / 누적광채·톤결 개선 효과 추가",
+      "share": 6
+     },
+     {
+      "name": "제품 텍스처 및 마무리 CTA",
+      "role": "구매 결정·행동 유도",
+      "copy": "[단독기획] 셀리맥스 더 리얼 노니 에너지 앰플 90ml 에디션 (80ml+10ml)",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#BDD9BB",
+     "pct": 28
+    },
+    {
+     "hex": "#D7EFD7",
+     "pct": 24
+    },
+    {
+     "hex": "#688C4C",
+     "pct": 19
+    },
+    {
+     "hex": "#F3F8F3",
+     "pct": 14
+    },
+    {
+     "hex": "#FBFFFB",
+     "pct": 14
+    }
+   ]
+  },
   "page_title": "[노니진정위크] 노니 에너지 앰플(30ml/50ml/100ml)",
   "height_px": 20012,
   "link_url": "https://celimax.co.kr/product/detail.html?product_no=44",
@@ -31096,7 +33516,8 @@
   "link_url": "https://biodance.co.kr/product/detail.html?product_no=699",
   "slot": "중간 배너",
   "region": "국내",
-  "category": "화장품"
+  "category": "화장품",
+  "linked_pdp": "8e817294fb41"
  },
  {
   "id": "cf8f436a2cb0",
@@ -56476,7 +58897,8 @@
   "link_url": "https://biodance.co.kr/product/detail.html?product_no=504",
   "slot": "중간 배너",
   "region": "국내",
-  "category": "화장품"
+  "category": "화장품",
+  "linked_pdp": "3a70d9e16579"
  },
  {
   "id": "937aab3cce4c",
