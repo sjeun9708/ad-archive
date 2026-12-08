@@ -1,5 +1,3092 @@
 [
  {
+  "id": "9e47dcc57eb5",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=207",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=207",
+  "collected_at": "2026-12-08",
+  "hash": "e0989ae09882e898",
+  "image": "images/9e47dcc57eb5.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "지우개 시카 파하 필 투스텝 겔 마스크 (1매/4매)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "루틴 제안",
+    "secondary": [
+     "성분·효능",
+     "임상·인증",
+     "리뷰·랭킹",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "126만 패드로 증명된 진정 DNA 최초 2-STEP 시카 겔 마스크 스페셜 케어의 완성",
+    "sub": "단 1시간, 집에서 끝내는 결광 스페셜 케어 / 리셋하고 충전하는 2-STEP 스페셜 루틴",
+    "cta": "효과를 못 보신다면 100% 환불해 드릴게요 (30일 내)"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 런칭일과 헤드카피를 배치하고, 제품 2종(PHA 필링 스틱·시카 겔 마스크)을 중앙에 두어 2-STEP 구성을 한눈에 보여준다. 이후 모델컷과 설명 텍스트, 리뷰 캡처, 성분 설명, 임상 그래프, 인증서, 사용법, 환불 보증 순으로 세로 나열된다.",
+   "tone": [
+    "청량·깨끗함",
+    "전문적·임상적",
+    "미니멀 화이트·민트"
+   ],
+   "target": "바쁜 일상에서 짧은 시간에 피부결과 칙칙함을 개선하고 싶은 20~30대 여성, 민감성·여드름성 피부 사용자",
+   "why_it_hooks": "‘1시간 집에서 끝내는 스페셜 케어’라는 시간 대비 효과 약속과 민트 그린 제품 컷이 흰 배경에서 선명하게 대비된다. 126만 패드라는 누적 판매 수치가 신뢰를 먼저 확보해 스크롤을 멈추게 한다.",
+   "pdp": {
+    "first_screen_hook": "‘126만 패드로 증명된 진정 DNA’와 ‘최초 2-STEP 시카 겔 마스크’ 헤드카피 아래, 두 제품이 트레이 위에 놓인 제품컷으로 신제품·스텝 구성을 즉시 인지시킨다.",
+    "sections": [
+     {
+      "name": "퍼스트 스크린 헤드",
+      "role": "신제품·신뢰 후킹",
+      "copy": "126만 패드로 증명된 진정 DNA / 최초 2-STEP 시카 겔 마스크 스페셜 케어의 완성 / 지우개 시카 파하 필 투스텝 겔 마스크",
+      "share": 8
+     },
+     {
+      "name": "핵심 효익 요약",
+      "role": "효익 요약",
+      "copy": "#결광치트키 요철 정돈·매끈결광 / #PHA 필링 순한 저자극 필링 / #1시간 퀵진정 열감완화·쿨링진정",
+      "share": 5
+     },
+     {
+      "name": "공감 후킹·루틴 제안",
+      "role": "공감 후킹",
+      "copy": "중요한 날엔 확실한 루틴이 필요해요 / 리셋하고 충전하는 2-STEP 스페셜 루틴",
+      "share": 6
+     },
+     {
+      "name": "시간 대비 해결책",
+      "role": "문제 공감·해결책 제시",
+      "copy": "바쁜 일상 속, 시간이 없다고 케어까지 포기할 순 없으니까 / 단 1시간, 집에서 끝내는 결광 스페셜 케어 / 시트팩은 금새 마르고, 보습은 커녕 피부가 더 당겨요",
+      "share": 8
+     },
+     {
+      "name": "리뷰 사회적 증거",
+      "role": "사회적 증거",
+      "copy": "바를 때 따가움이나 자극은 전혀 없었어요 (촉촉보들 뽀송 아기 피부) / 피부가 정말 매끈매끈해졌습니다 / 각질이나 트러블 같은 것들 잠재울 수 있어서 (면도 후 스크래치 걱정 없음)",
+      "share": 12
+     },
+     {
+      "name": "PHA 10% 선택 이유",
+      "role": "성분 근거",
+      "copy": "파하 PHA 10%를 선택한 이유 / 자극 걱정 없는 고함량 설계 / 필링 후에도 건조함 0%, 촉촉하게 결 리셋",
+      "share": 10
+     },
+     {
+      "name": "임상 수치·현미경 근거",
+      "role": "근거",
+      "copy": "피부결 개선 +87.02% / 단 한 번의 필링 스틱 사용으로도 피부결 개선이 확인됩니다 / 결광 부스팅 +11.22%",
+      "share": 9
+     },
+     {
+      "name": "시카 겔 마스크 성분 설명",
+      "role": "성분 설명",
+      "copy": "병풀 원물이 그대로 담긴 하이드로겔 / 모공보다 1,690배 작은 나노히알테카 / CRYO 병풀, 판테놀, 나이아신아마이드 / 피부 열감을 빠르게 내려주고 투명하게 흡수되는 쿨링 하이드로겔",
+      "share": 14
+     },
+     {
+      "name": "2-STEP 시너지 임상",
+      "role": "근거·비교",
+      "copy": "2-STEP 루틴 사용시 피부 컨디션 개선 효과가 높아집니다 / 메이크업 밀착력 개선 88.86% (1제+2제 병행 사용)",
+      "share": 8
+     },
+     {
+      "name": "안전성 인증",
+      "role": "신뢰 근거",
+      "copy": "민감성·여드름성 피부까지 고려한 피부 자극 테스트 완료 / 1제·2제 민감성 피부 사용 적합 인증서 / 여드름성 피부 사용 적합 테스트 통과",
+      "share": 6
+     },
+     {
+      "name": "사용법·제품 개발 스토리",
+      "role": "사용 가이드·브랜드 스토리",
+      "copy": "1. 필링 스틱 사용 2. 상·하단 겔 마스크 정돈 3. 30분~1시간 후 제거 후 에센스 두드리기 / 지우개 투스텝 제품 개발 이야기 / PHA 10% 스틱과 시카 겔 마스크 2-STEP으로 결이 다른 피부를 경험해 보세요",
+      "share": 8
+     },
+     {
+      "name": "구매 보증·구매 결정",
+      "role": "행동 유도·리스크 제거",
+      "copy": "효과를 못 보신다면 100% 환불해 드릴게요 / 제품이 잘 맞을지 고민되시나요? 효과를 못 보셨다면 30일 내에 100% 환불해 드려요",
+      "share": 4
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#BEC0BD",
+     "pct": 29
+    },
+    {
+     "hex": "#E2E4E2",
+     "pct": 24
+    },
+    {
+     "hex": "#DADBD9",
+     "pct": 20
+    },
+    {
+     "hex": "#868987",
+     "pct": 15
+    },
+    {
+     "hex": "#F8F9F8",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "시카 투스텝 겔 마스크 1매/4매",
+  "height_px": 38995,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=207",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "bae97a1fa0f6",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=49",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=49",
+  "collected_at": "2026-12-08",
+  "hash": "69168fe9c2307170",
+  "image": "images/bae97a1fa0f6.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "데르마 네이처 글루타치온 롱래스팅 톤업크림 35ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "리뷰·랭킹",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "DERMA NATURE GLUTATHIONE LONGLASTING TONE-UP CREAM",
+    "sub": "INSTANT SKIN TONE-UP & MOISTURIZATION / FOR ALL-DAY-LONG BRIGHT SKIN",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. (텍스트후기 500원 / 포토후기 1,000원 / 포토후기 2,000원)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단 흰 배경에 보라색 캡 튜브를 중앙 세로 배치하고, 제질감 클로즈업과 여러 각도 제품컷을 이어 붙여 진입 후 후기 보상 안내로 구매를 유도하는 구조",
+   "tone": [
+    "청초함",
+    "깨끗함",
+    "모던 미니멀"
+   ],
+   "target": "촙촙한 톤과 칙칙함이 고민인 20~30대 여성으로, 가볍게 톤업되면서 종일 촉촉한 베이스 메이크업 대용 크림을 찾는 소비자",
+   "why_it_hooks": "흰 바탕과 보라색 캡이 만드는 깔끔한 대비로 첫 화면에서 제품 하나에 시선이 모이고, 크림 질감 클로즈업이 촉촉함과 발림성을 즉각 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "상단 블랙 로고 아래 흰 배경에 보라색 캡 튜브가 중앙에 떠 있는 제품컷으로, 로고와 제품명이 한눈에 들어옵니다.",
+    "sections": [
+     {
+      "name": "브랜드 헤더 및 첫 제품컷",
+      "role": "브랜드 인지 및 제품 노출",
+      "copy": "celimax / DERMA NATURE GLUTATHIONE LONGLASTING TONE-UP CREAM",
+      "share": 8
+     },
+     {
+      "name": "제형 클로즈업",
+      "role": "공감·감각 전달",
+      "copy": "(텍스트 없음, 흰 크림 질감 클로즈업)",
+      "share": 10
+     },
+     {
+      "name": "제품 다각도 및 구성 컷",
+      "role": "제품 상세 확인",
+      "copy": "DERMA NATURE GLUTATHIONE LONGLASTING TONE-UP CREAM",
+      "share": 14
+     },
+     {
+      "name": "모델 연출컷",
+      "role": "라이프스타일·감성 연결",
+      "copy": "(텍스트 없음, 모델 피부 클로즈업)",
+      "share": 8
+     },
+     {
+      "name": "제품 연출 및 질감 컷",
+      "role": "사용 이미지 강화",
+      "copy": "INSTANT SKIN TONE-UP & MOISTURIZATION / FOR ALL-DAY-LONG BRIGHT SKIN",
+      "share": 12
+     },
+     {
+      "name": "후기 보상 안내",
+      "role": "사회적 증거·행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 ₩500 / 포토후기 ₩1,000 / 포토후기 ₩2,000",
+      "share": 10
+     },
+     {
+      "name": "제품 단독 컷",
+      "role": "구매 결정 직전 재확인",
+      "copy": "DERMA NATURE GLUTATHIONE LONGLASTING TONE-UP CREAM",
+      "share": 8
+     },
+     {
+      "name": "타 제품 라인업 - 헤어아트 각질 패드",
+      "role": "교차 구매 유도",
+      "copy": "JI WOO GAE HEARTLEAF BHA PEELING PAD 125ml / 60 pads, FOR ROUGH / DULL SKIN",
+      "share": 10
+     },
+     {
+      "name": "타 제품 라인업 - 스틱·마스크",
+      "role": "루틴 제안",
+      "copy": "STEP 1 JI WOO GAE PHA 10 PEELING STICK / STEP 2 JI WOO GAE CICA COOL-CALMING GEL MASK",
+      "share": 10
+     },
+     {
+      "name": "타 제품 라인업 - 세럼·토너패드",
+      "role": "교차 구매 유도",
+      "copy": "Cica Serum / JI WOO GAE CICA BHA BLEMISH TONER PAD 170ml / 60 pads, FOR BLEMISHED / SUFFERING SKIN",
+      "share": 8
+     },
+     {
+      "name": "하단 브랜드 마무리",
+      "role": "브랜드 리마인드",
+      "copy": "celimax",
+      "share": 2
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 59
+    },
+    {
+     "hex": "#F9FAFF",
+     "pct": 32
+    },
+    {
+     "hex": "#434344",
+     "pct": 8
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 1
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "롱래스팅 톤업크림 35ml",
+  "height_px": 14993,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=49",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "959573a35ce4",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e8fe15c46b2491d875709e1c14413ff5.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "1f1f3b3333333333",
+  "image": "images/959573a35ce4.jpg",
+  "analysis": null,
+  "alt": "Main(PC)_05 미니멀 웰컴딜",
+  "link_url": "https://abib.co.kr/product/list.html?cate_no=228",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "1b6be8bff43e",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/6ceb8873b014cb66fad9a5de8b5f6163.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "0f1f1b7b6bdbca2f",
+  "image": "images/1b6be8bff43e.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아비브",
+   "product": "아비브 제품군 (PDRN 글로우 시트마스크, 나이아신아마이드 다크 스팟 패드, 히알루론산 워터 세럼, 콜라겐 아이 패치 등)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 라인업 집합",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "여러 제품을 흰색·연회색 무지 배경 위에 가로로 나란히 배치하고, 파스텔 핑크·오렌지·블루·아이보리 컬러로 제품 색감을 구분해 보여줌",
+   "tone": [
+    "클린",
+    "파스텔",
+    "미니멀"
+   ],
+   "target": "피부 톤과 보습·광채 케어에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "파스텔 컬러 팔레트와 무지 배경 덕분에 제품들이 깔끔하게 돋보이며, 한 장면에 라인업이 모두 담겨 있어 브랜드 전체를 한눈에 파악할 수 있습니다. 다만 글자나 할인 문구가 없어 구매 동기를 자극하는 후킹 요소는 약합니다.",
+   "palette": [
+    {
+     "hex": "#C6D1E0",
+     "pct": 27
+    },
+    {
+     "hex": "#DBE1EC",
+     "pct": 25
+    },
+    {
+     "hex": "#CFDAE6",
+     "pct": 23
+    },
+    {
+     "hex": "#A4BAC9",
+     "pct": 16
+    },
+    {
+     "hex": "#C6B7B2",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "Main(PC)_01 미니멀 ALL (코드 변경 예정)",
+  "link_url": "https://abib.co.kr/promotion/2026/minimal_yearend.html",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "824014552d2c",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/8cb7c0a28d34e1a0fd2f79f7f71a1e88.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "9f9f07332933131f",
+  "image": "images/824014552d2c.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아비브",
+   "product": "아비브 히알루로닉 붐 세럼, 어성초 진정 세럼 등 스킨케어 라인업",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "밝은 회색-블루 무드의 무지 배경 위에 여러 제품을 중앙 군집으로 배치하고, 앞쪽 파란 히알루로닉 세럼을 가장 크게 둠",
+   "tone": [
+    "클린",
+    "청량",
+    "미니멀"
+   ],
+   "target": "성분 중심의 심플한 스킨케어를 선호하는 2030 여성 소비자",
+   "why_it_hooks": "여백이 넓은 단색 배경에 제품 색감(블루, 옐로, 그린)이 대비를 이뤄 시선이 바로 제품으로 향합니다. 텍스트 없이 제품 패키지만으로 라인업을 보여줘 깔끔한 인상을 줍니다.",
+   "palette": [
+    {
+     "hex": "#C7D2E1",
+     "pct": 34
+    },
+    {
+     "hex": "#CBD5E2",
+     "pct": 28
+    },
+    {
+     "hex": "#D5DDE7",
+     "pct": 15
+    },
+    {
+     "hex": "#D0D7E3",
+     "pct": 14
+    },
+    {
+     "hex": "#BCC4C7",
+     "pct": 8
+    }
+   ]
+  },
+  "alt": "Main(PC)_02 미니멀 원데이 ST",
+  "link_url": "https://abib.co.kr/product/list.html?cate_no=199",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "30bdf09c2904",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/9a80f0e6991c9f11dbcc62e0bfb7daaf.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "0707171737371707",
+  "image": "images/30bdf09c2904.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아비브",
+   "product": "아비브 마데카소사이드 진정 시트마스크, 히알루론산 수분 시트마스크 등 시트마스크 3종",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰색·하늘색 무지 배경 위에 시트마스크 3종을 피라미드처럼 쌓아 중앙에 배치하고, 주변 여백을 넓게 둔 미니멀 구성",
+   "tone": [
+    "미니멀",
+    "청결감",
+    "쿨톤"
+   ],
+   "target": "자극 없이 간편하게 수분·진정 케어를 하려는 20~30대 민감성·건조 피부 소비자",
+   "why_it_hooks": "단색 배경에 제품 패키지의 파랑·초록·노랑 컬러만 도드라져 시선이 바로 제품으로 향합니다. 홍보 문구 없이 제품 자체를 보여주는 구성이라 깔끔한 인상을 줍니다.",
+   "palette": [
+    {
+     "hex": "#D7E7F4",
+     "pct": 24
+    },
+    {
+     "hex": "#C5D7E8",
+     "pct": 22
+    },
+    {
+     "hex": "#B1CCE0",
+     "pct": 20
+    },
+    {
+     "hex": "#B9CFE2",
+     "pct": 20
+    },
+    {
+     "hex": "#A6C2D2",
+     "pct": 14
+    }
+   ]
+  },
+  "alt": "Main(PC)_03 미니멀 키트",
+  "link_url": "https://abib.co.kr/product/list.html?cate_no=228",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "ea91d823da05",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/c85fd7b8ac950468b16d02fb68e7372f.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "0f0f1b1b3333333f",
+  "image": "images/ea91d823da05.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아비브",
+   "product": "아비브 패드 제품군 (토너패드 계열 4종: 민트·핑크·블루·오렌지 용기)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 색감 (파스텔 컬러 용기 4종 디스플레이)",
+    "secondary": [
+     "제품 높이감 있는 피라미드 배치",
+     "깨끗한 흰색·하늘색 배경"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 4종을 중앙에 높이 차이를 두고 피라미드처럼 쌓아 배치하고, 배경은 여백이 넓은 연한 그라데이션으로 처리",
+   "tone": [
+    "청량",
+    "파스텔",
+    "미니멀"
+   ],
+   "target": "파스텔 감성의 디자인 용기를 선호하고 데일리 스킨케어를 간편하게 챙기려는 20~30대 여성",
+   "why_it_hooks": "민트·핑크·블루·오렌지의 채도 높은 파스텔 색감이 흰 배경 위에서 선명하게 돋보이고, 높이를 달리한 배치가 시선을 자연스럽게 중앙으로 모읍니다. 글자 없이 제품 자체의 디자인만으로 브랜드 무드를 전달합니다.",
+   "palette": [
+    {
+     "hex": "#BFCFDF",
+     "pct": 42
+    },
+    {
+     "hex": "#C6D7E8",
+     "pct": 19
+    },
+    {
+     "hex": "#D2DAE9",
+     "pct": 18
+    },
+    {
+     "hex": "#D7E5F7",
+     "pct": 13
+    },
+    {
+     "hex": "#BEC0C3",
+     "pct": 8
+    }
+   ]
+  },
+  "alt": "Main(PC)_04 미니멀 GWP",
+  "link_url": "https://abib.co.kr/product/detail.html?product_no=74",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f33ed71fe2b5",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/d47a7dc4867550044ad8f37902ad3114.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "1f1d2e697968c0f8",
+  "image": "images/f33ed71fe2b5.jpg",
+  "analysis": null,
+  "alt": "Main(MO)_05 미니멀 웰컴딜",
+  "link_url": "https://abib.co.kr/product/list.html?cate_no=228",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "cc70c3abc47a",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/b35fe2c2666e382e84670fac948e56f5.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "0f0f57658cce29d9",
+  "image": "images/cc70c3abc47a.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아비브",
+   "product": "아비브 제품군 (PORN 콜라겐 아이 패치, 히알루론 부스터 세럼, 소듐 히알루론 패드, 히알루론 붐 크림 등)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 라인업 전체 노출",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰색·연청색 무드 배경 위에 여러 제품을 중앙 기준으로 흩어 배치하고, 파스텔 핑크 박스와 블루 계열 제품을 대비시켜 라인업을 한눈에 보여줌",
+   "tone": [
+    "클린",
+    "청초함",
+    "미니멀"
+   ],
+   "target": "히알루론산·콜라겐 등 보습과 탄력 케어에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "이미지에 홍보 문구가 없는 제품 사진이라 판촉 광고라기보다 상품 소개용 컷입니다. 파스텔 핑크와 블루 색감이 화이트 배경에서 선명하게 대비되어 여러 제품이 한눈에 들어옵니다.",
+   "palette": [
+    {
+     "hex": "#CDDAE7",
+     "pct": 29
+    },
+    {
+     "hex": "#D4DFEB",
+     "pct": 24
+    },
+    {
+     "hex": "#DCE4ED",
+     "pct": 18
+    },
+    {
+     "hex": "#A6B3BC",
+     "pct": 16
+    },
+    {
+     "hex": "#E4EDF6",
+     "pct": 14
+    }
+   ]
+  },
+  "alt": "Main(MO)_01 미니멀 ALL (코드 변경 예정)",
+  "link_url": "https://abib.co.kr/promotion/2026/minimal_yearend.html",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "38af76f11526",
+  "brand": "아비브",
+  "channel": "공식몰",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/",
+  "image_src": "https://abib.co.kr/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/7d54f3938b0be468155f08b7ea62282a.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "002c13d2e4e43333",
+  "image": "images/38af76f11526.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아비브",
+   "product": "아비브 히알루로닉 붐 세럼 외 스킨케어 라인업 (세럼·크림 등)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 라인업 자체의 비주얼 (글자 없는 제품 컷)",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "밝은 회색-블루 배경 위에 여러 아비브 세럼·크림 제품을 비대칭으로 흩어 배치하고, 가운데 대형 블루 히알루로닉 세럼을 전경에 두어 시선을 중앙으로 모음",
+   "tone": [
+    "청량함",
+    "미니멀",
+    "깔끔한 제품 중심"
+   ],
+   "target": "제품 라인업을 한눈에 보고 싶은 스킨케어 입문~중급 소비자",
+   "why_it_hooks": "여백이 넓은 연한 배경 위에 파스텔 톤의 다양한 제품 용기가 대비를 이루며 시선을 끕니다. 전경의 파란 히알루로닉 세럼이 가장 크고 선명해 자연스럽게 시선의 기준점이 됩니다.",
+   "palette": [
+    {
+     "hex": "#CDD5E2",
+     "pct": 33
+    },
+    {
+     "hex": "#D8DFE8",
+     "pct": 28
+    },
+    {
+     "hex": "#D2DAE5",
+     "pct": 23
+    },
+    {
+     "hex": "#BAC1BE",
+     "pct": 13
+    },
+    {
+     "hex": "#D7DCE4",
+     "pct": 3
+    }
+   ]
+  },
+  "alt": "Main(MO)_02 미니멀 원데이 ST",
+  "link_url": "https://abib.co.kr/product/list.html?cate_no=199",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "facc8a977a14",
+  "brand": "아비브",
+  "channel": "상세페이지",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/product/detail.html?product_no=323&cate_no=133&display_group=1",
+  "image_src": "https://abib.co.kr/product/detail.html?product_no=323&cate_no=133&display_group=1",
+  "collected_at": "2026-12-08",
+  "hash": "d87170b232b2d0f9",
+  "image": "images/facc8a977a14.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아비브",
+   "product": "아비브 어성초 제품 라인업 (헤어리프 에센스 패드, 콜라겐 젤 마스크, 약산성 pH 시트 마스크, 진정 토너, 아크네 폼 클렌저, 헤어리프 크렘, 헤어리프 페이셜 미스트)</product>\n<parameter name=\"product_type\">화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "Heartleaf essence pad / Heartleaf jelly / Mild acidic pH sheet mask / Heartleaf calming toner / Acne foam cleanser / Heartleaf crème / Heartleaf facial mist",
+    "sub": "Heartleaf Sugarsome, Niacinamide, Succinic Acid (에센스 패드 성분) / 약산성 pH 5.0~6.0 설명 / 어성초 진정 성분 나열",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 단품컷을 위에서 아래로 나열하고, 모든 제품에 연두·그린 톤 배경과 어성초 잎 이미지를 반복 사용해 라인업 전체를 하나의 시리즈처럼 보이게 구성",
+   "tone": [
+    "청량",
+    "자연주의",
+    "진정"
+   ],
+   "target": "트러블·민감성 피부 고민이 있어 어성초 기반 진정 및 피부 결 케어 제품을 찾는 20~30대 여성",
+   "why_it_hooks": "어성초 그린 컬러가 제품 전체에 일관되게 적용되어 한눈에 브랜드 아이덴티티가 드러나며, 여러 제품을 한 번에 보여줘 루틴 구매 욕구를 자극합니다.",
+   "pdp": {
+    "first_screen_hook": "연두색 어성초 에센스 패드 대형 용기를 화면 중앙에 크게 배치하고 'Heartleaf essence pad'와 핵심 성분명을 노출해 첫눈에 어성초 제품임을 전달",
+    "sections": [
+     {
+      "name": "대표 제품 첫 화면",
+      "role": "성분 후킹",
+      "copy": "Abib Heartleaf essence pad Clear touch / Heartleaf Sugarsome, Niacinamide, Succinic Acid",
+      "share": 10
+     },
+     {
+      "name": "콜라겐 젤 마스크 소개",
+      "role": "제품 소개",
+      "copy": "Abib Collagen gel mask Heartleaf jelly / 35g",
+      "share": 10
+     },
+     {
+      "name": "약산성 pH 시트 마스크 소개",
+      "role": "근거 제시",
+      "copy": "Mild acidic pH sheet mask Heartleaf fit / 피부 pH 5.0~6.0 약산성 설명",
+      "share": 12
+     },
+     {
+      "name": "진정 토너 성분 공개",
+      "role": "성분 근거",
+      "copy": "Heartleaf calming toner Skin booster / 전성분 나열 (어성초 추출물, 센텔라 추출물, 히알루론산 등)",
+      "share": 14
+     },
+     {
+      "name": "아크네 폼 클렌저 성분 공개",
+      "role": "문제 해결 제시",
+      "copy": "Acne foam cleanser Heartleaf foam / 살리실산 포함 전성분",
+      "share": 14
+     },
+     {
+      "name": "헤어리프 크렘 성분 공개",
+      "role": "성분 근거",
+      "copy": "Heartleaf crème Calming tube / 전성분 나열",
+      "share": 12
+     },
+     {
+      "name": "헤어리프 페이셜 미스트 소개",
+      "role": "제품 확장",
+      "copy": "Heartleaf facial mist Calming spray / 본품 및 리필 구성",
+      "share": 12
+     },
+     {
+      "name": "마무리 제품 컷",
+      "role": "브랜드 각인",
+      "copy": "그린 용기 하단 클로즈업 (문구 없음)",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFAFC",
+     "pct": 64
+    },
+    {
+     "hex": "#BFD3A7",
+     "pct": 26
+    },
+    {
+     "hex": "#F9FAFA",
+     "pct": 8
+    },
+    {
+     "hex": "#FCFBFD",
+     "pct": 1
+    },
+    {
+     "hex": "#FBFAFD",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "껌딱지 시트 마스크 어성초 스티커 - 아비브",
+  "height_px": 6880,
+  "link_url": "https://abib.co.kr/product/detail.html?product_no=323&cate_no=133&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6e7e5dd58f2e",
+  "brand": "아비브",
+  "channel": "상세페이지",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/product/detail.html?product_no=84&cate_no=133&display_group=1",
+  "image_src": "https://abib.co.kr/product/detail.html?product_no=84&cate_no=133&display_group=1",
+  "collected_at": "2026-12-08",
+  "hash": "f871696169c470f0",
+  "image": "images/6e7e5dd58f2e.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아비브",
+   "product": "약산성 투명팩, 어성초 핏 (어성초 에센스 패드, 어성초 토너, 시트마스크 라인업)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "어성초 성분·진정 효능",
+    "secondary": [
+     "약산성 투명팩",
+     "수분·비타민C·진정 등 기능별 시트마스크 라인업",
+     "데일리 퀵 케어 간편함"
+    ]
+   },
+   "copy": {
+    "main": "Abib Heartleaf essence pad Clear touch",
+    "sub": "Heartleaf Sugarsome, Niacinamide, Succinic Acid / Heartleaf calming toner Skin booster / Hyaluron hydrating sheet mask Essential fit",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 단독 컷을 중앙에 세로로 배치하고, 기능별 시트마스크 패키지를 흰 배경에 여백을 두며 순차 나열하는 구성",
+   "tone": [
+    "청초함",
+    "내추럴",
+    "미니멀"
+   ],
+   "target": "자극 없이 피부 진정과 데일리 수분·광채 케어를 원하는 민감성·지성 피부 소비자",
+   "why_it_hooks": "그린 톤 패키지와 어성초 중심 성분 구성이 순한 자연 이미지를 주며, 흰 여백 속 제품 단독 컷이 깔끔하게 시선을 끕니다. 글자 설명이 적어 제품 자체에 집중하게 합니다.",
+   "pdp": {
+    "first_screen_hook": "그린 투명 패드 통 제품 사진이 흰 배경 중앙에 크게 놓여 어성초 진정 이미지를 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "메인 제품 소개",
+      "role": "첫인상·제품 정체성",
+      "copy": "Abib Heartleaf essence pad Clear touch / Heartleaf Sugarsome, Niacinamide, Succinic Acid",
+      "share": 12
+     },
+     {
+      "name": "토너 소개 및 전성분",
+      "role": "근거(성분 설명)",
+      "copy": "Heartleaf calming toner Skin booster / 전성분 목록 (어성초 추출물, 병풀 추출물, 히알루론산 등)",
+      "share": 20
+     },
+     {
+      "name": "수분 시트마스크",
+      "role": "제품 라인업 확장",
+      "copy": "Hyaluron hydrating sheet mask Essential fit / 수분",
+      "share": 12
+     },
+     {
+      "name": "비타민C 브라이트닝 마스크",
+      "role": "기능별 선택 안내",
+      "copy": "Vita C brightening sheet mask Essential fit / 미백",
+      "share": 10
+     },
+     {
+      "name": "마데카소사이드 진정 마스크",
+      "role": "기능별 선택 안내",
+      "copy": "Madecassoside soothing sheet mask Essential fit / 진정",
+      "share": 10
+     },
+     {
+      "name": "어성초 젤리 시트마스크",
+      "role": "성분 강조·제품 확장",
+      "copy": "Gummy sheet mask Heartleaf sticker / Calming, Soothing | Heartleaf, Quercetin",
+      "share": 10
+     },
+     {
+      "name": "PDRN 글로우 마스크 팩",
+      "role": "데일리 루틴 제안",
+      "copy": "PDRN glow sheet mask Daily pick / Glow boost, Daily quick care.",
+      "share": 8
+     },
+     {
+      "name": "히알루론산 데일리 팩",
+      "role": "데일리 루틴 제안",
+      "copy": "Hyaluronic hydrating sheet mask Daily pick / Hydrating boost, Daily quick care.",
+      "share": 8
+     },
+     {
+      "name": "어성초 콜라겐 젤 마스크",
+      "role": "성분 강조",
+      "copy": "Collagen gel mask Heartleaf jelly",
+      "share": 5
+     },
+     {
+      "name": "글루타치온 비타 마스크 팩",
+      "role": "행동 유도(라인업 마무리)",
+      "copy": "Glutathione vita sheet mask Daily pick / Radiance boost, Daily quick care.",
+      "share": 5
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFAFC",
+     "pct": 69
+    },
+    {
+     "hex": "#B3C99A",
+     "pct": 25
+    },
+    {
+     "hex": "#F9FAFB",
+     "pct": 4
+    },
+    {
+     "hex": "#FCFCFE",
+     "pct": 1
+    },
+    {
+     "hex": "#FBFAFD",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "약산성 투명팩, 어성초 핏",
+  "height_px": 8600,
+  "link_url": "https://abib.co.kr/product/detail.html?product_no=84&cate_no=133&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "634922333b74",
+  "brand": "아비브",
+  "channel": "상세페이지",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/product/detail.html?product_no=819&cate_no=133&display_group=1",
+  "image_src": "https://abib.co.kr/product/detail.html?product_no=819&cate_no=133&display_group=1",
+  "collected_at": "2026-12-08",
+  "hash": "0d71f8cfc8686af2",
+  "image": "images/634922333b74.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아비브",
+   "product": "아비브 미니멀 리미티드 키트 XVI 딥 클렌징 (포어 클렌징 오일, 포어 클레이 팩 클렌저 등) 및 시트마스크·토너·세럼 등 라인업",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "할인율 강조",
+     "사은품",
+     "성분·효능",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "Up to 72% 한정 수량 / Up to 84% 한정 수량",
+    "sub": "신규회원 단독 / Hyaluronic boom serum Water drop, Heartleaf calming Trial kit",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 1차 이미지는 딥 클렌징 제품을 중앙 배치하고 사은품 박스를 우측 상단에 배치했으며, 중반부 이후 제품 라인업을 세로로 쌓아 보여주고 하단으로 갈수록 할인율 뱃지(Up to 72%, Up to 84%)와 '한정 수량', '신규회원 단독' 태그를 크게 배치해 구매 전환을 유도했습니다.",
+   "tone": [
+    "미니멀",
+    "청량·수분",
+    "클린 내추럴"
+   ],
+   "target": "민감·트러블 피부 또는 수분 케어를 찾는 20~30대 여성 중 첫 구매를 고민하는 신규 고객",
+   "why_it_hooks": "흰색과 파스텔 블루·그린의 깨끗한 배경에 제품을 반복 배치해 미니멀한 신뢰감을 주고, 'Up to 72%', 'Up to 84%'의 큰 할인 뱃지와 '한정 수량', '신규회원 단독' 태그가 가격 혜택과 희소성을 동시에 전달해 시선을 끕니다.",
+   "pdp": {
+    "first_screen_hook": "포어 클렌징 오일과 포어 클레이 팩 클렌저를 중앙에 배치하고 우측 상단 사은품 박스로 첫 구매 혜택을 즉시 노출합니다.",
+    "sections": [
+     {
+      "name": "딥 클렌징 키트 히어로",
+      "role": "해결책 제시",
+      "copy": "Pore cleansing oil / Pore clay pack cleanser, 사은품 안내",
+      "share": 10
+     },
+     {
+      "name": "PDRN 콜라겐 젤 마스크 및 비타민C 젤 마스크",
+      "role": "제품 라인업 소개",
+      "copy": "Vitamin C collagen gel mask (Dark spot solution), PDRN collagen gel mask (Glow solution)",
+      "share": 10
+     },
+     {
+      "name": "콜라겐 젤 마스크 시리즈",
+      "role": "제품 라인업 소개",
+      "copy": "Collagen gel mask (Sedum jelly 등)",
+      "share": 6
+     },
+     {
+      "name": "시트마스크 라인업",
+      "role": "제품 라인업 소개",
+      "copy": "Madecassoside soothing / Vita C brightening / Hyaluronic hydrating sheet mask, Mild acidic pH sheet mask",
+      "share": 12
+     },
+     {
+      "name": "거미 시트마스크(Gummy sheet mask) 시리즈",
+      "role": "성분 설명",
+      "copy": "Sedum hyaluron / Madecassoside / Heartleaf / Vita / Collagen milk sticker",
+      "share": 10
+     },
+     {
+      "name": "데일리 픽 시트마스크 및 사은품",
+      "role": "구매 결정",
+      "copy": "Hyaluronic hydrating sheet mask Daily pick, Heartleaf calming sheet mask Daily pick",
+      "share": 8
+     },
+     {
+      "name": "히알루론산 프렙 스킨팩 및 수분 제품",
+      "role": "해결책 제시",
+      "copy": "Hyaluronic prep skin pack Quick booster, 5분 화장 흡수 UP",
+      "share": 8
+     },
+     {
+      "name": "세덤 히알론 패드·부스터 세럼 세트",
+      "role": "근거",
+      "copy": "Sedum hyaluron pad Hydrating touch, Hyaluronic boom serum Water drop, Hyaluronic boom crème, 성분 표기",
+      "share": 10
+     },
+     {
+      "name": "재직스 로즈 라인업(토너·크림·세럼)",
+      "role": "성분 설명",
+      "copy": "Jericho rose PHA toner, Jericho rose crème, Jericho rose bifida serum",
+      "share": 8
+     },
+     {
+      "name": "한정 할인 및 신규회원 단독 혜택",
+      "role": "행동 유도",
+      "copy": "Up to 72% 한정 수량 / 신규회원 단독, Up to 84% 한정 수량 Heartleaf calming Trial kit",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#D4E0F0",
+     "pct": 29
+    },
+    {
+     "hex": "#DEE7F6",
+     "pct": 21
+    },
+    {
+     "hex": "#C8D7E5",
+     "pct": 19
+    },
+    {
+     "hex": "#D1D9E7",
+     "pct": 16
+    },
+    {
+     "hex": "#BAC9C7",
+     "pct": 15
+    }
+   ]
+  },
+  "page_title": "Abib Cosmetic | 미니멀 리미티드 키트 XVI 딥 클렌징",
+  "height_px": 15480,
+  "link_url": "https://abib.co.kr/product/detail.html?product_no=819&cate_no=133&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "aa3ed5b1d875",
+  "brand": "아비브",
+  "channel": "상세페이지",
+  "source_name": "아비브 국내 공식몰",
+  "page_url": "https://abib.co.kr/product/detail.html?product_no=818&cate_no=133&display_group=1",
+  "image_src": "https://abib.co.kr/product/detail.html?product_no=818&cate_no=133&display_group=1",
+  "collected_at": "2026-12-08",
+  "hash": "6d51f0cfc8686af2",
+  "image": "images/aa3ed5b1d875.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아비브",
+   "product": "아비브 미니멀 리미티드 키트 XVI 딥 클렌징 (어크네 폼 클렌저, 딥 클린 폼 클렌저, 시트마스크·젤마스크 라인업, 히알루로닉 세럼·패드·크림 등)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정 수량 + 최대 84% 할인",
+    "secondary": [
+     "신규회원 단독",
+     "사은품 증정",
+     "성분·효능 중심 제품 라인업"
+    ]
+   },
+   "copy": {
+    "main": "Up to 84% 한정 수량",
+    "sub": "미니멀 리미티드 키트 XVI 딥 클렌징 / 신규회원 단독 / Up to 72%",
+    "cta": "신규회원 단독"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 클렌저 제품컷으로 시작해 젤·시트 마스크 패키지를 쌓아 보여주고, 중간부터 할인율·한정 뱃지를 우측 상단에 배치하며, 사은품은 우측 상단 박스로 반복 노출하는 긴 세로 스크롤 구성.",
+   "tone": [
+    "미니멀",
+    "클린",
+    "시원한 블루·그린 무드"
+   ],
+   "target": "클렌징과 수분·진정 케어를 간편하게 시작하려는 20~30대 여성 스킨케어 입문·재구매 고객",
+   "why_it_hooks": "흰색·파스텔 톤의 미니멀 패키지가 시선을 모으고, 'Up to 84%', '한정 수량', '신규회원 단독' 뱃지가 가격 혜택을 즉각 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "그린·블루 클렌저 튜브의 미니멀 제품컷으로 브랜드 톤을 먼저 보여준 뒤 성분 표기로 신뢰를 쌓는다.",
+    "sections": [
+     {
+      "name": "제품 첫 화면",
+      "role": "공감 후킹",
+      "copy": "Abib Acne foam cleanser / Deep clean foam cleanser (성분 표기)",
+      "share": 8
+     },
+     {
+      "name": "마스크 라인업 소개",
+      "role": "해결책 제시",
+      "copy": "PDRN collagen gel mask / Vitamin C collagen gel mask / Collagen gel mask",
+      "share": 12
+     },
+     {
+      "name": "시트 마스크 라인업",
+      "role": "해결책 제시",
+      "copy": "Hyaluronic hydrating / Madecassoside soothing / Vita C brightening sheet mask",
+      "share": 12
+     },
+     {
+      "name": "pH 시트 마스크 및 거미줄 스티커 라인업",
+      "role": "제품 비교",
+      "copy": "Mild acidic pH sheet mask / Gummy sheet mask (Sedum hyaluron, Madecassoside, Heartleaf, Vita, Collagen milk sticker)",
+      "share": 14
+     },
+     {
+      "name": "데일리 픽 및 사은품",
+      "role": "혜택 제시",
+      "copy": "Hyaluronic hydrating sheet mask Daily pick / Heartleaf calming sheet mask Daily pick / Gift",
+      "share": 8
+     },
+     {
+      "name": "히알루로닉 프렙 스킨팩·패드",
+      "role": "해결책 제시",
+      "copy": "Hyaluronic prep skin pack Quick booster / Sedum hyaluron pad Hydrating touch",
+      "share": 10
+     },
+     {
+      "name": "PDRN 앰플 및 세럼",
+      "role": "근거",
+      "copy": "PDRN 4.0 (Sodium DNA) / Hyaluronic boom serum Water drop",
+      "share": 8
+     },
+     {
+      "name": "보습 크림·세럼 구성",
+      "role": "성분 설명",
+      "copy": "Hyaluronic boom crème / Hyaluronic boom serum (Sodium Hyaluronate, Acetyl Glucosamine) / Gift",
+      "share": 8
+     },
+     {
+      "name": "제리코 로즈 라인",
+      "role": "제품 확장",
+      "copy": "Jericho rose PHA toner / Jericho rose crème / Jericho rose bifida serum / Gift",
+      "share": 6
+     },
+     {
+      "name": "할인 혜택 및 한정 수량",
+      "role": "구매 결정",
+      "copy": "Up to 72% 한정 수량 / 신규회원 단독 / Up to 84% 한정 수량 / Heartleaf calming Trial kit",
+      "share": 8
+     },
+     {
+      "name": "트라이얼 키트 마감",
+      "role": "행동 유도",
+      "copy": "Heartleaf calming Trial kit / 신규회원 단독",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#CBD5E4",
+     "pct": 29
+    },
+    {
+     "hex": "#D0DBEC",
+     "pct": 22
+    },
+    {
+     "hex": "#D5DFF0",
+     "pct": 19
+    },
+    {
+     "hex": "#A9C0BF",
+     "pct": 17
+    },
+    {
+     "hex": "#DBE4F4",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "미니멀 리미티드 키트 XVI 딥 클렌징 - 아비브",
+  "height_px": 15480,
+  "link_url": "https://abib.co.kr/product/detail.html?product_no=818&cate_no=133&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "040b646851df",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202607/189ed433445e4db056977a58068c9767.png",
+  "collected_at": "2026-12-08",
+  "hash": "069e969696120002",
+  "image": "images/040b646851df.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "바이오던스",
+   "product": "리쥬버네이팅 캐비어 PDRN 리얼 딥 마스크 (제품 및 바이오던스 캐비어 PDRN 버블 부스터 세트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 중심 상품 컷 (브랜드 패키지 자체를 전면에 배치)",
+    "secondary": [
+     "캐비어·PDRN 성분 명시",
+     "리쥬버네이팅·리바이털라이징 효능 키워드"
+    ]
+   },
+   "copy": {
+    "main": "REJUVENATING CAVIAR PDRN REAL DEEP MASK",
+    "sub": "Rejuvenating, Revitalizing, Vitalizing / NET WT. 1.19 oz (34 g)",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "보라색 마스크 시트 패키지를 중앙에 크게 배치하고, 우측 하단에 버블 부스터 소형 용기를 겹쳐 세트감을 전달하며, 배경은 투명(누끼) 처리되어 있다.",
+   "tone": [
+    "미니멀",
+    "고급스러움",
+    "프렌치 감성"
+   ],
+   "target": "캐비어·PDRN 등 재생 성분에 관심 있고, 집에서 고보습·탄력 케어를 원하는 20~40대 여성 소비자",
+   "why_it_hooks": "단색 라벤더 퍼플 패키지가 흰 배경에서 선명하게 돋보이고, 상단 브랜드 로고와 제품명이 깔끔하게 정돈되어 고급 스킨케어 제품이라는 인상을 준다. 세트 구성 사진이라 구매 가치를 한눈에 전달한다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 73
+    },
+    {
+     "hex": "#9681B5",
+     "pct": 13
+    },
+    {
+     "hex": "#BBA8D4",
+     "pct": 12
+    },
+    {
+     "hex": "#010001",
+     "pct": 1
+    },
+    {
+     "hex": "#000001",
+     "pct": 1
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=708",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "a6706e292a40"
+ },
+ {
+  "id": "8f12b52e80a8",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202611/6ac99cf657f41d0e678a1b19effdc344.png",
+  "collected_at": "2026-12-08",
+  "hash": "08dcc4e6e662787b",
+  "image": "images/8f12b52e80a8.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 홀리데이 콜라겐 기프트 에디션 (포어 퍼펙팅 콜라겐 펩타이드 크림, 콜라겐 펩타이드 아이 패치, 콜라겐 버블 부스터 등 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "성분·효능",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "HOLIDAY COLLAGEN GIFT EDITION",
+    "sub": "Pore Perfecting, Smoothing, Firming",
+    "cta": "홀리데이 콜라겐"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "구성품 3종을 중앙과 좌우에 배치하고, 뒤편 핑크 니트 질감 기프트 박스와 로고 리본을 배경으로 둔 구도이며, 상단에 브랜드명과 에디션명을 크게 두고 우하단에 원형 배지로 '홀리데이 콜라겐'을 얹었다.",
+   "tone": [
+    "홀리데이 감성",
+    "사랑스러움",
+    "부드러운 핑크 럭셔리"
+   ],
+   "target": "연말 선물을 고르는 20~30대 여성 및 콜라겐 기반 모공·탄력 케어에 관심 있는 소비자",
+   "why_it_hooks": "채도 높은 핑크 니트 패턴과 반짝이는 별·글리터 장식이 명절·연말 선물 분위기를 즉각적으로 전달해 시선을 끈다. 여기에 '홀리데이'라는 한정 에디션 문구와 원형 배지가 더해져 선물 수요와 한정감을 동시에 자극한다.",
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 38
+    },
+    {
+     "hex": "#E9C0CD",
+     "pct": 24
+    },
+    {
+     "hex": "#E096A7",
+     "pct": 23
+    },
+    {
+     "hex": "#F3EEF2",
+     "pct": 12
+    },
+    {
+     "hex": "#FDFFFF",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=815",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "0aca5bafd8a7"
+ },
+ {
+  "id": "a6706e292a40",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=708",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=708",
+  "collected_at": "2026-12-08",
+  "hash": "969eacf3b8e611fc",
+  "image": "images/a6706e292a40.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 캐비아 PDRN 리얼 딥 마스크 (4매입) 및 캐비아 PDRN 리포좀 버블 부스터",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "REJUVENATING CAVIAR PDRN REAL DEEP MASK (Rejuvenating, Revitalizing, Vitalizing)",
+    "sub": "CAVIAR PDRN LIPOSOME BUBBLE BOOSTER / 4 SHEETS x NET WT. 1.19 oz (34 g) / NET WT. 4.79 oz (136 g) / NET 3.21 fl.oz. (95 ml)",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 마스크 패키지와 부스터 병을 나란히 배치한 헤더 후, 캐비아 클로즈업과 제품 연출컷, 박스 연출, 모델 착용컷 순으로 세로 나열. 텍스트는 제품 라벨에 한정되고 설명 카피는 이미지 내에 거의 없음.",
+   "tone": [
+    "미니멀",
+    "고급스러움",
+    "몽환적 퍼플"
+   ],
+   "target": "탄력·광채 등 피부 활력 케어에 관심 있고 마스크팩과 부스터 등 홈 스킨케어 루틴을 즐기는 20~40대 여성",
+   "why_it_hooks": "통일된 라벤더 퍼플 톤과 캐비아 알갱이, 물방울·버블 연출이 고급스럽고 몽환적인 인상을 줘 시선을 끕니다. 깨끗한 여백 위 제품 라벨 타이포가 프리미엄 느낌을 강화합니다.",
+   "pdp": {
+    "first_screen_hook": "라벤더 퍼플 배경 위 바이오던스 마스크 패키지와 부스터 병을 나란히 배치해 제품 정체성과 색감으로 첫 시선을 붙잡습니다.",
+    "sections": [
+     {
+      "name": "헤더 제품 노출",
+      "role": "공감 후킹",
+      "copy": "REJUVENATING CAVIAR PDRN REAL DEEP MASK / Rejuvenating, Revitalizing, Vitalizing",
+      "share": 8
+     },
+     {
+      "name": "제품 사용 연출",
+      "role": "라이프스타일 연출",
+      "copy": "<없음: 부스터를 얼굴에 대는 모델컷>",
+      "share": 10
+     },
+     {
+      "name": "부스터 제품 클로즈업",
+      "role": "제품 소개",
+      "copy": "CAVIAR PDRN LIPOSOME BUBBLE BOOSTER / NET 3.21 fl.oz. (95 ml)",
+      "share": 16
+     },
+     {
+      "name": "버블 질감 연출",
+      "role": "제형 시각화",
+      "copy": "<없음: 거품 위 부스터 연출컷>",
+      "share": 12
+     },
+     {
+      "name": "성분 시각화",
+      "role": "성분 설명",
+      "copy": "<없음: 캐비아 알갱이 클로즈업>",
+      "share": 12
+     },
+     {
+      "name": "마스크 패키지 연출",
+      "role": "제품 구성 안내",
+      "copy": "4 SHEETS x NET WT. 1.19 oz (34 g) / NET WT. 4.79 oz (136 g)",
+      "share": 14
+     },
+     {
+      "name": "마스크 착용 연출",
+      "role": "사용법 제안",
+      "copy": "<없음: 시트 착용 모델컷>",
+      "share": 14
+     },
+     {
+      "name": "착용 후 사용감 연출",
+      "role": "사용 장면",
+      "copy": "<없음: 시트를 벗기는 모델컷>",
+      "share": 14
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 58
+    },
+    {
+     "hex": "#E3CBD6",
+     "pct": 23
+    },
+    {
+     "hex": "#8A7498",
+     "pct": 15
+    },
+    {
+     "hex": "#010001",
+     "pct": 4
+    },
+    {
+     "hex": "#000001",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 6880,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=708",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "040b646851df"
+ },
+ {
+  "id": "0aca5bafd8a7",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=815",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=815",
+  "collected_at": "2026-12-08",
+  "hash": "faf07668aaf86c60",
+  "image": "images/0aca5bafd8a7.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 포어 퍼펙팅 콜라겐 펩타이드 크림 (홀리데이 콜라겐 SET 포함)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "200시간 수분 충전 탄력 플럼핑",
+    "secondary": [
+     "단 한 번 사용 피부 윤기(광채) 164% 증가",
+     "공식몰 단독 홀리데이 기획 세트",
+     "메이크업 전 3초 투자"
+    ]
+   },
+   "copy": {
+    "main": "200시간 수분 충전 탄력 플럼핑 크림",
+    "sub": "탄력 코팅막으로 오랫동안 매끈하게 / 단 한 번만 사용해도 피부 윤기(광채) 164% 증가",
+    "cta": "공식몰 단독기획 홀리데이 콜라겐 SET (콜라겐 크림 50ml + 콜라겐 아이패치 + 콜라겐 버블 부스터 30ml)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 홀리데이 세트 기획을 배치하고, 이어서 제품 단독컷과 큰 헤드라인 카피를 중앙 정렬로 쌓은 뒤, 메이크업 고민 공감 말풍선, 전후 피부결 비교, 모델컷으로 이어지는 세로 스크롤 구조.",
+   "tone": [
+    "청초·부드러움",
+    "깨끗한 피부 감성",
+    "홀리데이 기획감"
+   ],
+   "target": "메이크업이 들뜨고 피부결이 거칠어 보이는 것을 고민하는 20~50대 여성 소비자",
+   "why_it_hooks": "핑크·화이트 톤의 부드러운 배경 위에 큰 헤드라인 숫자(200시간, 164%)가 한눈에 들어오고, 상단 홀리데이 세트 기획이 시즌 한정감을 더해 시선을 잡습니다.",
+   "pdp": "{\"first_screen_hook\": \"홀리데이 콜라겐 SET 기획 이미지와 핑크 CTA 박스로 한정 구성을 먼저 보여주어 구매 욕구를 자극합니다.\", \"sections\": [{\"name\": \"홀리데이 세트 오퍼\", \"role\": \"구매 결정(기획 구성 제시)\", \"copy\": \"Biodance 홀리데이 콜라겐 SET / 공식몰 단독기획 / 콜라겐 크림 50ml + 콜라겐 아이패치 + 콜라겐 버블 부스터 30ml\", \"share\": 8}, {\"name\": \"메인 헤드라인\", \"role\": \"해결책 제시\", \"copy\": \"탄력 코팅막으로 오랫동안 매끈하게 / 200시간 수분 충전 탄력 플럼핑 크림\", \"share\": 10}, {\"name\": \"제품 소개\", \"role\": \"제품 노출\", \"copy\": \"바이오던스 포어 퍼펙팅 콜라겐 펩타이드 크림 / Pore Perfecting Collagen Peptide Cream\", \"share\": 10}, {\"name\": \"메이크업 고민 공감\", \"role\": \"공감 후킹\", \"copy\": \"화장 전 마지막 한 겹, 착붙 메이크업의 시작! / 파데 모공 부각, 메이크업 뜨기 시작, 피부결이 거칠어요\", \"share\": 10}, {\"name\": \"핵심 원리 설명\", \"role\": \"해결책 제시\", \"copy\": \"들뜸 없는 매끈한 메이크업의 핵심은 속부터 꽉 채운 탄력·수분막!\", \"share\": 6}, {\"name\": \"전후 비교\", \"role\": \"근거(시각 비교)\", \"copy\": \"탄력 저하형 피부 vs 탄력이 채워진 피부 (이해를 돕기 위한 사진, 개인차 있을 수 있음)\", \"share\": 8}, {\"name\": \"임상 수치\", \"role\": \"근거(임상)\", \"copy\": \"단 한 번만 사용해도 피부 윤기(광채) 164% 증가 / P&K 피부임상연구센터, 20~59세 여성 21명, 25.02.19~25.03.25\", \"share\": 12}, {\"name\": \"모델 연출\", \"role\": \"감성 연출·이미지 강화\", \"copy\": \"모델 컷 (글자 없음)\", \"share\": 14}, {\"name\": \"볼륨 탄력 소구\", \"role\": \"행동 유도 전 소구\", \"copy\": \"메이크업 전 딱 3초만 투자하세요 / 볼륨 탄력이 도톰하게 감싸는 밀착력의 차이\", \"share\": 8}], \"proofs\": {\"임상 시험\": true, \"성분 설명\": false, \"비포애프터\": true, \"리뷰 캡처\": false, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#EDE2DC",
+     "pct": 32
+    },
+    {
+     "hex": "#C58C97",
+     "pct": 19
+    },
+    {
+     "hex": "#EEE8E5",
+     "pct": 17
+    },
+    {
+     "hex": "#E9D7DB",
+     "pct": 16
+    },
+    {
+     "hex": "#F5E1DC",
+     "pct": 16
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 6586,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=815",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "8f12b52e80a8"
+ },
+ {
+  "id": "527cfc19ea94",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=335",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=335",
+  "collected_at": "2026-12-08",
+  "hash": "889854e17eecccec",
+  "image": "images/527cfc19ea94.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 콜라겐 팩 투 폼 클렌저",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "세안 후에도 당김 없이 촉촉한 젤라또 팩 클렌저 (수분 가득 흡착 클렌징)",
+    "secondary": [
+     "단 1회 사용 100% 만족",
+     "수분 보유력 34.74% 개선",
+     "8,000만장 판매 콜라겐 팩 레시피",
+     "저자극·미산성·알레르기 유발 성분 26종 테스트 완료"
+    ]
+   },
+   "copy": {
+    "main": "세안 후에도 당김없이 촉촉 젤라또 팩클렌저",
+    "sub": "바이오던스 콜라겐 팩 투 폼 클렌져 / 단 1회 사용만으로 100% 만족하는 효과! / 수분 가득 흡착 클렌징 / 8,000만장 판매한 콜라겐 팩 바이오던스만의 레시피 그대로!",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 대형 헤드라인과 제품명을 배치하고, 그 아래 분홍 톤 배경 위에 제품 튜브 2개를 세워 보여주는 구성. 이후 섹션마다 성분 근거(수분 측정 이미지, pH 바), 사용 장면, 체크리스트가 순서대로 이어짐",
+   "tone": [
+    "청초한",
+    "촉촉한",
+    "임상 신뢰감"
+   ],
+   "target": "세안 후 당김과 자극에 민감하고 수분 공급과 모공 케어를 중시하는 20~50대 여성",
+   "why_it_hooks": "‘당김 없는 촉촉함’이라는 구체적 불편 해소 메시지를 분홍 젤라또 질감 비주얼과 결합해 한눈에 제품 특징을 전달합니다. 상단 큰 헤드라인이 첫 시선을 잡고 '100%' 수치가 신뢰를 빠르게 높입니다.",
+   "pdp": {
+    "first_screen_hook": "‘세안 후에도 당김없이 촉촉’이라는 대형 헤드라인과 분홍 톤 제품 튜브 2개가 한 화면에 들어와 촉촉한 질감과 제품을 동시에 전달합니다.",
+    "sections": [
+     {
+      "name": "히어로 헤드라인",
+      "role": "공감 후킹",
+      "copy": "세안 후에도 당김없이 촉촉 젤라또 팩클렌저 / 바이오던스 콜라겐 팩 투 폼 클렌져",
+      "share": 8
+     },
+     {
+      "name": "1회 사용 만족도",
+      "role": "사회적 증거",
+      "copy": "단 1회 사용만으로 100% 만족하는 효과!",
+      "share": 12
+     },
+     {
+      "name": "임상 결과 수치",
+      "role": "근거",
+      "copy": "사용 후 수분 충전감 100%, 자극 적음 100%, 노폐물 세정감 100%, 모공 개선감 100%, 탄력감 100% (설문자 주관적 의견, 휴면 피부임상센터 40~60대 여성 23명)",
+      "share": 13
+     },
+     {
+      "name": "수분 흡착 클렌징 소개",
+      "role": "해결책 제시",
+      "copy": "수분 가득 흡착 클렌징 / 8,000만장 판매한 콜라겐 팩 바이오던스만의 레시피 그대로!",
+      "share": 10
+     },
+     {
+      "name": "제품 질감·포인트 요약",
+      "role": "제품 설명",
+      "copy": "Point1 자극없이 촉촉하게 수분 가득 클렌징 / Point2 블랙·화이트헤드 강력 흡착 쫀득 젤라또 제형 / Point3 콜라겐 No.1 바이오던스만의 레시피로 모공 탄력 부스팅",
+      "share": 12
+     },
+     {
+      "name": "저자극 근거",
+      "role": "공감 후킹·근거",
+      "copy": "속당김 걱정 NO 저자극 촉촉 클렌징",
+      "share": 6
+     },
+     {
+      "name": "수분 보유력 측정",
+      "role": "근거",
+      "copy": "세안 후에도 당김 없이 촉촉하게 수분 잠금 / 수분 보유력 34.74% 개선 (사용 전 vs 1회 사용 후 이미지)",
+      "share": 9
+     },
+     {
+      "name": "pH 밸런스 안심",
+      "role": "근거",
+      "copy": "건강한 피부의 pH 밸런스로 자극 걱정 없이 안심 클렌징 / 피부를 위한 최적의 pH를 담은 미산성 포뮬러",
+      "share": 8
+     },
+     {
+      "name": "사용법·성분 청결",
+      "role": "사용 장면·신뢰",
+      "copy": "매일 쓰는 클렌저니까 성분도 Clean하게",
+      "share": 10
+     },
+     {
+      "name": "안전성 체크리스트",
+      "role": "인증·안전성",
+      "copy": "인공 향료 무첨가 / 저자극 테스트 완료 / 알레르기 유발 성분 26가지 테스트 완료",
+      "share": 6
+     },
+     {
+      "name": "제품 스펙",
+      "role": "구매 결정",
+      "copy": "Pore Perfecting, Deep Cleansing / 150ml / NET 5.07 fl.oz.",
+      "share": 6
+     }
+    ]
+   },
+   "proofs": {
+    "임상 시험": true,
+    "성분 설명": true,
+    "비포애프터": true,
+    "리뷰 캡처": false,
+    "수상·랭킹": false,
+    "전문가 추천": false,
+    "인증 마크": false,
+    "모델·셀럽": false
+   },
+   "palette": [
+    {
+     "hex": "#EFDDE3",
+     "pct": 27
+    },
+    {
+     "hex": "#FFF9FB",
+     "pct": 26
+    },
+    {
+     "hex": "#F9F1F5",
+     "pct": 20
+    },
+    {
+     "hex": "#D8B4BB",
+     "pct": 18
+    },
+    {
+     "hex": "#FDFCFB",
+     "pct": 9
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 11435,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=335",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "3905ba305b48"
+ },
+ {
+  "id": "ab9bbd89513c",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/874989757ae40733afc9bc675b95c9ba.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "1119051b1d1c5d19",
+  "image": "images/ab9bbd89513c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이즈앤트리",
+   "product": "야생 마 뿌리 비건 밀크 클렌저 (YAM ROOT VEGAN MILK CLEANSER, 220ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "성분·효능",
+     "비건"
+    ]
+   },
+   "copy": {
+    "main": "YAM ROOT VEGAN MILK CLEANSER",
+    "sub": "마 뿌리 성분 · 비건 · 보습 클렌징 (작은 글씨 라벨 문구 기준, 판독 제한적)",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "펌프형 제품 용기를 화면 우측 중앙에 배치하고, 흰 우유 질감의 물결 형태가 제품을 감싸며 좌측은 밝은 여백으로 비워 텍스트 공간을 확보했다.",
+   "tone": [
+    "청초함",
+    "부드러움",
+    "자연친화"
+   ],
+   "target": "자극 없이 부드럽게 클렌징하고 보습까지 원하는 민감성·건성 피부의 20~40대 여성 소비자",
+   "why_it_hooks": "순백의 우유 질감이 제품을 감싸는 연출이 '부드러움'과 '순한 클렌징'을 직관적으로 전달한다. 채도가 낮은 밝은 배경과 제품명 라벨의 베이지 톤이 깔끔하고 고급스러운 인상을 준다.",
+   "palette": [
+    {
+     "hex": "#E9DFD6",
+     "pct": 32
+    },
+    {
+     "hex": "#F8F6F4",
+     "pct": 25
+    },
+    {
+     "hex": "#ECE8E4",
+     "pct": 24
+    },
+    {
+     "hex": "#E4DFD8",
+     "pct": 10
+    },
+    {
+     "hex": "#D9D1C8",
+     "pct": 8
+    }
+   ]
+  },
+  "alt": "유튜버 1위 추천템",
+  "link_url": "https://isntree.com/product/11-%ED%99%94%ED%95%B4-1%EB%93%B1-%EC%B0%B8%EB%A7%88-%EB%B9%84%EA%B1%B4-%EB%B0%80%ED%81%AC-%ED%81%B4%EB%A0%8C%EC%A0%80-220ml/115/category/42/display/1/",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f2ae689b2666",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/819953421838d990895a052ed6c6deea.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "030d2c0d2d2c2cad",
+  "image": "images/f2ae689b2666.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "GIM PDRN BOOSTING GLOW PAD (김 PDRN 부스팅 글로우 패드)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 케이스를 화면 중앙 우측에 배치하고, 김 패드 여러 장을 쌓아 올린 더미를 케이스 아래에 받쳐 세웠으며, 좌측은 여백으로 비워 둠. 패드에서 액상이 흘러내리는 모습을 함께 연출함.",
+   "tone": [
+    "청량·수분감",
+    "미니멀",
+    "자연 친화"
+   ],
+   "target": "촉촉하고 맑은 광채 피부를 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "민트빛 배경 위에 짙은 녹색 김 패드가 쌓여 있고 액체가 흘러내리는 장면이 독특해 시선을 끈다. 'PDRN' 성분명이 담긴 케이스 디자인과 여백 많은 구도가 제품의 존재감을 강조한다.",
+   "palette": [
+    {
+     "hex": "#DFEFF3",
+     "pct": 27
+    },
+    {
+     "hex": "#EBF4F6",
+     "pct": 22
+    },
+    {
+     "hex": "#E4F3F6",
+     "pct": 21
+    },
+    {
+     "hex": "#ECF2F6",
+     "pct": 18
+    },
+    {
+     "hex": "#849B9F",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "LET'S DIVE INTO GIM-PRESSIVE SKIN!",
+  "link_url": "https://isntree.com/product/list.html?cate_no=127",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "042542adac43",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/8720b92f7147cbcc91a1c0a8e15fa4a3.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "1c1a1e1c14182829",
+  "image": "images/042542adac43.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "어니언 넥사필 버블 토너 (ONION NEXPAS BUBBLE TONER)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품을 우측 중앙에 기울여 배치하고, 주변에 거품 오브젝트를 흩뿌려 좌측 여백을 비워둔 구도",
+   "tone": [
+    "청량감",
+    "부드러움",
+    "미니멀"
+   ],
+   "target": "거품 타입 토너로 가볍게 피부결을 관리하고 싶은 20~30대 여성 소비자",
+   "why_it_hooks": "연보라 배경 위에 떠 있는 거품 오브젝트와 기울어진 짙은 보라색 용기가 대비를 이루어 시선을 제품으로 끕니다. 거품 콘셉트가 제품명과 직결되어 제형을 직관적으로 전달합니다.",
+   "palette": [
+    {
+     "hex": "#EDEAFD",
+     "pct": 25
+    },
+    {
+     "hex": "#F4F2FE",
+     "pct": 25
+    },
+    {
+     "hex": "#E5E0FD",
+     "pct": 23
+    },
+    {
+     "hex": "#E8E4FD",
+     "pct": 16
+    },
+    {
+     "hex": "#CBC3DF",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "흔적 집중 케어",
+  "link_url": "https://isntree.com/product/%EC%96%B4%EB%8B%88%EC%96%B8-%EB%89%B4%ED%8E%98%EC%96%B4-%EB%B2%84%EB%B8%94-%ED%86%A0%EB%84%88-100ml/600/category/42/display/1/",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "0c7692c1f14a",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/dc04c5d944a3d35b2c82be00cd1f8644.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "1313120618180303",
+  "image": "images/0c7692c1f14a.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "얌루트 비건 클렌징 라인 (밀크 클렌저, 클렌징 밤, 폼 클렌저, 로션 등 6종)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품군 연출",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "베이지 단색 배경 우측에 6종 제품을 일렬로 배치하고 좌측 대부분은 여백으로 비워둠",
+   "tone": [
+    "미니멀",
+    "내추럴",
+    "부드러운 베이지"
+   ],
+   "target": "성분 중심의 순한 클렌징과 비건 제품을 선호하는 20~30대 여성 소비자",
+   "why_it_hooks": "홍보 카피나 할인 문구 없이 통일된 베이지·아이보리 톤의 제품 라인업만 보여주는 이미지입니다. 같은 색감으로 라인 전체를 한눈에 보여주는 구성이 브랜드 세계관을 전달합니다.",
+   "palette": [
+    {
+     "hex": "#EFE3D7",
+     "pct": 39
+    },
+    {
+     "hex": "#EFE4D9",
+     "pct": 22
+    },
+    {
+     "hex": "#EBE3D9",
+     "pct": 17
+    },
+    {
+     "hex": "#F1EDE8",
+     "pct": 16
+    },
+    {
+     "hex": "#DED5CB",
+     "pct": 6
+    }
+   ]
+  },
+  "alt": "안동 참마에서 찾은 장벽케어 ",
+  "link_url": "https://isntree.com/product/list.html?cate_no=75",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "910b63d2e4dd",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/8cbd82d91a7a172d4742a0060aae46c1.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "000008080c0c3426",
+  "image": "images/910b63d2e4dd.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "울트라 저분자 히알루론산 토너 및 세럼 (ULTRA-LOW MOLECULE HYALURONIC ACID)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 두 개(토너·세럼)를 화면 우측 중심에 배치하고, 좌측 상단은 여백으로 비워 두었으며, 투명 아크릴 구체를 전경에 배치해 깊이감을 줌.",
+   "tone": [
+    "청량",
+    "투명감",
+    "수분·깨끗함"
+   ],
+   "target": "수분 부족과 건조함에 민감한 20~30대 여성 중 가볍고 촉촉한 수분 케어 제품을 찾는 소비자",
+   "why_it_hooks": "하늘색 계열의 맑은 배경과 투명한 제품·아크릴 소품이 '수분감'과 '청량함'을 시각적으로 즉시 전달합니다. 텍스트 없이도 제품 라인업이 한눈에 들어옵니다.",
+   "palette": [
+    {
+     "hex": "#9AB6C1",
+     "pct": 33
+    },
+    {
+     "hex": "#8EA9B4",
+     "pct": 20
+    },
+    {
+     "hex": "#ACC4CD",
+     "pct": 19
+    },
+    {
+     "hex": "#C3D4DB",
+     "pct": 16
+    },
+    {
+     "hex": "#D2DFE4",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "산뜻 촉촉 속보습케어",
+  "link_url": "https://isntree.com/product/list.html?cate_no=70",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "2f9890f0a013",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/74299167214340f12a3f44f46270b1f5.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "105a1a58581c0d0c",
+  "image": "images/2f9890f0a013.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "얌루트 비건 배리어 로션 플루이드 (YAM ROOT VEGAN BARRIER LOTION FLUID)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 질감·비주얼 연출 (크리미한 로션이 흐르는 모션 연출)",
+    "secondary": [
+     "성분·효능 (얌루트 / 배리어 케어 문구)"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품을 우측에 비스듬히 띄워 배치하고, 좌측은 여백으로 비워 두었으며, 흰색 로션이 곡선으로 휘감기는 질감 연출을 배경으로 사용함",
+   "tone": [
+    "청초함",
+    "부드러움",
+    "내추럴"
+   ],
+   "target": "민감하고 건조한 피부를 위해 순한 비건 보습 제품을 찾는 20~30대 여성",
+   "why_it_hooks": "크림 같은 로션이 공중에서 흐르는 듯한 연출이 부드러운 질감을 직관적으로 보여주고, 아이보리 톤의 여백이 제품을 돋보이게 합니다. 글자가 거의 없어 제품 자체에 시선이 머뭅니다.",
+   "palette": [
+    {
+     "hex": "#FFFDFA",
+     "pct": 28
+    },
+    {
+     "hex": "#FFF7EB",
+     "pct": 25
+    },
+    {
+     "hex": "#FFFAF1",
+     "pct": 19
+    },
+    {
+     "hex": "#FEF7EB",
+     "pct": 14
+    },
+    {
+     "hex": "#E8DFCF",
+     "pct": 14
+    }
+   ]
+  },
+  "alt": "보들보들 수분결 셋업",
+  "link_url": "https://isntree.com/product/%EC%B0%B8%EB%A7%88-%EB%B9%84%EA%B1%B4-%EB%B2%A0%EB%A6%AC%EC%96%B4-%EB%A1%9C%EC%85%98-%ED%94%8C%EB%A3%A8%EC%9D%B4%EB%93%9C-220ml/610/category/42/display/1/",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "c0f42121b064",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261207/9eeae1853b28189ef2e57c8b3ba1e833.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "452732180d0d0c0c",
+  "image": "images/c0f42121b064.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "얌 루트 비건 pH 밸런싱 클렌저 (YAM ROOT VEGAN pH-BALANCING CLEANSER, 120ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품컷",
+    "secondary": [
+     "성분·효능",
+     "비건"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰색 배경 우측에 제품 튜브를 기울여 배치하고, 하단에 얌(마) 슬라이스와 크림 질감 거품을 연출해 좌측 여백을 넓게 남김.",
+   "tone": [
+    "청결감",
+    "내추럴",
+    "미니멀"
+   ],
+   "target": "자극 없이 순하게 세안하고 싶은 민감성 피부 및 비건 성분을 선호하는 20~30대 여성",
+   "why_it_hooks": "흰색 배경과 크림 질감 거품, 얌 슬라이스가 '순하고 깨끗한 세안'을 직관적으로 전달합니다. 기울어진 튜브가 역동감을 더해 시선을 제품으로 끌어당깁니다.",
+   "palette": [
+    {
+     "hex": "#EFE9E5",
+     "pct": 29
+    },
+    {
+     "hex": "#F0EEED",
+     "pct": 22
+    },
+    {
+     "hex": "#F2F1F5",
+     "pct": 22
+    },
+    {
+     "hex": "#F7F7FA",
+     "pct": 14
+    },
+    {
+     "hex": "#E4DAD1",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "세안 후에도 당김 없이",
+  "link_url": "https://isntree.com/product/%EC%B0%B8%EB%A7%88-%EB%B9%84%EA%B1%B4-%EC%95%BD%EC%82%B0%EC%84%B1-%ED%81%B4%EB%A0%8C%EC%A0%80-120ml/551/category/42/display/1/",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "9a9df6dfa02b",
+  "brand": "아이소이",
+  "channel": "공식몰",
+  "source_name": "아이소이 국내 공식몰",
+  "page_url": "https://isoi.co.kr/",
+  "image_src": "https://cfront.isoi.co.kr/renewal_2026/board/donation/donation_20261207111930_8570.jpg?_=202612081001",
+  "collected_at": "2026-12-08",
+  "hash": "326d6d6ce4e46969",
+  "image": "images/9a9df6dfa02b.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아이소이",
+   "product": "<UNKNOWN>",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "모델",
+   "layout": "두 인물을 화면 중앙에 나란히 배치하고, 오른쪽 인물이 꽃다발과 상패처럼 보이는 물건을 들고 있는 구도이며 텍스트나 제품 배치는 없음",
+   "tone": [
+    "격식 있는",
+    "따뜻한",
+    "공식 행사"
+   ],
+   "target": "브랜드 공식 채널을 찾는 일반 소비자 (단, 이미지 자체는 화장품 광고와 무관한 기념 촬영으로 보임)",
+   "why_it_hooks": "화장품 광고라기보다 시상이나 기념 행사 사진에 가깝습니다. 브랜드 광고 이미지로 쓰기에는 제품·카피·혜택 정보가 없어 후킹 요소를 찾기 어렵습니다.",
+   "palette": [
+    {
+     "hex": "#E9D5C7",
+     "pct": 31
+    },
+    {
+     "hex": "#EDD9CA",
+     "pct": 21
+    },
+    {
+     "hex": "#542A27",
+     "pct": 21
+    },
+    {
+     "hex": "#D8AF9C",
+     "pct": 16
+    },
+    {
+     "hex": "#F1DED1",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "[보도자료] 이진민 아이소이 대표, 대한민국6·25참전유공자회 감사패 수상(한경닷컴 26.12.04)",
+  "link_url": "https://www.isoi.co.kr/icontents/channel_view?no=175868",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "efd7abfe65fd",
+  "brand": "아이소이",
+  "channel": "공식몰",
+  "source_name": "아이소이 국내 공식몰",
+  "page_url": "https://isoi.co.kr/",
+  "image_src": "https://cfront.isoi.co.kr/data/2026/09/09/202609091041141211347894.jpg?_=202612081001",
+  "collected_at": "2026-12-08",
+  "hash": "1aaaab9b969efa69",
+  "image": "images/efd7abfe65fd.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아이소이",
+   "product": "대한민국 아이소이 25주년 기념 기부 전달식 (현금/물품 1억원 기부)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "인증·임상",
+    "secondary": [
+     "사은품",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "당신이 지켜주신 대한민국 아이소이가 기억하겠습니다",
+    "sub": "IS-25 창립 25주년 기념 현금/물품 1억원 기부",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "가운데 두 인물이 기부 증서 패널을 함께 들고 서 있고, 양옆에 태극기와 대한민국 6.25 참전 관련 깃발을 배치해 패널 문구가 시선의 중심이 되도록 구성함",
+   "tone": [
+    "감사",
+    "진중함",
+    "애국"
+   ],
+   "target": "브랜드 사회공헌 활동에 공감하는 중장년층 및 국내 소비자 전반",
+   "why_it_hooks": "태극기와 참전 깃발, 제복 차림의 어르신이 등장해 시각적 신뢰감과 상징성이 강하다. 정형화된 할인 문구 대신 감사 메시지와 1억원 기부라는 구체적 수치가 진정성을 전달해 눈길을 끈다.",
+   "palette": [
+    {
+     "hex": "#CCBCAE",
+     "pct": 25
+    },
+    {
+     "hex": "#B68C75",
+     "pct": 24
+    },
+    {
+     "hex": "#412030",
+     "pct": 22
+    },
+    {
+     "hex": "#E0D3C8",
+     "pct": 17
+    },
+    {
+     "hex": "#F1E7DE",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "[보도자료] 아이소이, 6·25참전유공자회에 7800만원 상당 물품 등 1억여 원 추석 선물 기부 (문화일보 26.09.07)",
+  "link_url": "https://www.isoi.co.kr/icontents/channel_view?no=175762",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "92a6f1be8484",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1796Li689449670.webp",
+  "collected_at": "2026-12-08",
+  "hash": "170b1b1b1e1c1800",
+  "image": "images/92a6f1be8484.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "토니모리 세라마이드 하이드레이팅 버블 세럼 (100ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "CERAMIDE HYDRATING BUBBLE SERUM",
+    "sub": "1% Collagen Water + 5 Types of Ceramide",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품을 사선으로 기울여 화면 중앙 우측에 배치하고, 물방울과 거품이 흐르는 핑크빛 배경으로 수분감을 강조",
+   "tone": [
+    "촉촉함",
+    "청량함",
+    "여성스러운 핑크 무드"
+   ],
+   "target": "건조하고 수분 부족을 느끼는 민감·건성 피부를 가진 20~30대 여성",
+   "why_it_hooks": "핑크 톤의 물결과 거품 배경이 제품의 '수분 거품 세럼' 콘셉트를 시각적으로 전달해 촉촉함을 즉각 떠올리게 합니다. 사선으로 기운 제품 구도가 역동성을 주어 시선을 끕니다.",
+   "palette": [
+    {
+     "hex": "#E9E5E6",
+     "pct": 26
+    },
+    {
+     "hex": "#DDC7CF",
+     "pct": 24
+    },
+    {
+     "hex": "#C78587",
+     "pct": 20
+    },
+    {
+     "hex": "#D4ADB2",
+     "pct": 16
+    },
+    {
+     "hex": "#E1B1B8",
+     "pct": 14
+    }
+   ]
+  },
+  "alt": "겨울 보습 공식\n수분 집중 케어💙",
+  "link_url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26120715370506970&slide=1-5",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "160a6f46baf2",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1796ZD620087940.webp",
+  "collected_at": "2026-12-08",
+  "hash": "3ada554d0d091200",
+  "image": "images/160a6f46baf2.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토니모리",
+   "product": "아줄렌 진정 토너/에센스, 프리미엄 아이크림(추정), 기미야 화이트닝 세럼, 블랙티 인텐스 리페어 세럼 등 토니모리 제품군",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "UP TO 81%",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "우스꽝스러운 우표(스탬프) 모양 카드들이 기울어져 격자처럼 배열되고, 각 카드에 제품을 배치하며 'UP TO 81%' 할인 문구를 반복 노출한다. 상단 일부는 잘려 있다.",
+   "tone": [
+    "레트로 생활감",
+    "발랄함",
+    "세일 긴박감"
+   ],
+   "target": "할인 혜택에 민감하고 다양한 토니모리 제품을 둘러보며 구매를 고민하는 20~30대 여성 소비자",
+   "why_it_hooks": "진한 레드와 핑크의 대비 속에 최대 81%라는 큰 할인 숫자가 반복되어 즉시 혜택을 인지하게 합니다. 우표 스탬프 형태의 카드와 제품 사진이 결합되어 시선이 자연스럽게 여러 제품으로 이동합니다.",
+   "palette": [
+    {
+     "hex": "#D69E9A",
+     "pct": 29
+    },
+    {
+     "hex": "#5B0C04",
+     "pct": 25
+    },
+    {
+     "hex": "#510A04",
+     "pct": 18
+    },
+    {
+     "hex": "#8B373B",
+     "pct": 16
+    },
+    {
+     "hex": "#6E1514",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "연말 선물도\n토니모리와 함께!",
+  "link_url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26120415370206969&slide=2-5",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "689ffcd4c3e7",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/2x-vitamin-c-toning-ampoule-special-set-thumb-00-02.webp",
+  "collected_at": "2026-12-08",
+  "hash": "00070f0f07070600",
+  "image": "images/689ffcd4c3e7.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토니모리",
+   "product": "비타민 C 토닝 앰플 기획 세트 (토닝 앰플 50ml + 수분 크림 30ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "한정·마감",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "속부터 차오르는 미백 광채 피부",
+    "sub": "비타민 C 토닝 앰플 기획 세트 / Brightening · Moisturizing · Glowing",
+    "cta": "VITAMIN C TONING AMPOULE SPECIAL SET"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "좌측 상단 헤드카피 아래 제품 앰플을 좌측 중앙에 배치하고, 우측에 수분 크림 튜브를 세워 세트 구성을 보여주며, 우측 상단 LIMITED 원형 배지로 한정 구성을 강조하고 하단 파란 띠에 세트명을 배치함.",
+   "tone": [
+    "상큼·청량",
+    "밝고 화사함",
+    "깨끗한 미백 무드"
+   ],
+   "target": "비타민 C 기반의 미백·광채 케어를 원하는 20~30대 여성 소비자로, 기획 세트로 저렴하게 두 제품을 써보고 싶은 사용자.",
+   "why_it_hooks": "노란색 바탕과 큰 '2X' 비타민 C 표기가 밝고 따뜻한 첫인상을 주며, 'LIMITED' 원형 배지가 한정 세트라는 긴박감을 더해 시선을 붙잡습니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 61
+    },
+    {
+     "hex": "#F9F1A3",
+     "pct": 26
+    },
+    {
+     "hex": "#869269",
+     "pct": 9
+    },
+    {
+     "hex": "#010001",
+     "pct": 4
+    },
+    {
+     "hex": "#000001",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "2X(투엑스) 비타민C 토닝 앰플 기획세트 이미지",
+  "link_url": "https://tonymoly.com/products/2x-vitamin-c-toning-ampoule-special-set.do?i_sProductcd=TM20230502000145505",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5f83ffafb0c9",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/gimiya-whitening-special-set2-thumb-00-01.webp",
+  "collected_at": "2026-12-08",
+  "hash": "61d4f8b8f2c24532",
+  "image": "images/5f83ffafb0c9.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토니모리",
+   "product": "기미야 미백 스페셜 기획 세트 (미백 세럼, 미백 크림, 미백 톤업 선크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "한정·마감",
+     "인증·임상"
+    ]
+   },
+   "copy": {
+    "main": "#잡티미백 #기미완전정복",
+    "sub": "GIMIYA WHITENING SPECIAL SET / 기미야 미백 스페셜 기획 세트 / 기미&잡티 완화 / 영양&탄력 농축",
+    "cta": "SPECIAL SET"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 다크 배경에 해시태그형 굵은 헤드카피를 배치하고, 그 아래 세 제품(세럼·크림·선크림)을 나란히 중앙 정렬하며, 우측 상단에 SPECIAL SET 뱃지를 겹쳐 세트 구성을 강조한다.",
+   "tone": [
+    "고급스러운",
+    "미니멀",
+    "전문적"
+   ],
+   "target": "기미·잡티 고민이 있어 미백 기능성 제품을 한 번에 갖추고 싶은 20~40대 여성 소비자",
+   "why_it_hooks": "검정 배경과 흰 글씨의 강한 명암 대비 속에 '#기미완전정복'이라는 직접적인 고민 해결형 카피가 먼저 눈에 들어온다. 세트 구성을 뱃지로 시각화해 여러 제품을 한 번에 살 수 있다는 가치를 전달한다.",
+   "palette": [
+    {
+     "hex": "#F7F6F2",
+     "pct": 51
+    },
+    {
+     "hex": "#292627",
+     "pct": 29
+    },
+    {
+     "hex": "#666463",
+     "pct": 10
+    },
+    {
+     "hex": "#FEFEFD",
+     "pct": 9
+    },
+    {
+     "hex": "#F6F6F4",
+     "pct": 1
+    }
+   ]
+  },
+  "alt": "기미야 미백 스페셜 기획 세트 이미지",
+  "link_url": "https://tonymoly.com/products/gimiya-whitening-special-set2.do?i_sProductcd=TM20250131000150523",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6c838fb73c42",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/display/banner/85eda3c2-2536-4511-8cb9-122ec64f5f0d.png",
+  "collected_at": "2026-12-08",
+  "hash": "80cea1ab3ebdb31c",
+  "image": "images/6c838fb73c42.jpg",
+  "analysis": null,
+  "alt": "1208~1227 삼성카드",
+  "link_url": "https://www.innisfree.com/kr/ko/ca/event/106835",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "ebc3cbab317f",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/display/popup/2026/12/98973214-ff21-4d05-81da-f025efa0d160.png",
+  "collected_at": "2026-12-08",
+  "hash": "f96d1dc3e765676f",
+  "image": "images/ebc3cbab317f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "그린티클럽 키트 (그린티 세라마이드 밀크, 포레스트 포 맨 안티에이징 올인원 에센스, 그린티 세라마이드 미스트, 하이드로겔 마스크 시트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "사은품",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "그린티클럽 키트 지금 신청하세요!",
+    "sub": "2026 하반기 멤버십 기프트",
+    "cta": "지금 신청하세요!"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "좌측 상단에 멤버십 기프트 문구와 대형 헤드카피를 배치하고, 우측 상단 붉은 원형 'ONLY 그린티클럽' 뱃지로 시선을 끈다. 하단 우측에 키트 제품 4종을 나란히 배치하고 짙은 녹색 배경으로 제품이 돋보이게 했다.",
+   "tone": [
+    "청량",
+    "프리미엄",
+    "자연주의"
+   ],
+   "target": "이니스프리 멤버십 회원 중 그린티 라인을 사용 중이거나 관심 있는 20~40대 스킨케어 소비자",
+   "why_it_hooks": "붉은 원형 'ONLY' 뱃지가 짙은 녹색 배경에서 강한 대비를 이루어 가장 먼저 눈에 들어온다. 멤버십 한정 기프트라는 희소성 메시지가 신청 행동을 유도한다.",
+   "palette": [
+    {
+     "hex": "#416E5A",
+     "pct": 27
+    },
+    {
+     "hex": "#052019",
+     "pct": 24
+    },
+    {
+     "hex": "#0D2E24",
+     "pct": 22
+    },
+    {
+     "hex": "#A3C1A6",
+     "pct": 20
+    },
+    {
+     "hex": "#32312C",
+     "pct": 7
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.innisfree.com/kr/ko/ca/event/106906",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "13724fb10d3e",
+  "brand": "메디큐브",
+  "channel": "공식몰",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/",
+  "image_src": "https://themedicube.co.kr/web/upload/popup/2026/261207_ager2set_pop.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "90326b59115353d3",
+  "image": "images/13724fb10d3e.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "탄력 부스터 2종 세트 (부스터 디바이스 + 스킨케어 패키지)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "사은품",
+     "한정·마감",
+     "연말 시즌 프로모션"
+    ]
+   },
+   "copy": {
+    "main": "탄력 부스터 2종 세트 15% 할인+고기능 패키지",
+    "sub": "연말결산 | 12.7 - 12.28 10AM",
+    "cta": "최초 증정"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "우측에 핑크 부스터 디바이스를 리본 장식과 함께 세로로 배치하고, 좌측 상단에 사은품 구성품을 모아 두었으며, 좌하단에 '15%'를 가장 크게 강조한 헤드카피를 배치했다.",
+   "tone": [
+    "크리스마스·연말 감성",
+    "프리미엄",
+    "핑크 럭셔리"
+   ],
+   "target": "연말 선물이나 자기관리용 제품을 찾는 20~40대 여성 소비자로, 탄력 관리 기기와 스킨케어를 함께 구매하려는 사람",
+   "why_it_hooks": "어두운 와인색 배경에 눈 내리는 연출과 핑크 디바이스·붉은 리본이 대비를 이루어 시선을 끈다. 15% 할인과 '최초 증정' 금박 뱃지가 혜택을 즉시 인지시킨다.",
+   "palette": [
+    {
+     "hex": "#170404",
+     "pct": 33
+    },
+    {
+     "hex": "#2F0405",
+     "pct": 26
+    },
+    {
+     "hex": "#D2969C",
+     "pct": 16
+    },
+    {
+     "hex": "#EACCB5",
+     "pct": 14
+    },
+    {
+     "hex": "#532C30",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=501",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "b51321a43523"
+ },
+ {
+  "id": "965a3f13490f",
+  "brand": "메디큐브",
+  "channel": "공식몰",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/",
+  "image_src": "https://themedicube.co.kr/web/upload/popup/2026/261204_1.png",
+  "collected_at": "2026-12-08",
+  "hash": "9697068627575549",
+  "image": "images/965a3f13490f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 어워즈 연말 기획전 (제로포어 패드, 노스 세럼 라인, 콜라겐 캡슐 크림, 뷰티 디바이스)",
+   "product_type": "혼합",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "신제품",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "MEDICUBE AWARDS",
+    "sub": "연말결산 최대 67%",
+    "cta": "-12.28 10AM"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "상단 중앙에 'MEDICUBE AWARDS' 타이틀과 '최대 67%' 할인 문구를 배치하고, 하단에 제품 라인업을 나란히 놓아 시선을 아래로 유도한다. 눈 결정 장식과 금색 리본으로 시즌 분위기를 더했다.",
+   "tone": [
+    "프리미엄",
+    "연말 축제",
+    "럭셔리 골드"
+   ],
+   "target": "연말 할인과 신제품을 함께 살펴보려는 20~30대 여성 스킨케어 및 홈 뷰티 디바이스 구매자",
+   "why_it_hooks": "어두운 와인 배경과 금색 타이틀이 고급스러운 대비를 만들고, '최대 67%'라는 큰 할인 숫자와 '12.28 10AM' 마감 시각이 즉시 구매 욕구와 긴박감을 자극합니다. 핑크 디바이스와 제품 병들이 함께 보여 기획전 구성이 한눈에 들어옵니다.",
+   "palette": [
+    {
+     "hex": "#B89594",
+     "pct": 24
+    },
+    {
+     "hex": "#160202",
+     "pct": 22
+    },
+    {
+     "hex": "#230202",
+     "pct": 20
+    },
+    {
+     "hex": "#1C0202",
+     "pct": 19
+    },
+    {
+     "hex": "#32171D",
+     "pct": 14
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://themedicube.co.kr/event/26_awards.html?product_no=2178",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "d96744f341f7"
+ },
+ {
+  "id": "9c13dd4749a7",
+  "brand": "메디큐브",
+  "channel": "공식몰",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/",
+  "image_src": "https://themedicube.co.kr/web/upload/popup/2026/261204_pop1.jpg",
+  "collected_at": "2026-12-08",
+  "hash": "a7a4e4bedbd9cffc",
+  "image": "images/9c13dd4749a7.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 VIP 7종 올인원 풀세트 (연말결산 한정 세트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "한정·마감",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "공식몰 단독 슈퍼 증정 VIP 7종 올인원 풀세트",
+    "sub": "연말결산 | 12.7 - 12.28 10AM",
+    "cta": "+ GIFT"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "좌측 상단에 굵은 헤드카피와 기간 문구를 배치하고, 우측에 핑크 박스에서 쏟아지는 7종 제품을 크게 배치했으며, 좌하단에는 GIFT 구성품(파우치·마스크·미니 앰플)을 별도로 보여줍니다.",
+   "tone": [
+    "핑크 파스텔",
+    "프리미엄 선물",
+    "연말 특가 축제"
+   ],
+   "target": "연말 선물이나 자기관리용 구매를 고려하는 20~30대 여성 스킨케어 고객으로, 공식몰에서 구매를 망설이지 않을 가치 있는 세트를 찾는 사람",
+   "why_it_hooks": "박스에서 쏟아져 나오는 7종 제품 비주얼이 한눈에 '풀세트'의 양을 보여주고, '공식몰 단독', '연말 한정', '기간 마감' 문구가 구매 긴박감을 높입니다. 여기에 GIFT 구성품까지 함께 제시돼 가성비 기대감을 줍니다.",
+   "palette": [
+    {
+     "hex": "#FCE2E8",
+     "pct": 28
+    },
+    {
+     "hex": "#EBC4CD",
+     "pct": 22
+    },
+    {
+     "hex": "#B95E74",
+     "pct": 21
+    },
+    {
+     "hex": "#FDECF0",
+     "pct": 15
+    },
+    {
+     "hex": "#FEF3F6",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=3093",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "6098960689b3"
+ },
+ {
+  "id": "b51321a43523",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=501",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=501",
+  "collected_at": "2026-12-08",
+  "hash": "65d41d0713130521",
+  "image": "images/b51321a43523.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 탄력 부스터X2 2종 세트 (페이스 라인 탄력 & 광채 부스팅 홈케어 디바이스)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "사은품",
+     "랭킹",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "메디큐브 2026 연말결산 최대 67% 마지막 세일 / 부스터프로 X2 보상판매 10만원 or 5만원 즉시 할인 / 연말결산 20% 특가 / 2026 메디큐브 결산 윤곽기 1위",
+    "sub": "12.7 - 12.28 10AM / 부스터프로 X2 궁합템 슈퍼 증정 / 연말결산 15% 할인 쿠폰 적용 시 / 최대 혜택가 기준",
+    "cta": "VIEW / 구매하기 / 최대 혜택가 확인"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 배너 영역에서 기기와 제품을 나열하고 할인 문구를 강조한 뒤, 상세 본문은 한정 에디션 제품 카드를 세로로 반복 배치하며 각 카드에서 정가·할인·증정품·최대 혜택가를 순서대로 보여준다. 최종 혜택가는 가장 큰 빨간 숫자로 강조한다.",
+   "tone": [
+    "연말 한정 프리미엄",
+    "캐릭터 콜라보 감성",
+    "가격 혜택 중심"
+   ],
+   "target": "연말 할인과 한정 에디션을 노리는 20~40대 여성 홈케어 디바이스 구매자",
+   "why_it_hooks": "연말결산이라는 기간 한정 문구와 '최대 혜택가'처럼 할인·사은품을 합산한 숫자가 한눈에 들어와 구매 이유를 즉시 제시합니다. 산타·설원 연출과 붉은 톤의 대비도 시선을 끕니다.",
+   "pdp": "{\"first_screen_hook\": \"12.7~12.28 기간 한정 '최대 67% 마지막 세일' 문구와 부스터프로 X2 제품군을 상단에 배치해 연말 한정 할인을 즉시 인지시킵니다.\", \"sections\": [{\"name\": \"상단 프로모션 배너\", \"role\": \"공감 후킹\", \"copy\": \"메디큐브 2026 연말결산 최대 67% 마지막 세일 / 부스터프로 X2 궁합템 슈퍼 증정 / 10만원 or 5만원 즉시 할인\", \"share\": 8}, {\"name\": \"한교동 에디션 단독 특가\", \"role\": \"행동 유도\", \"copy\": \"한정판 한교동 에디션 구매 시 헤어핀 2p 증정 / PDRN 콜라겐 젤 패드 17,500원 / 3만원 이상 구매 시 PVC 파우치 증정\", \"share\": 10}, {\"name\": \"캐릭터 에디션 비주얼\", \"role\": \"공감 후킹\", \"copy\": \"한교동 에디션 제품 연출 컷 (텍스트 없음)\", \"share\": 4}, {\"name\": \"연말 야시장 1+1 이벤트\", \"role\": \"행동 유도\", \"copy\": \"메디큐브 2026 연말결산 매일 밤 단 5시간 야시장 1+1 더보기 / VIEW\", \"share\": 4}, {\"name\": \"유통기한 안내\", \"role\": \"근거\", \"copy\": \"사은품 딥 비타C 앰플 2.0 유통기한 2026.11.14, 품질에는 이상이 없는 제품\", \"share\": 3}, {\"name\": \"PDRN 수분크림 구성\", \"role\": \"구매 결정\", \"copy\": \"PDRN 수분크림 50ml 회원가 18,500원 / 100ml 대용량 회원가 19,900원 / 유통기한 2027.11.23\", \"share\": 8}, {\"name\": \"제로모공패드 특가 및 증정\", \"role\": \"구매 결정\", \"copy\": \"공식몰 단독 특가 제로모공패드 추가 할인 & 증정 / 모공타이트닝, 블랙헤드&피지케어 / 제로모공쿨링마스크 3매 증정 / 약국 입점·클리닉 입점 인증\", \"share\": 8}, {\"name\": \"연말결산 랭킹 특가\", \"role\": \"사회적 증거\", \"copy\": \"레드 이레이징 크림 1위 (2023.12), 캡슐크림 PDRN 1등템 20% 특가 (26년 매출 품목 1위), 제로 패드 1위, 소이시딜 샴푸 1위, 레드 바디워시 1등템\", \"share\": 14}, {\"name\": \"디바이스 에디션 구성 및 최대 혜택가\", \"role\": \"구매 결정\", \"copy\": \"부스터프로 X2 조앤프렌즈 에디션 359,000원 → 최대 혜택가 341,000원 / 부스터 글로우 헬로키티 에디션 658,000원 → 551,300원 / 입문케어 3종 217,000원 → 187,300원 / 에스테틱 근본광채 2종 608,000원 → 508,800원 / 부스터 브이롤러 168,000원 → 221,000원 / 부스터 글로우+PDRN 장벽 앰플 259,000원 → 230,200원 / 하이포커스샷 플러스 299,000원 → 322,300원 / 부스터프로X2+PDRN 캡슐크림 369,000원 → 331,500원\", \"share\": 25}, {\"name\": \"분사 안내 및 정품 인증\", \"role\": \"인증·신뢰\", \"copy\": \"분사가 원활하지 않을 경우 토출구를 따뜻한 물로 30초간 세척 / 메디큐브 공식 판매처 정품 인증 배너\", \"share\": 4}, {\"name\": \"시너지 루틴 제안\", \"role\": \"루틴 제안\", \"copy\": \"함께쓰면 더욱 강력한 효과 / 처진유곽 탄력 시너지 루틴\", \"share\": 6}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": false, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": false}}}",
+   "palette": [
+    {
+     "hex": "#61A6E4",
+     "pct": 28
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 21
+    },
+    {
+     "hex": "#5D3642",
+     "pct": 21
+    },
+    {
+     "hex": "#D0D7E1",
+     "pct": 17
+    },
+    {
+     "hex": "#FCF4F6",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "[메디큐브 탄력 부스터X2 2종 세트] 페이스 라인 탄력& 광채 부스팅 홈케어 디바이스 2종 세트",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=501",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "13724fb10d3e"
+ },
+ {
+  "id": "6098960689b3",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=3093",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=3093",
+  "collected_at": "2026-12-08",
+  "hash": "65d41d071313050b",
+  "image": "images/6098960689b3.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 홀리데이 럭키박스 8종 (PDRN 겔패드 한교동 에디션, 부스터 프로X2 등 뷰티 디바이스·스킨케어 연말 세트)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "사은품",
+     "랭킹",
+     "신제품",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "2026 메디큐브 연말결산 최대 67% 마지막 세일 / 연말결산 1등템 20% 특가",
+    "sub": "한정판 한교동 에디션 구매 시 헤어핀 2p 증정 / 7만원 이상 구매사은품 · 부스터 프로X2 조앤프렌즈 에디션 / 2026 결산 윤곽기 1위 하이포커스샷 플러스 단독 특가",
+    "cta": "VIEW / 구매하기 / VIP 올인원 7종 풀세트"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 배너 3장(연말 세일·한교동 에디션·보상판매)으로 프로모션을 먼저 제시한 뒤, 한교동 에디션을 시작으로 1등템 할인 카드와 디바이스 세트(부스터 시리즈·하이포커스샷)를 가격 breakdown(정가·쿠폰·최대 혜택가) 카드로 반복 배치하고, 하단에 공지·정품 인증·VIP 풀세트로 마무리.",
+   "tone": [
+    "연말 축제·한정감",
+    "캐릭터 감성(산리오 콜라보)",
+    "프리미엄 럭셔리 다크 레드"
+   ],
+   "target": "연말 선물·자기관리 수요가 높은 20~40대 여성 소비자로, 디바이스와 스킨케어를 함께 구매하려는 메디큐브 기존·신규 고객.",
+   "why_it_hooks": "'최대 67%', '20% 특가' 같은 큰 숫자와 '최대 혜택가'의 가격 계산표가 혜택을 한눈에 보여줍니다. 산리오 캐릭터 한정판과 사은품 조합이 수집 욕구를 자극합니다.",
+   "palette": [
+    {
+     "hex": "#61A6E4",
+     "pct": 28
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 21
+    },
+    {
+     "hex": "#5D3642",
+     "pct": 21
+    },
+    {
+     "hex": "#D0D7E1",
+     "pct": 17
+    },
+    {
+     "hex": "#FCF4F6",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "medicube | 홀리데이 럭키박스 8종",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=3093",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "9c13dd4749a7"
+ },
+ {
+  "id": "0d87e6b065e6",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/big/202611/c0bbdba1b00b0cd8311452198e5001c3.png",
+  "collected_at": "2026-12-08",
+  "hash": "5f19178f0b372505",
+  "image": "images/0d87e6b065e6.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 레티놀 3종 라인 (레티놀 3 펩타이드 나이트 크림, 레티놀 0.3 나이아신 리뉴잉 세럼, 레티놀 0.1 카페인 리바이탈라이징 아이 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "할인율 강조",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "한정수량 특가",
+    "sub": "# 레티놀 #모공탄력",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 '한정수량 특가' 대형 3D 타이포를 배치하고, 중앙에 레티놀 3종 제품을 겹쳐 세운 구도로 두며, 우하단 노란 원형 뱃지에 55%를 크게 넣어 할인율을 강조함.",
+   "tone": [
+    "강렬함",
+    "프리미엄",
+    "다크 퍼플 네온"
+   ],
+   "target": "레티놀 입문 또는 재구매를 고려하는 20~40대 안티에이징·모공 케어 관심 소비자",
+   "why_it_hooks": "어두운 보라 배경에 빛나는 3D 타이포와 네온 옐로 원형 뱃지의 '55%'가 강한 대비를 만들어 첫 시선을 바로 잡습니다. '한정수량'이라는 마감 문구가 구매를 서두르게 만듭니다.",
+   "palette": [
+    {
+     "hex": "#040106",
+     "pct": 30
+    },
+    {
+     "hex": "#260538",
+     "pct": 24
+    },
+    {
+     "hex": "#692A88",
+     "pct": 18
+    },
+    {
+     "hex": "#F1F4D6",
+     "pct": 14
+    },
+    {
+     "hex": "#D8C8D4",
+     "pct": 14
+    }
+   ]
+  },
+  "alt": "레티놀 0.3 나이아신 리뉴잉 세럼 - ANUA 세럼 제품 이미지",
+  "link_url": "https://anua.kr/product/detail.html?product_no=599&cate_no=1&display_group=6",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "20e94350cb47",
   "brand": "스킨1004",
   "channel": "상세페이지",
@@ -413,7 +3500,122 @@
   "collected_at": "2026-12-07",
   "hash": "4dc8d04c0fb6dc76",
   "image": "images/b9ef816c6db2.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "콜라겐 펩타이드 젤리 세럼 미스트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "수분 잠금 젤리 물광 미스트",
+    "secondary": [
+     "3초 밀착 물광 코팅",
+     "압도적 수분 지속력",
+     "블랙프라이데이 티켓",
+     "1위 랭킹(수식을 1위)",
+     "리뷰·후기 인용(@hee.myo)"
+    ]
+   },
+   "copy": {
+    "main": "수분 잠금 젤리 물광 미스트",
+    "sub": "#3초 밀착 #물광 코팅 / 압도적 수분 지속력 / 피부에 밀착 되면서 보습막이 느껴져요!",
+    "cta": "BLACK FRIDAY TICKET"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 단독컷과 물광 분사 클로즈업을 배치하고, 중단에 블랙프라이데이·1위 등 프로모션 배너를 세로로 나열한 뒤, 하단에 자연 배경 제품 연출과 리뷰형 사진으로 근거를 쌓는 구조",
+   "tone": [
+    "청량",
+    "촉촉",
+    "프리미엄 물광"
+   ],
+   "target": "건조함과 수분 부족이 고민인 20~30대 여성 소비자",
+   "why_it_hooks": "핑크 젤리 질감과 물방울 분사 연출이 즉각적으로 촉촉함을 떠올리게 하고, 한글 헤드카피와 리뷰 인용이 구매 근거를 빠르게 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "분홍 젤리 질감의 제품 단독컷과 미스트가 흩날리는 클로즈업으로 '물광 수분'을 한눈에 전달합니다.",
+    "sections": [
+     {
+      "name": "제품 첫인상",
+      "role": "제품 노출",
+      "copy": "Biodance / COLLAGEN PEPTIDE JELLY SERUM MIST",
+      "share": 10
+     },
+     {
+      "name": "물광 분사 연출",
+      "role": "제품 이미지 강화",
+      "copy": "분사 클로즈업 (텍스트 없음)",
+      "share": 10
+     },
+     {
+      "name": "제품 디테일",
+      "role": "제품 확인",
+      "copy": "NET 1.69 fl. oz. (50ml) 용량 표기 중심 제품컷",
+      "share": 8
+     },
+     {
+      "name": "수분 잠금 헤드카피",
+      "role": "공감 후킹·핵심 메시지",
+      "copy": "수분 잠금 젤리 물광 미스트",
+      "share": 8
+     },
+     {
+      "name": "라인업 및 프로모션",
+      "role": "행동 유도·구매 동기",
+      "copy": "블랙프라이데이 티켓, 1위 배너(수식물 1위), 라인업 제품 노출",
+      "share": 17
+     },
+     {
+      "name": "제품 사용 장면",
+      "role": "사용감 전달",
+      "copy": "야외 자연 배경에서 물과 제품을 섞는 연출, 'Collagen Jelly Mist' 카피",
+      "share": 15
+     },
+     {
+      "name": "기능 헤드카피",
+      "role": "해결책 제시",
+      "copy": "#3초 밀착 #물광 코팅 / 압도적 수분 지속력",
+      "share": 8
+     },
+     {
+      "name": "사용 후기",
+      "role": "사회적 증거",
+      "copy": "\"피부에 밀착 되면서 보습막이 느껴져요!\" @hee.myo",
+      "share": 14
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": true,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 33
+    },
+    {
+     "hex": "#F7DADE",
+     "pct": 28
+    },
+    {
+     "hex": "#ECB3BA",
+     "pct": 23
+    },
+    {
+     "hex": "#C26E7A",
+     "pct": 15
+    },
+    {
+     "hex": "#010000",
+     "pct": 1
+    }
+   ]
+  },
   "page_title": "바이오던스 | Biodance",
   "height_px": 8026,
   "link_url": "https://biodance.co.kr/product/detail.html?product_no=615",
@@ -2542,7 +5744,56 @@
   "collected_at": "2026-12-06",
   "hash": "b2b27b9b8b9e2400",
   "image": "images/80c80d5486c7.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "레티놀 시카 리페어 모공 케어 3종 기획 세트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "성분·효능",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "깻잎하고, 탄탄하게 모공 케어",
+    "sub": "모공·흔적 케어 3종 기획 세트 / 레티놀 입문템",
+    "cta": "30%"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "제품 세트를 화면 중앙 하단에 배치하고, 우측 상단에 큰 파란 원형 배지로 '30%'를 최대 크기로 강조했으며, 좌상단에 해시태그 два개를 가로로 배열했다.",
+   "tone": [
+    "청량함",
+    "깨끗함",
+    "신뢰감"
+   ],
+   "target": "모공과 피부 결 개선에 관심 있는 20~30대 여성 중 레티놀 사용이 처음이거나 부담을 느끼는 소비자",
+   "why_it_hooks": "진한 파란 원형 배지의 '30%'가 가장 먼저 시선을 끌고, 밝은 파스텔 블루 배경 위에 제품이 또렷하게 놓여 깔끔한 첫인상을 준다. '레티놀 입문템'이라는 문구가 진입 장벽을 낮춰 구매 욕구를 자극한다.",
+   "palette": [
+    {
+     "hex": "#CDDCF1",
+     "pct": 27
+    },
+    {
+     "hex": "#9FAABB",
+     "pct": 25
+    },
+    {
+     "hex": "#5C6C88",
+     "pct": 22
+    },
+    {
+     "hex": "#C3D0E1",
+     "pct": 19
+    },
+    {
+     "hex": "#D5E1F3",
+     "pct": 6
+    }
+   ]
+  },
   "alt": "1206~1213 레티놀+증정",
   "link_url": "https://www.innisfree.com/kr/ko/dp/product/104918",
   "slot": "메인 배너",
@@ -78147,7 +81398,8 @@
   "link_url": "https://biodance.co.kr/product/detail.html?product_no=335",
   "slot": "중간 배너",
   "region": "국내",
-  "category": "화장품"
+  "category": "화장품",
+  "linked_pdp": "527cfc19ea94"
  },
  {
   "id": "9654a49d105a",
