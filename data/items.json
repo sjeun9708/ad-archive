@@ -1,5 +1,1157 @@
 [
  {
+  "id": "d0fdb4b78713",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202511/d6b9f65587717dfe5538c4db55e077a2.png",
+  "collected_at": "2026-12-13",
+  "hash": "08f4b4f6f6f6f6f4",
+  "image": "images/d0fdb4b78713.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "바이오던스",
+   "product": "콜라겐 클렌징 오일 및 콜라겐 마스크 투 폼 클렌저 듀오",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 자체의 깔끔한 누끼 컷 (글자 없는 제품 사진)",
+    "secondary": [
+     "핑크 톤 콜라겐 오일 병과 화이트 튜브의 대비",
+     "포어 퍼펙팅·딥 클렌징 기능 문구"
+    ]
+   },
+   "copy": {
+    "main": "BIODANCE",
+    "sub": "Pore Perfecting, Deep Cleansing",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "두 제품을 배경 없이 나란히 배치하고, 왼쪽 펌프형 핑크 오일 병을 살짝 높게, 오른쪽 화이트 튜브를 약간 낮게 놓아 듀오 구성을 한눈에 보여줌",
+   "tone": [
+    "청결",
+    "미니멀",
+    "클린 뷰티"
+   ],
+   "target": "모공 관리와 깊은 세안에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "흰 배경에 제품만 크게 배치된 깔끔한 구도라 상품 정보에 바로 집중되며, 핑크와 화이트의 색감 대비가 두 제품을 눈에 띄게 구분해 준다.",
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 51
+    },
+    {
+     "hex": "#E7E4E6",
+     "pct": 32
+    },
+    {
+     "hex": "#806D70",
+     "pct": 13
+    },
+    {
+     "hex": "#FFFFFD",
+     "pct": 4
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 1
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=337",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "59b934699b56"
+ },
+ {
+  "id": "59b934699b56",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=337",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=337",
+  "collected_at": "2026-12-13",
+  "hash": "cc88d4e176ecccec",
+  "image": "images/59b934699b56.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 콜라겐 팩 투 폼 클렌저",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "100% 만족 효과 수치와 '세안 후에도 당김 없이 촉촉한' 수분 클렌징 약속",
+    "secondary": [
+     "성분·효능",
+     "임상·인증",
+     "사회적 증거(8,000만장 판매)",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "세안 후에도 당김없이 촉촉 젤라또 팩클렌저",
+    "sub": "단 1회 사용만으로 100% 만족하는 효과! / 수분 가득 흡착 클렌징",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 패키지 변경 안내 후 대형 헤드카피와 제품 튜브를 하단에 배치하고, 섹션마다 큰 수치나 포인트 문구를 중앙에 두는 세로 스크롤형 구성",
+   "tone": [
+    "청량·촉촉",
+    "젤라또 같은 핑크 감성",
+    "깔끔한 클린 이미지"
+   ],
+   "target": "세안 후 당김과 건조함이 고민인 20~40대 여성 중 매일 쓰는 클렌저를 찾는 소비자",
+   "why_it_hooks": "'세안 후에도 당김 없이 촉촉'이라는 상반된 고민 해결 약속과 '100%' 수치가 한눈에 들어와 스크롤을 멈추게 합니다. 핑크 젤라또 질감 이미지가 제형의 매력을 직관적으로 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "패키지 변경 안내 후 '세안 후에도 당김없이 촉촉 젤라또 팩클렌저' 대형 카피와 핑크 튜브 제품컷으로 제형과 효능 약속을 동시에 보여줍니다.",
+    "sections": [
+     {
+      "name": "패키지 변경 안내",
+      "role": "고지",
+      "copy": "패키지 변경 출고 안내, 제형·용량 동일 안심 문구",
+      "share": 8
+     },
+     {
+      "name": "메인 헤드카피",
+      "role": "공감 후킹",
+      "copy": "세안 후에도 당김없이 촉촉 젤라또 팩클렌저",
+      "share": 10
+     },
+     {
+      "name": "제품 소개",
+      "role": "제품 노출",
+      "copy": "바이오던스 콜라겐 팩 투 폼 클렌저 제품 컷",
+      "share": 8
+     },
+     {
+      "name": "체감 효과 수치",
+      "role": "근거",
+      "copy": "단 1회 사용만으로 100% 만족하는 효과 (5개 항목 설문)",
+      "share": 12
+     },
+     {
+      "name": "제형·브랜드 레시피",
+      "role": "해결책 제시",
+      "copy": "수분 가득 흡착 클렌징, 8,000만장 판매 콜라겐 팩 레시피",
+      "share": 8
+     },
+     {
+      "name": "포인트 3가지",
+      "role": "핵심 정리",
+      "copy": "Point1 자극없이 촉촉 수분 클렌징 / Point2 블랙·화이트헤드 강력 흡착 / Point3 콜라겐 레시피로 모공 탄력 부스팅",
+      "share": 10
+     },
+     {
+      "name": "저자극 수분 근거",
+      "role": "근거",
+      "copy": "속당김 걱정 NO 저자극 촉촉 클렌징, 수분 보유력 34.74% 개선, 사용 전후 피부 이미지",
+      "share": 14
+     },
+     {
+      "name": "pH 밸런스",
+      "role": "근거",
+      "copy": "건강한 피부의 pH 밸런스, 미산성 포뮬러: 알칼리성 세정력 + 약산성 촉촉함",
+      "share": 10
+     },
+     {
+      "name": "사용감",
+      "role": "사용 장면",
+      "copy": "펌프로 짜 거품을 내는 사용 장면",
+      "share": 5
+     },
+     {
+      "name": "성분 안전성",
+      "role": "인증 근거",
+      "copy": "매일 쓰는 클렌저니까 성분도 Clean하게: 인공향료 무첨가, 저자극 테스트 완료, 알레르기 유발 성분 26가지 테스트 완료",
+      "share": 9
+     },
+     {
+      "name": "제품 마무리",
+      "role": "구매 결정",
+      "copy": "Pore Perfecting, Deep Cleansing 제품 컷",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F5E7ED",
+     "pct": 30
+    },
+    {
+     "hex": "#F9F6F8",
+     "pct": 20
+    },
+    {
+     "hex": "#F9FCFD",
+     "pct": 19
+    },
+    {
+     "hex": "#D6BCC3",
+     "pct": 16
+    },
+    {
+     "hex": "#FBFCFC",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 12419,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=337",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "d0fdb4b78713"
+ },
+ {
+  "id": "93d3276e1da4",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=785",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=785",
+  "collected_at": "2026-12-13",
+  "hash": "6d683ecf0b3633c2",
+  "image": "images/93d3276e1da4.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "리쥬비네이팅 캐비어 PDRN 캡슐 크림",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "모델·셀럽",
+     "한정·마감",
+     "할인율 강조",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "매일 터뜨리기만 하세요! 탄력고민 빠르게 해결",
+    "sub": "캐비어 X PDRN 최적의 성분 조합으로 건조한 피부 보습부터 처진는 피부 탄력·영양까지 한 번에!",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 보라색 캡슐 제품 연출컷과 투명 젤·캡슐 오브제를 배치하고, 중단 이후 텍스처 클로즈업과 모델 사용컷으로 이어지며, 하단에 제목 카피와 제품 이미지를 세로로 배치한 긴 상세페이지 구성.",
+   "tone": [
+    "프리미엄",
+    "투명·청초",
+    "테크니컬 신뢰감"
+   ],
+   "target": "탄력과 보습이 동시에 필요한 20~40대 여성 소비자",
+   "why_it_hooks": "보라색 톤과 투명 젤·캡슐 오브제가 시각적으로 강하게 튀며, 캐비어 알갱이를 연상시키는 텍스처가 성분 이미지를 직관적으로 전달합니다.",
+   "pdp": "{\"first_screen_hook\": \"보라색 배경 위 투명 젤이 흐르는 제품 연출컷과 '탄력고민 빠르게 해결' 카피가 첫 화면에서 제품과 고민 해결을 동시에 전달한다.\", \"sections\": [{\"name\": \"제품 히어로\", \"role\": \"공감 후킹\", \"copy\": \"매일 터뜨리기만 하세요! 탄력고민 빠르게 해결 / 캐비어 PDRN 캡슐크림\", \"share\": 12}, {\"name\": \"제품 디테일\", \"role\": \"제품 소개\", \"copy\": \"Biodance Caviar PDRN Capsule Cream\", \"share\": 6}, {\"name\": \"성분 조합 소개\", \"role\": \"해결책 제시\", \"copy\": \"캐비어 X PDRN 최적의 성분 조합으로 건조한 피부 보습부터 처진는 피부 탄력·영양까지 한 번에!\", \"share\": 12}, {\"name\": \"모델 사용컷\", \"role\": \"사용 장면 제시\", \"copy\": \"<UNKNOWN>\", \"share\": 14}, {\"name\": \"텍스처 클로즈업\", \"role\": \"근거\", \"copy\": \"<UNKNOWN>\", \"share\": 16}, {\"name\": \"적용 장면\", \"role\": \"사용 장면 제시\", \"copy\": \"<UNKNOWN>\", \"share\": 12}, {\"name\": \"프로모션 배너\", \"role\": \"구매 결정\", \"copy\": \"블랙프라이데이 티켓, 1위 등 프로모션 및 랭킹 배너\", \"share\": 16}, {\"name\": \"추가 제품 라인업\", \"role\": \"사회적 증거\", \"copy\": \"바이오던스 라인업 제품 나열\", \"share\": 12}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#CCB8ED",
+     "pct": 29
+    },
+    {
+     "hex": "#EEE5FB",
+     "pct": 21
+    },
+    {
+     "hex": "#E1D6F5",
+     "pct": 20
+    },
+    {
+     "hex": "#A289D1",
+     "pct": 19
+    },
+    {
+     "hex": "#F1ECFB",
+     "pct": 10
+    }
+   ]
+  },
+  "page_title": "한국어 쇼핑몰 | 리쥬비네이팅 캐비어 PDRN 캡슐 크림",
+  "height_px": 8466,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=785",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b18d2407fac5",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=257",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=257",
+  "collected_at": "2026-12-13",
+  "hash": "f046f9ece2f0f0aa",
+  "image": "images/b18d2407fac5.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "리프레싱 씨켈프 리얼 딥 마스크 (다시마 시트 마스크, 4매입)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "시카보다 5배 강력한 다시마 진정 마스크 (임상 수치 중심)",
+    "secondary": [
+     "초기에 잡는 근본케어",
+     "단 1회 사용 후 4대 피부 자극 진정",
+     "모공·요철·피지량 개선 수치",
+     "마스크팩 옵션 안내(4·8·16·32매)"
+    ]
+   },
+   "copy": {
+    "main": "시카보다 5배* 강력한 리얼 딥 진정 마스크",
+    "sub": "리프레싱 씨켈프 리얼 딥 마스크 / 단 1회 사용만으로 100% 만족하는 효과 / 1회 사용 후, 4대 피부 자극 진정",
+    "cta": "마스크팩 4매, 8매 / 16매, 32매 옵션 선택 안내"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 옵션 안내와 제품 라인업, 이어서 큰 헤드라인과 제품 박스를 중앙 배치하고, 이후 임상 수치 그래프와 성분 설명을 세로로 나열하는 긴 상세페이지 구조",
+   "tone": [
+    "청량·자연",
+    "임상·신뢰",
+    "맑은 그린 무드"
+   ],
+   "target": "민감하고 자극에 예민한 피부를 가진 20~60대 여성, 모공·요철·피지 고민이 있는 소비자",
+   "why_it_hooks": "‘시카보다 5배 강력’이라는 비교형 수치와 큰 헤드라인이 첫 화면에서 바로 성분 차별성을 제시합니다. 녹색 톤의 깨끗한 제품컷과 임상 퍼센트 숫자가 함께 보여 신뢰감을 줍니다.",
+   "pdp": {
+    "first_screen_hook": "상단 옵션 안내 뒤 ‘시카보다 5배 강력한 리얼 딥 진정 마스크’ 헤드라인과 씨켈프 박스 제품컷으로 차별성을 즉시 전달",
+    "sections": [
+     {
+      "name": "옵션 안내",
+      "role": "구매 전 혜택·옵션 안내",
+      "copy": "마스크 4매, 8매 / 16매, 32매 구매 시 마스크팩 옵션 선택 가능",
+      "share": 8
+     },
+     {
+      "name": "메인 헤드라인",
+      "role": "공감 후킹·차별성 제시",
+      "copy": "초기에 잡는 근본케어, 시카보다 5배* 강력한 리얼 딥 진정 마스크",
+      "share": 12
+     },
+     {
+      "name": "임상 결과 요약",
+      "role": "사회적 증거·근거",
+      "copy": "단 1회 사용만으로 100% 만족하는 효과 (피부 트러블 진정, 탄탄함, 안정화, 무자극 항목 설문)",
+      "share": 10
+     },
+     {
+      "name": "제품 구성·성분 요약",
+      "role": "성분 설명·제품 정보",
+      "copy": "일반 시카 대비 5배 강력한 다시마 10% 함유, 해양 심층수 미네랄, 하이드로겔 시트, 34g x 4ea",
+      "share": 10
+     },
+     {
+      "name": "모델 연출",
+      "role": "사용 이미지·감성 연결",
+      "copy": "제품을 든 모델컷 (무드 연출)",
+      "share": 6
+     },
+     {
+      "name": "Point 1 성분 스토리",
+      "role": "성분 설명·차별화",
+      "copy": "바다에서 찾은 진정 강자, 다시마 — 바닷속 시카, 미네랄과 후코이단 함유",
+      "share": 10
+     },
+     {
+      "name": "이중 발효 공법",
+      "role": "기술 근거",
+      "copy": "1차 발효 유효성분 추출 → 2차 발효 저점도 변환으로 침투력 증폭",
+      "share": 8
+     },
+     {
+      "name": "모공·요철·피지 개선 수치",
+      "role": "임상 근거·효능 수치",
+      "copy": "평균 모공 부피 123%, 피부 요철 110%, 일상 피지량 121% 개선",
+      "share": 10
+     },
+     {
+      "name": "4대 자극 진정 결과",
+      "role": "비포애프터 근거",
+      "copy": "1회 사용 후 열 자극 492%, 자외선 자극 4370%, 화학적 자극 882%, 물리 자극 1960% 진정",
+      "share": 14
+     },
+     {
+      "name": "제품 상세 스펙",
+      "role": "구매 결정 정보",
+      "copy": "일반 시카 대비 5배 다시마 10%, 해양 심층수 미네랄, 하이드로겔 시트, Calming·Purifying·Refreshing, 34g x 4ea",
+      "share": 7
+     },
+     {
+      "name": "브랜드 결론",
+      "role": "행동 유도·브랜드 메시지",
+      "copy": "‘바닷속 시카’ 다시마와 바이오던스의 이중 발효 공법이 만난 NEW 진정 강자 탄생",
+      "share": 3
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#EAF3EC",
+     "pct": 33
+    },
+    {
+     "hex": "#9EA4A3",
+     "pct": 22
+    },
+    {
+     "hex": "#F2F2F4",
+     "pct": 15
+    },
+    {
+     "hex": "#DADED0",
+     "pct": 15
+    },
+    {
+     "hex": "#F5F6F7",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 11212,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=257",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "7c4b5512e0c7",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=132",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=132",
+  "collected_at": "2026-12-13",
+  "hash": "2727f8270fd8d898",
+  "image": "images/7c4b5512e0c7.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 바이오 콜라겐 리얼 딥 마스크 (16매)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "수상·랭킹",
+    "secondary": [
+     "제품컷",
+     "한정·마감",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "BIO COLLAGEN REAL DEEP MASK",
+    "sub": "Hydrating, Pore Perfecting, Firming / 2024 설화수 hwahae awards 1위 (화해 에디터 픽 1위 표기)",
+    "cta": "마스크팩 16매 상품 옵션에서 선택 / 공식 스토어 옵션 안내"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 좌측에 수상 뱃지, 중앙에 제품 패키지와 마스크 일러스트를 크게 배치하고 우하단 16매 원형 뱃지로 수량을 강조하는 구조이며, 이후 제품 사진·텍스처 컷과 라인업 카드를 세로로 나열",
+   "tone": [
+    "청초한 핑크",
+    "깔끔한 미니멀",
+    "프리미엄 스킨케어"
+   ],
+   "target": "모공·탄력 고민이 있고 간편하게 집에서 피부 집중 케어를 원하는 20~40대 여성",
+   "why_it_hooks": "상단의 hwahae 1위 뱃지가 즉각적인 신뢰를 주고, 핑크 톤의 패키지와 투명한 젤 마스크 일러스트가 시각적으로 선명하게 눈에 띕니다.",
+   "pdp": {
+    "first_screen_hook": "화해 어워즈 1위 뱃지와 핑크 패키지 중앙 배치, 우하단 16매 원형 뱃지로 수상 신뢰와 수량 가치를 동시에 전달",
+    "sections": [
+     {
+      "name": "첫 화면 히어로",
+      "role": "수상 신뢰 후킹",
+      "copy": "2024 hwahae awards 1위 / BIO COLLAGEN REAL DEEP MASK / Hydrating, Pore Perfecting, Firming / 16매",
+      "share": 12
+     },
+     {
+      "name": "제품 디테일 컷",
+      "role": "제품 확인",
+      "copy": "패키지 및 구성 (NET WT. 1.19 oz (34 g) × 16매, 4.79 oz (136 g))",
+      "share": 8
+     },
+     {
+      "name": "사용감 컷",
+      "role": "제품 특성 시연",
+      "copy": "손으로 집어 펼치는 시트 텍스처 컷 (모델 손 사진, 글자 없음)",
+      "share": 8
+     },
+     {
+      "name": "브랜드 라인업 배너",
+      "role": "브랜드 신뢰·확장",
+      "copy": "Biodance 제품 라인 컷 (글자 없이 제품 이미지 나열)",
+      "share": 6
+     },
+     {
+      "name": "이벤트 배너",
+      "role": "구매 긴박감",
+      "copy": "BLACK FRIDAY TICKET / 1 (성분 1등 표기)",
+      "share": 10
+     },
+     {
+      "name": "옵션 안내",
+      "role": "행동 유도",
+      "copy": "공식 스토어 옵션 안내 / 마스크팩 4매·8매 및 16매·32매 옵션 선택 안내",
+      "share": 8
+     },
+     {
+      "name": "피부 고민별 라인업 소개",
+      "role": "문제 세분화 및 해결책 제시",
+      "copy": "피부 고민 별 골라 쓰는 겔 마스크 / 콜라겐(모공·탄력 보습), 세라놀(쿨링 수분), 씨 켈프(피지 컨트롤), 비타(톤업 광채), 캐비어 PDRN(장벽 케어)",
+      "share": 30
+     },
+     {
+      "name": "마무리 CTA",
+      "role": "브랜드 마무리",
+      "copy": "Biodance 공식 스토어 옵션 안내",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 35
+    },
+    {
+     "hex": "#D39E97",
+     "pct": 33
+    },
+    {
+     "hex": "#F0D7D4",
+     "pct": 25
+    },
+    {
+     "hex": "#010001",
+     "pct": 4
+    },
+    {
+     "hex": "#8B5B58",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "바이오던스 콜라겐 마스크",
+  "height_px": 8995,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=132",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "304396606f32",
+  "brand": "클럽클리오 (피어리·클리오 제품 모음)",
+  "channel": "공식몰",
+  "source_name": "클럽클리오 국내 공식몰",
+  "page_url": "https://clubclio.co.kr/",
+  "image_src": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/958141543_18481589569184669_1749773757931491835_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Y_u7yO5kAfYQ7kNvwF6_XpS&_nc_oc=Ado6RH0xRDMj2ZwlxN2Ax3X8wXsTFQjFNs_bRAF5ohbrOGrouSGzrIk-FGyXjR-0-BU&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=_bci4lYqOoIpeOV0es716A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXcs7arMFfA7LS60NcYIe1fv4jbRw9uiUNBgLb9ynOf7Q&oe=6B242DC2",
+  "collected_at": "2026-12-13",
+  "hash": "96f2399391193ee6",
+  "image": "images/304396606f32.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "클럽클리오 (피어리·클리오 제품 모음)",
+   "product": "피어리 블러리톡 치크, 무드글로이틴트, 하트포켓싱글섀도우, 무드블러틴트, 크리스탈글램밤베어, 에센셜블러쉬탑, 올데이크무드팔레트, 시럽피톡치크, 잉크글래스틴팅립글로스 (립·치크·아이 메이크업 모음)</product>\n<parameter name=\"product_type\">화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "성분·효능",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "봄바람이 부는걸 보니 봄이 왔나봄",
+    "sub": "피치·코랄 컬러 메이크업 모음",
+    "cta": ""
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "3×3 그리드로 제품별 발색·텍스처 클로즈업 컷을 배치하고, 각 칸 하단에 제품명과 컬러명을 표기하며 제품 패키지를 우하단에 작게 배치함",
+   "tone": [
+    "사랑스러운",
+    "봄 감성",
+    "촉촉한 글로시"
+   ],
+   "target": "봄 시즌 피치·코랄 컬러 메이크업을 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "입술·볼·눈가의 극도로 가까운 클로즈업 컷이 피치 톤으로 통일되어 한눈에 발색 효과를 보여주며, 촉촉한 광택 질감이 시선을 끕니다. 같은 색감으로 묶인 9개 제품이 하나의 봄 메이크업 룩처럼 읽혀 구매 욕구를 자극합니다.</why_it_hooks>\n",
+   "palette": [
+    {
+     "hex": "#E2A89E",
+     "pct": 29
+    },
+    {
+     "hex": "#EFBCB4",
+     "pct": 24
+    },
+    {
+     "hex": "#F5CAC2",
+     "pct": 19
+    },
+    {
+     "hex": "#CB8076",
+     "pct": 18
+    },
+    {
+     "hex": "#F7D7D1",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.instagram.com/p/DgyXSAmsMsp/",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "acee9c126208",
+  "brand": "어뮤즈",
+  "channel": "상세페이지",
+  "source_name": "어뮤즈 국내 공식몰",
+  "page_url": "https://amusemakeup.com/product/detail.html?product_no=1108",
+  "image_src": "https://amusemakeup.com/product/detail.html?product_no=1108",
+  "collected_at": "2026-12-13",
+  "hash": "d4d4d4c09cc880a4",
+  "image": "images/acee9c126208.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "어뮤즈",
+   "product": "누 세럼 볼륨 글로우업 쿠션 본품+리필 세트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "세럼 에센스 79% 함유 세럼 볼륨광 쿠션",
+    "secondary": [
+     "신제품",
+     "사은품",
+     "리뷰·랭킹",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "세럼 한 통 머금은 듯, 세럼 에센스 79%",
+    "sub": "앏게 밀착되어 촘촘하게 차오르는 볼륨 윤기 커버할수록 더 매끈하게 빛나는 차세대 세럼 볼륨광 밤 쿠션",
+    "cta": "리뷰 작성 시 텍스트 1,000원 / 포토&동영상 2,000원 지급"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 카테고리 태그 후 제품 컷을 반복 배치하고, 중간에 카피와 리뷰 혜택 박스를 배치해 구매 전환을 유도",
+   "tone": [
+    "클린",
+    "글로우",
+    "프리미엄"
+   ],
+   "target": "촉촉하고 윤기 있는 피부 표현을 원하며 쿠션 파운데이션을 찾는 20~30대 여성",
+   "why_it_hooks": "흰 배경 위 쿠션 제품과 세럼 텍스처 질감이 함께 보여 '세럼처럼 촉촉한 쿠션'이라는 기대감을 즉시 전달합니다. 사은품과 신제품 표기가 구매 이유를 더합니다.",
+   "pdp": {
+    "first_screen_hook": "'엔젤링 쿠션' 태그와 GIFT 표기 아래 쿠션 본품, 리필, 퍼프, 미니 블러셔 구성을 한눈에 보여줘 구성 가치를 먼저 전달합니다.",
+    "sections": [
+     {
+      "name": "상단 구성 및 사은품",
+      "role": "구성 소개",
+      "copy": "엔젤링 쿠션 / GIFT",
+      "share": 10
+     },
+     {
+      "name": "제품 클로즈업",
+      "role": "제품 인지",
+      "copy": "AMUSE 쿠션 본품 컷(텍스처 발림 연출 포함)",
+      "share": 12
+     },
+     {
+      "name": "제품 디테일 반복컷",
+      "role": "제품 신뢰",
+      "copy": "다양한 각도의 쿠션 컷",
+      "share": 10
+     },
+     {
+      "name": "라이프 컷",
+      "role": "브랜드 무드",
+      "copy": "쿠션 여러 개가 쌓인 연출컷과 퍼프",
+      "share": 8
+     },
+     {
+      "name": "스킨케어 연계 제안",
+      "role": "루틴 제안",
+      "copy": "SKIN READY 레이스 패드 등 연계 제품 소개",
+      "share": 8
+     },
+     {
+      "name": "이벤트 배너",
+      "role": "구매 유도",
+      "copy": "BANANA LIP OIL MARSHMALLOW LIMITED EDITION / 11.23~12.13 1+1 혜택",
+      "share": 8
+     },
+     {
+      "name": "핵심 컨셉 소개",
+      "role": "해결책 제시",
+      "copy": "세럼 한 통 머금은 듯, 세럼 에센스 79% 앏게 밀착되어 촘촘하게 차오르는 볼륨 윤기 커버할수록 더 매끈하게 빛나는 차세대 세럼 볼륨광 밤 쿠션",
+      "share": 12
+     },
+     {
+      "name": "제형 기술 비교",
+      "role": "근거",
+      "copy": "일반 유화 제형 vs SERUM DOUGH 제형 비교 이미지",
+      "share": 8
+     },
+     {
+      "name": "리뷰 혜택 안내",
+      "role": "행동 유도",
+      "copy": "텍스트 리뷰 1,000원 / 포토&동영상 리뷰 2,000원 지급, 리뷰 작성 기간 배송 완료 후 30일 이내",
+      "share": 6
+     },
+     {
+      "name": "상품 정보 고시",
+      "role": "구매 결정",
+      "copy": "용량 20g, 사용기한, 사용방법, 전성분, 주의사항 등 고시 정보",
+      "share": 18
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 51
+    },
+    {
+     "hex": "#F4E9DF",
+     "pct": 28
+    },
+    {
+     "hex": "#C9B9AC",
+     "pct": 15
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 4
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "AMUSE | 누 세럼 볼륨 글로우업 쿠션 본품+리필 세트 - 세럼윤결광 쿠션",
+  "height_px": 14716,
+  "link_url": "https://amusemakeup.com/product/detail.html?product_no=1108",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "07f12d300d17",
+  "brand": "어뮤즈",
+  "channel": "상세페이지",
+  "source_name": "어뮤즈 국내 공식몰",
+  "page_url": "https://amusemakeup.com/product/detail.html?product_no=1068",
+  "image_src": "https://amusemakeup.com/product/detail.html?product_no=1068",
+  "collected_at": "2026-12-13",
+  "hash": "e0981362f2d0f0d0",
+  "image": "images/07f12d300d17.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "어뮤즈",
+   "product": "N21 한정 에디션 듀 파워 비건 쿠션",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "한정·마감",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "N°21 AMUSE",
+    "sub": "세미 글로우",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단에 '세미 글로우' 라벨과 함께 쿠션 케이스·퍼프를 중앙 배치하고, 이후 검정 박스·블랙 리본·파우치 질감 등 무드 컷을 이어 붙인 뒤 쿠션 색상 텍스처(스와치)를 하단에 배치하는 구성",
+   "tone": [
+    "미니멀",
+    "럭셔리",
+    "모던 페미닌"
+   ],
+   "target": "세미 글로우 피니시의 자연스러운 쿠션을 찾는, 세련된 디자인과 비건 제품을 선호하는 20~30대 여성",
+   "why_it_hooks": "블랙 리본과 베이지-핑크 톤의 절제된 패키지가 고급 패션 소품처럼 보여 시선을 끕니다. 한정 에디션이라는 희소성 메시지가 함께 작동합니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 중앙의 N°21 쿠션 케이스와 블랙 리본 퍼프, '세미 글로우' 라벨로 제품 자체의 디자인과 피니시 콘셉트를 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "타이틀 및 제품 첫 인상",
+      "role": "공감 후킹",
+      "copy": "세미 글로우",
+      "share": 10
+     },
+     {
+      "name": "무드 연출 컷",
+      "role": "브랜드 세계관 제시",
+      "copy": "N°21 AMUSE (검정 박스 위 케이스 연출)",
+      "share": 20
+     },
+     {
+      "name": "디테일 클로즈업",
+      "role": "제품 완성도 강조",
+      "copy": "N°21 AMUSE (로고 밴드·힌지 디테일)",
+      "share": 15
+     },
+     {
+      "name": "리본 퍼프 디테일",
+      "role": "차별화 포인트 제시",
+      "copy": "블랙 리본 퍼프",
+      "share": 12
+     },
+     {
+      "name": "컬러·텍스처 스와치",
+      "role": "근거 제시",
+      "copy": "쿠션 텍스처 및 색상 스와치",
+      "share": 18
+     },
+     {
+      "name": "제품 구성 및 컬러 비교",
+      "role": "구매 결정",
+      "copy": "N°21 AMUSE (2가지 톤 스와치)",
+      "share": 25
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#070706",
+     "pct": 32
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 27
+    },
+    {
+     "hex": "#DFCDC3",
+     "pct": 24
+    },
+    {
+     "hex": "#46403D",
+     "pct": 14
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 2
+    }
+   ]
+  },
+  "page_title": "AMUSE | N21 한정 에디션 듀 파워 비건 쿠션",
+  "height_px": 4300,
+  "link_url": "https://amusemakeup.com/product/detail.html?product_no=1068",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "956304abc0ec",
+  "brand": "어뮤즈",
+  "channel": "상세페이지",
+  "source_name": "어뮤즈 국내 공식몰",
+  "page_url": "https://amusemakeup.com/product/detail.html?product_no=486",
+  "image_src": "https://amusemakeup.com/product/detail.html?product_no=486",
+  "collected_at": "2026-12-13",
+  "hash": "ccc2eeccc7c6c880",
+  "image": "images/956304abc0ec.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "어뮤즈",
+   "product": "어뮤즈 듀 틴트 (Dew Tint) 16컬러",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "신제품",
+     "사은품",
+     "성분·효능",
+     "인증·임상",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "DEW TINT 듀 틴트",
+    "sub": "35% 고수분 롱래스팅 워터 틴트 / 꽃잎 이슬의 맑은 컬러 가득, 묻어남 없이 촉촉 산뜻한 워터 틴트",
+    "cta": "리뷰 작성 시 포인트 지급 / 어뮤즈 홀리데이 쇼핑백 증정 (11.23~12.13)"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 한정 프로모션 배너를 두고, 중단 모델 컷에서 제품을 손에 든 채 얼굴과 나란히 배치하며, 하단으로 갈수록 컬러 라인업과 정보를 쌓는 구조",
+   "tone": [
+    "청순·사랑스러움",
+    "촉촉·투명",
+    "데이지 파스텔"
+   ],
+   "target": "촉촉하고 가벼운 립 메이크업을 선호하며 다양한 컬러를 고르고 싶은 20대 여성 소비자",
+   "why_it_hooks": "맑은 피부와 젤리처럼 빛나는 입술을 가진 모델 컷과 파스텔 핑크 톤이 한눈에 들어오며, 상단의 1+1 혜택과 한정 쇼핑백 증정 문구가 구매 이유를 즉시 제시합니다.",
+   "pdp": {
+    "first_screen_hook": "상단 노란색 한정판 배너 위에 '단품 가격에 1+1' 혜택과 기간을 크게 띄우고, 이어서 모델이 제품을 들고 있는 촉촉한 립 컷으로 시선을 끕니다.",
+    "sections": [
+     {
+      "name": "한정 프로모션 배너",
+      "role": "구매 동기 제시",
+      "copy": "BANANA LIP OIL MARSHMALLOW LIMITED EDITION / 단품 가격에 1+1 달콤한 마시멜로 혜택 / 11.23~12.13 / 어뮤즈 홀리데이 쇼핑백 증정",
+      "share": 8
+     },
+     {
+      "name": "모델 메인 컷",
+      "role": "공감 후킹·이미지 제시",
+      "copy": "DEW TINT 듀 틴트 / 본품 4g · 16컬러",
+      "share": 12
+     },
+     {
+      "name": "컬러 라인업 소개",
+      "role": "핵심 가치 제시",
+      "copy": "35% 고수분 롱래스팅 워터 틴트 / 꽃잎 이슬의 맑은 컬러 가득, 묻어남 없이 촉촉 산뜻한 워터 틴트",
+      "share": 6
+     },
+     {
+      "name": "16컬러 스와치",
+      "role": "선택 유도·근거",
+      "copy": "16 COLOR SHADES / 웜·쿨·뉴트럴 톤 컬러 16종, 웜/쿨/뉴트럴 분류 및 BEST 표기",
+      "share": 14
+     },
+     {
+      "name": "컬러별 립 발색 연출",
+      "role": "근거·발색 확인",
+      "copy": "#08 Amethyst 자수정 / #09 Mauve Grape / #10 Peach Bunny / #11 Dotori / #12 Sunday (BEST) / #13 Juicy Peach (BEST) / Milky Rose / Dippin Cherry / Dippin Choco",
+      "share": 16
+     },
+     {
+      "name": "디자인 차별화",
+      "role": "차별점 제시",
+      "copy": "04 아이코닉 데이지 꽃 틴트 디자인 / 업그레이드된 꽃잎 어플리케이터 / 디자인 특허 등록 완료",
+      "share": 12
+     },
+     {
+      "name": "비건·지속가능성",
+      "role": "신뢰 강화",
+      "copy": "05 환경과 지속 가능성을 추구하는 비건 틴트 / 비건 인증, FSC 인증 지류, 소이 잉크 인쇄",
+      "share": 10
+     },
+     {
+      "name": "립 라인업 비교",
+      "role": "대안 비교·구매 결정",
+      "copy": "AMUSE LIP LINEUP / 듀 틴트 · 젤핏 틴트 · 베베 틴트 (광택감·보습력·플럼핑·발색력·착색력·쿨링감 비교)",
+      "share": 8
+     },
+     {
+      "name": "메이크업 룩 연출",
+      "role": "활용 제안",
+      "copy": "DEW TINT Petal Look / 맑은 꽃잎 이슬 컬러의 듀틴트와 어우러지는 다양한 메이크업 룩 / #06 피그 듀 추천",
+      "share": 7
+     },
+     {
+      "name": "리뷰 혜택 안내",
+      "role": "사회적 증거·행동 유도",
+      "copy": "텍스트 리뷰 1,000원 지급 / 포토·동영상 리뷰 2,000원 지급 / 배송 완료 후 30일 이내",
+      "share": 4
+     },
+     {
+      "name": "제품 상세 정보",
+      "role": "구매 전 확인",
+      "copy": "용량 4g / 사용기한 개봉 전 30개월 / 사용법 / 제조사 / 전성분 / 사용 시 주의사항 / 고객상담실",
+      "share": 7
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#E3ADA4",
+     "pct": 35
+    },
+    {
+     "hex": "#FCF5F5",
+     "pct": 20
+    },
+    {
+     "hex": "#F8FBFC",
+     "pct": 16
+    },
+    {
+     "hex": "#965E63",
+     "pct": 15
+    },
+    {
+     "hex": "#F3E2D8",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "AMUSE | 듀 틴트 - 다채로운 컬러 선택 가능한 베스트셀러",
+  "height_px": 23602,
+  "link_url": "https://amusemakeup.com/product/detail.html?product_no=486",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "108fc06c1a8d",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=587&cate_no=1&display_group=5",
+  "image_src": "https://anua.kr/product/detail.html?product_no=587&cate_no=1&display_group=5",
+  "collected_at": "2026-12-13",
+  "hash": "b239fee6b48df232",
+  "image": "images/108fc06c1a8d.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "비타 C 캡슐 브라이트닝 미스트 (100mL)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "뿌리는 비타민",
+    "sub": "잡티 케어",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단 좌측에 제품 단독컷을 배치하고 우측 상단 원형 배지 2개(뿌리는 비타민, 잡티 케어)로 핵심 효능을 요약하며, 노란 배경과 캡슐 질감을 강조하는 구성",
+   "tone": [
+    "상큼",
+    "맑음",
+    "비타민 에너지"
+   ],
+   "target": "비타민 성분으로 칙칙함과 잡티를 가볍게 관리하고 싶은 20~30대 여성",
+   "why_it_hooks": "선명한 노란색과 캡슐이 가득 찬 제품 병이 한눈에 '비타민'과 '밝음'을 연상시킵니다. 원형 배지가 '뿌리는 비타민', '잡티 케어'라는 효능을 짧게 전달해 시선을 붙잡습니다.",
+   "pdp": {
+    "first_screen_hook": "선명한 노란 배경 위 캡슐 가득한 제품 병과 원형 배지 '뿌리는 비타민·잡티 케어'가 첫눈에 효능을 전달합니다.",
+    "sections": [
+     {
+      "name": "히어로 제품컷",
+      "role": "제품 소개·첫인상",
+      "copy": "뿌리는 비타민 / 잡티 케어",
+      "share": 15
+     },
+     {
+      "name": "제품 분사 연출",
+      "role": "사용감 시각화",
+      "copy": "<UNKNOWN>",
+      "share": 12
+     },
+     {
+      "name": "모델 피부 컷",
+      "role": "결과 이미지 제시",
+      "copy": "<UNKNOWN>",
+      "share": 18
+     },
+     {
+      "name": "제형·캡슐 클로즈업",
+      "role": "성분·제형 근거",
+      "copy": "<UNKNOWN>",
+      "share": 15
+     },
+     {
+      "name": "제품 재노출 및 배지",
+      "role": "구매 결정 리마인드",
+      "copy": "뿌리는 비타민 / 잡티 케어",
+      "share": 25
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFAFA",
+     "pct": 42
+    },
+    {
+     "hex": "#FDF277",
+     "pct": 31
+    },
+    {
+     "hex": "#D7C75F",
+     "pct": 13
+    },
+    {
+     "hex": "#FEF8AA",
+     "pct": 13
+    },
+    {
+     "hex": "#FAF9FD",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "한국어 쇼핑몰 | 비타 C 캡슐 브라이트닝 미스트 30mL",
+  "height_px": 6294,
+  "link_url": "https://anua.kr/product/detail.html?product_no=587&cate_no=1&display_group=5",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "8f73d7a3d32b",
   "brand": "셀리맥스",
   "channel": "상세페이지",
