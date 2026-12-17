@@ -1,5 +1,3553 @@
 [
  {
+  "id": "cc664b518968",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261217/f92607f13019b6287082bdeb4813b766.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "bbd669dada5c5c5a",
+  "image": "images/cc664b518968.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "온디온 뉴 패드 라인 (클렌징 폼, 클렌징 패드, 앰플, 버블 토너, 젤 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "라벤더 그라데이션 배경 우측에 제품 5종을 일렬로 배치하고, 좌측은 여백으로 비워둠",
+   "tone": [
+    "미니멀",
+    "청초함",
+    "라벤더 감성"
+   ],
+   "target": "온디온 라인의 피부 고민 케어 루틴을 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "통일된 보라색 패키지 5종이 같은 높이로 나란히 놓여 라인 전체가 한눈에 들어오며, 여백 많은 연보라 배경이 제품을 또렷하게 부각합니다.",
+   "palette": [
+    {
+     "hex": "#DED1F9",
+     "pct": 42
+    },
+    {
+     "hex": "#ECE9F3",
+     "pct": 18
+    },
+    {
+     "hex": "#FAF8FE",
+     "pct": 17
+    },
+    {
+     "hex": "#E7E1F6",
+     "pct": 16
+    },
+    {
+     "hex": "#BDAEE1",
+     "pct": 7
+    }
+   ]
+  },
+  "alt": "피부 속까지 확실해진 흔적 케어",
+  "link_url": "https://isntree.com/product/list.html?cate_no=71",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3099401e754d",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree.com/web/product/medium/202612/1d5f90aabc8a244966c06b3b6eebd8ec.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "02020212b2a2b232",
+  "image": "images/3099401e754d.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이즈앤트리",
+   "product": "얼트라 로우 몰레큘러 히알루론산 세럼 (50ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "인증·임상",
+    "secondary": [
+     "성분·효능",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "ULTRA-LOW MOLECULAR HYALURONIC ACID SERUM",
+    "sub": "14 layers of moisture / Quick absorbing HA serum / Deeply hydrates & relieves skin",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "흰 배경 중앙에 투명 블루 스포이드 세럼 병을 크게 배치하고, 좌상단에 '99%' 흡수력 만족도 뱃지, 우측에 Vegan·FSC·Eco Friendly 인증 마크를 세로로 나열해 신뢰 요소를 보조한다.",
+   "tone": [
+    "청량",
+    "깨끗함",
+    "신뢰감"
+   ],
+   "target": "건조함과 수분 부족에 민감하고, 성분과 인증을 꼼꼼히 따지는 20~30대 여성 소비자",
+   "why_it_hooks": "흰 배경에 맑은 블루 톤 병이 돋보이고, '99%' 흡수력 만족도와 Vegan·FSC 인증 마크가 한눈에 신뢰를 준다. 제품 이름의 '초저분자 히알루론산'이라는 성분 키워드도 관심을 끈다.",
+   "palette": [
+    {
+     "hex": "#F6F6F6",
+     "pct": 78
+    },
+    {
+     "hex": "#A7D0D8",
+     "pct": 11
+    },
+    {
+     "hex": "#F0F8F8",
+     "pct": 6
+    },
+    {
+     "hex": "#FBFCFC",
+     "pct": 3
+    },
+    {
+     "hex": "#F7F6F6",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "초저분자 히아루론산 세럼 50ml",
+  "link_url": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%EC%84%B8%EB%9F%BC-50ml/55/category/1/display/6/?icid=MAIN.product_listmain_5",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "cb4a7a82530a",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree01.cafe24.com/web/upload/NNEditor/20261217/eb2dbc6a08d757c322f4b9f5df5d52ce.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "a0e0929eb2d6eca6",
+  "image": "images/cb4a7a82530a.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이즈앤트리",
+   "product": "어니언 뉴패어 라인 (클렌징 폼, 클리어 패드, 앰플, 버블 토너, 젤 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "보라색 그라데이션 배경 앞에 5개 제품을 한 줄로 나란히 배치하고, 하단 선반 위에 놓아 제품 라인업을 한눈에 보여줌",
+   "tone": [
+    "청량",
+    "모던",
+    "깔끔"
+   ],
+   "target": "양파 성분 라인으로 피부 잡티·모공 등 피부 고민 케어를 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "단색 보라 배경과 동일 컬러 톤의 제품 패키지가 강한 색 대비를 만들어 시선을 바로 붙잡습니다. 글자나 할인 문구 없이 라인업을 정돈해 보여주어 제품 자체의 통일감과 신뢰감을 전달합니다.",
+   "palette": [
+    {
+     "hex": "#CCBBE5",
+     "pct": 25
+    },
+    {
+     "hex": "#BCA3E6",
+     "pct": 25
+    },
+    {
+     "hex": "#6D5B92",
+     "pct": 21
+    },
+    {
+     "hex": "#E6DBF2",
+     "pct": 16
+    },
+    {
+     "hex": "#D5C8E7",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.isntree.com/product/list.html?cate_no=71",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "93b4cb1b6d7f",
+  "brand": "이즈앤트리",
+  "channel": "공식몰",
+  "source_name": "이즈앤트리 국내 공식몰",
+  "page_url": "https://isntree.com/",
+  "image_src": "https://isntree.com/web/product/medium/202612/65d93e681cfc7fb44da9457e354125ce.png",
+  "collected_at": "2026-12-17",
+  "hash": "22166a6a6a6a6a30",
+  "image": "images/93b4cb1b6d7f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이즈앤트리",
+   "product": "울트라 로우 몰레큘러 히알루론산 토너 300ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "리뷰·랭킹",
+    "secondary": [
+     "인증·임상",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "ULTRA-LOW MOLECULAR HYALURONIC ACID TONER",
+    "sub": "14 layers of moisture / Quick absorbing HA toner / Deeply hydrates & smoothens skin",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품을 중앙에 크게 배치하고, 우측 상단에 어워즈 1위·품절 방지 인증·비건·에코 프렌들리 뱃지를 세로로 나열해 신뢰 요소를 강조함",
+   "tone": [
+    "청량",
+    "수분감",
+    "깨끗함"
+   ],
+   "target": "히알루론산 토너로 촉촉한 수분 케어를 원하는 건성·복합성 민감 피부 소비자",
+   "why_it_hooks": "하늘색 투명 용기와 흰색 캡이 시원한 수분감을 직관적으로 전달하고, 우측의 1위 어워즈·98% 재구매 만족도 뱃지가 짧은 시간에 제품 신뢰도를 높여 시선을 붙잡습니다.",
+   "palette": [
+    {
+     "hex": "#F6F6F6",
+     "pct": 70
+    },
+    {
+     "hex": "#ABD9E2",
+     "pct": 15
+    },
+    {
+     "hex": "#EDF8F9",
+     "pct": 10
+    },
+    {
+     "hex": "#FBFBFB",
+     "pct": 3
+    },
+    {
+     "hex": "#F8F6F6",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "초저분자 히아루론산 토너 300ml",
+  "link_url": "https://isntree.com/product/%EC%B4%88%EC%A0%80%EB%B6%84%EC%9E%90-%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0%EC%82%B0-%ED%86%A0%EB%84%88-300ml/56/category/1/display/8/?icid=MAIN.product_listmain_7",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5c2d706efb48",
+  "brand": "롬앤",
+  "channel": "공식몰",
+  "source_name": "롬앤 국내 공식몰",
+  "page_url": "https://romand.com/",
+  "image_src": "https://romand.staticlbi.com/600xauto/images/biens/1/05d02c547764df151258e2889fe2b0c3/photo_50c77b7bb4d5efe4501d46da6f641535.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "998689c9cb490e4e",
+  "image": "images/5c2d706efb48.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "롬앤",
+   "product": "미확인 (빈 실내 공간 사진, 제품 없음)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "<UNKNOWN>",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "흰색 타일 바닥과 벽의 빈 실내 공간이 화면을 채우며, 대리석 벽난로와 창문 너머 발코니가 보이는 구도. 제품이나 문구는 없음.",
+   "tone": [
+    "미니멀",
+    "밝은 자연광",
+    "빈 공간"
+   ],
+   "target": "<UNKNOWN>",
+   "why_it_hooks": "이미지에 제품, 문구, 할인 정보가 없어 시선을 끄는 요소가 확인되지 않습니다. 롬앤 브랜드 광고나 상세페이지로 보기 어려운 부동산 빈방 사진입니다.",
+   "palette": [
+    {
+     "hex": "#A7A48E",
+     "pct": 32
+    },
+    {
+     "hex": "#B0AC96",
+     "pct": 22
+    },
+    {
+     "hex": "#BBB7A1",
+     "pct": 20
+    },
+    {
+     "hex": "#969584",
+     "pct": 17
+    },
+    {
+     "hex": "#D1CBBA",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.romand.com/vente/1-hyeres/appartement/t1/30546-appartement-t1-de-23-m-avec-grande-hauteur-sous-plafond-balcon-en-vente-99-000-a-hyeres/",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "fea0a22b8e13",
+  "brand": "롬앤",
+  "channel": "공식몰",
+  "source_name": "롬앤 국내 공식몰",
+  "page_url": "https://romand.com/",
+  "image_src": "https://romand.staticlbi.com/600xauto/images/biens/1/d09c125c94ba9dcf6f893a86b438bf09/photo_64e0b5edbd241dd650d5686145642e89.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "47b3999f4c1c3c48",
+  "image": "images/fea0a22b8e13.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "롬앤",
+   "product": "없음 (건물 외관 사진)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "없음",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "베이지색 외벽의 주택 건물 전경이 화면 대부분을 차지하고, 덧창과 창문이 배치된 일반 건물 사진이며 글자나 제품은 없음",
+   "tone": [
+    "자연스러운",
+    "시골풍",
+    "무채색 일상"
+   ],
+   "target": "해당 없음 (롬앤 제품과 무관한 부동산·건물 사진으로 보임)",
+   "why_it_hooks": "화장품 광고로 볼 만한 요소가 없고, 롬앤 제품이나 홍보 문구가 보이지 않아 시선을 끄는 포인트가 없습니다. 공식몰 이미지로 수집되었더라도 광고 이미지가 아닌 것으로 판단됩니다.",
+   "palette": [
+    {
+     "hex": "#7B8275",
+     "pct": 22
+    },
+    {
+     "hex": "#E4DAD5",
+     "pct": 22
+    },
+    {
+     "hex": "#C3C5B8",
+     "pct": 21
+    },
+    {
+     "hex": "#BCF0F6",
+     "pct": 20
+    },
+    {
+     "hex": "#E6E1E0",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.romand.com/vente/9-bormes-les-mimosas/villa/t8/33014-dans-villa-5-appartements-avec-2400-m2-de-terrain/",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "c7861d821a04",
+  "brand": "롬앤",
+  "channel": "공식몰",
+  "source_name": "롬앤 국내 공식몰",
+  "page_url": "https://romand.com/",
+  "image_src": "https://romand.staticlbi.com/600xauto/images/biens/1/61c0279e403462fa41c9627a269a5e1c/photo_9d27dcbf4766562ed8d4dbc8cc960673.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "6b0c7d6d2d7e6f48",
+  "image": "images/c7861d821a04.jpg",
+  "analysis": null,
+  "alt": "",
+  "link_url": "https://www.romand.com/vente/1-hyeres/appartement/t2/35799-centre-ville-dans-residence-de-standing-t2-avec-balcon-garage/",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "0515d6ae7342",
+  "brand": "롬앤",
+  "channel": "공식몰",
+  "source_name": "롬앤 국내 공식몰",
+  "page_url": "https://romand.com/",
+  "image_src": "https://romand.staticlbi.com/600xauto/images/biens/1/3b0be15b72a1af972b3eefeddbf1596a/photo_fecf94754fa956837f021a9b0fdd23ef.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "ee0c0c72250fd9e4",
+  "image": "images/0515d6ae7342.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "없음",
+   "product": "없음 (부동산/주택 외관 사진)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "해당 없음",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "지중해풍 2층 주택 외관이 화면 중앙에 전체적으로 담겨 있으며, 이미지 하단 좌측에 'Contenu généré par l'IA' 워터마크만 있음",
+   "tone": [
+    "지중해풍",
+    "따뜻함",
+    "전원적"
+   ],
+   "target": "해당 없음 (롬앤 제품 광고가 아님)",
+   "why_it_hooks": "이미지는 파란 덧문과 아치형 테라스가 있는 주택 외관 사진으로, 롬앤 화장품과 관련이 없습니다. 홍보 문구나 제품이 없어 광고 분석 대상이 아닙니다.",
+   "palette": [
+    {
+     "hex": "#121B15",
+     "pct": 29
+    },
+    {
+     "hex": "#263322",
+     "pct": 23
+    },
+    {
+     "hex": "#5A6866",
+     "pct": 19
+    },
+    {
+     "hex": "#5499CC",
+     "pct": 15
+    },
+    {
+     "hex": "#CBB690",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.romand.com/vente/1-hyeres/villa/t6/27629-hyeres-villa-t6-garage-construction-traditionnelle/",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "73c6e8130ef6",
+  "brand": "롬앤",
+  "channel": "공식몰",
+  "source_name": "롬앤 국내 공식몰",
+  "page_url": "https://romand.com/",
+  "image_src": "https://romand.staticlbi.com/600xauto/images/biens/1/b5ae7a7f6c9f3ac7f68bf78fae49df9a/photo_da7ac3da9581b4466ea9b77e55775e90.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "248c8ea6b5cc1426",
+  "image": "images/73c6e8130ef6.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "롬앤",
+   "product": "<UNKNOWN>",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "<UNKNOWN>",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "타일 바닥과 노란 벽, 나무 울타리가 있는 빈 테라스 풍경으로 제품·모델·글자가 전혀 없음",
+   "tone": [
+    "빈티지",
+    "맑은 하늘",
+    "차분함"
+   ],
+   "target": "<UNKNOWN>",
+   "why_it_hooks": "이미지에는 제품, 모델, 홍보 문구가 없어 시선을 끄는 요소가 거의 없습니다. 공식몰 수집 대상이지만 광고 소재가 아닌 일반 공간 사진으로 보입니다.",
+   "palette": [
+    {
+     "hex": "#4B3729",
+     "pct": 28
+    },
+    {
+     "hex": "#CBAA80",
+     "pct": 26
+    },
+    {
+     "hex": "#9D9E9C",
+     "pct": 16
+    },
+    {
+     "hex": "#80766C",
+     "pct": 15
+    },
+    {
+     "hex": "#E8C8A1",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.romand.com/vente/1-hyeres/appartement/t4/29699-hyeres-gare-vaste-t4-de-90-m2-20-m2-de-terrasse-avec-tres-faible-charges/",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5160f858bd71",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=143",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=143",
+  "collected_at": "2026-12-17",
+  "hash": "3e5c91f36b612d7f",
+  "image": "images/5160f858bd71.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 마일드 선 크림 (SPF50+ PA++++, 60ml) 및 구성품 세트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "사은품",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "Torriden DIVE IN Mild Sun Cream SPF50+ PA++++ Low Molecular Hyaluronic Acid",
+    "sub": "DIVE INTO POSITIVE MOMENT / YOUR SKIN IS OUR PLANET / Clean & Vegan Recycled Tube / Made in Korea",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 튜브와 패키지를 연속 배치하고, 상단 블루 톤 박스 세트로 구성품을 보여주며 저분자 히알루론산 문구를 제품 옆에 배치한다.",
+   "tone": [
+    "청량함",
+    "깨끗함",
+    "미니멀"
+   ],
+   "target": "자외선 차단제의 끈적임과 자극을 피하고 싶은 민감·건조 피부 사용자",
+   "why_it_hooks": "밝은 흰색과 블루 포인트 컬러로 시원하고 깨끗한 인상을 주며, 저분자 히알루론산이라는 핵심 성분을 제품 전면에 명시해 기능에 대한 기대를 만든다.",
+   "pdp": {
+    "first_screen_hook": "흰 튜브와 블루 캡의 제품 사진에 'Low Molecular Hyaluronic Acid' 문구를 더해 수분·청량 이미지를 첫 화면에서 전달한다.",
+    "sections": [
+     {
+      "name": "브랜드 메시지 및 제품 전면",
+      "role": "공감 후킹",
+      "copy": "YOUR SKIN IS OUR PLANET / CLEAN & VEGAN RECYCLED TUBE",
+      "share": 10
+     },
+     {
+      "name": "제품 핵심 정보",
+      "role": "해결책 제시",
+      "copy": "DIVE IN Mild Sun Cream SPF50+ PA++++ / Low Molecular Hyaluronic Acid",
+      "share": 20
+     },
+     {
+      "name": "제품 디테일 컷",
+      "role": "근거",
+      "copy": "60ml 2.02 fl.oz. / Made in Korea",
+      "share": 20
+     },
+     {
+      "name": "구성품 및 박스 언박싱",
+      "role": "사회적 증거",
+      "copy": "DIVE INTO POSITIVE MOMENT / 구성품 세트 연출",
+      "share": 25
+     },
+     {
+      "name": "제품 사용 컷 및 질감 연출",
+      "role": "구매 결정",
+      "copy": "Low Molecular Hyaluronic Acid / 손에 든 제품 컷",
+      "share": 25
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#6E6C63",
+     "pct": 33
+    },
+    {
+     "hex": "#3F3C40",
+     "pct": 20
+    },
+    {
+     "hex": "#959791",
+     "pct": 19
+    },
+    {
+     "hex": "#B9B9B3",
+     "pct": 16
+    },
+    {
+     "hex": "#DBD9CE",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 4515,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=143",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "19c50f187675",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2577&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2577&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "collected_at": "2026-12-17",
+  "hash": "f4f0dcf864f4f4f7",
+  "image": "images/19c50f187675.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 셀메이징 비타C 브라이트닝 크림 (50ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "인체적용시험으로 증명한 '맑은 안색' 캡슐 크림 — 칙칙함·잡티·모공 다크닝 해결",
+    "secondary": [
+     "성분·효능: 5D 나노 리포좀 비타민C + 글루타치온 + 판테놀",
+     "인증·임상: 피부 겉·속 잡티, 3중 피부톤, 모공 다크닝, 30층 속보습 인체적용시험",
+     "사은품 없음 / 할인율 없음 — 임상 수치 중심 설득"
+    ]
+   },
+   "copy": {
+    "main": "피곤해 보이고 칙칙한 안색이 신경 쓰여요 → 셀메이징 비타C 브라이트닝 크림",
+    "sub": "정교한 미백 설계로 효과적인 데일리 안색 케어! / 맑은 안색 캡슐 토닝 / 칙칙한 피부 톤 개선, 겉&속 잡티 개선, 5D 나노 리포좀 비타민",
+    "cta": "CHECK POINT! / 민감 피부 자극 인체적용시험 완료 — 안심하고 사용하실 수 있습니다"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 말풍선형 고민 공감 → 중단 제품 3병 컷과 수치 원형 배지 → 하단 임상 비포애프터 및 성분 설명을 세로로 길게 나열하는 구조",
+   "tone": [
+    "신뢰·과학적",
+    "따뜻한 오렌지 비타민 무드",
+    "임상 근거 중심"
+   ],
+   "target": "칙칙한 안색, 잡티·모공 다크닝 고민이 있으며 자극 없이 데일리로 미백 케어를 원하는 20~40대 여성",
+   "why_it_hooks": "따뜻한 오렌지 그라데이션과 말풍선 고민 문구가 먼저 공감을 끌어내고, 이어지는 +23.7%, +20.5% 같은 임상 수치 배지가 구체적인 근거로 시선을 붙잡습니다.",
+   "pdp": {
+    "first_screen_hook": "말풍선으로 '칙칙한 안색', '잡티·그늘진 모공' 고민을 던져 공감을 유도한 뒤 '셀메이징 비타C 브라이트닝 크림'을 제목으로 제시합니다.",
+    "sections": [
+     {
+      "name": "고민 공감 말풍선",
+      "role": "공감 후킹",
+      "copy": "피곤해 보이고 칙칙한 안색이 신경 쓰여요 / 점점 진해지는 잡티와 그늘진 모공이 고민이에요 / 속보습과 미백을 함께 챙길 수 있는 제품은 없을까요? / 자극 없이 데일리로 효과적인 미백 케어를 원해요!",
+      "share": 8
+     },
+     {
+      "name": "제품 소개 타이틀",
+      "role": "문제 제기 후 해결책 제시",
+      "copy": "안색을 맑게 밝혀주는 데일리 미백 케어를 원한다면? 정교한 미백 설계로 효과적인 데일리 안색 케어! 셀메이징 비타C 브라이트닝 크림",
+      "share": 6
+     },
+     {
+      "name": "제품 비주얼 및 핵심 효능 3가지",
+      "role": "제품 소개",
+      "copy": "칙칙한 피부 톤 개선 / 겉&속 잡티 개선 / 5D 나노 리포좀 비타민, 인체적용시험 완료 각주",
+      "share": 7
+     },
+     {
+      "name": "미백 부스팅 설계 및 특허 캡슐 기술",
+      "role": "기술 근거",
+      "copy": "미백 효과를 끌어올리는 토리든의 미백 부스팅 설계 / 특허받은 CellFusome 공법으로 미백 시너지 성분을 피부 속까지 전달",
+      "share": 7
+     },
+     {
+      "name": "임상 수치 배지",
+      "role": "사회적 증거·임상 근거",
+      "copy": "인체적용시험으로 증명하는 #맑은안색캡슐크림: 피부 겉 잡티 +23.7%, 속 잡티 +20.5%, 3중 피부톤 개선, 모공 다크닝 +5.07%, 30층 속보습 +159%",
+      "share": 10
+     },
+     {
+      "name": "CHECK POINT (구매 대상 체크리스트)",
+      "role": "자기 진단",
+      "copy": "푸석하고 피곤해 보이는 안색이 고민일 때 / 잡티·주근깨부터 모공 주변까지 맑게 케어하고 싶을 때 / 미백과 보습을 동시에 채워줄 크림이 필요할 때 / 끈적임 없이 산뜻한 미백 크림을 찾고 있을 때",
+      "share": 6
+     },
+     {
+      "name": "성분 설명 (5D 나노 리포좀 비타민C 콤플렉스)",
+      "role": "성분 근거",
+      "copy": "아스코빌팔미테이트, 아스코빌테트라이소팔미테이트, 아스코빌글루코사이드, 3-O-에틸아스코빅애씨드, 아스코빅애씨드 / 순수 비타민C 함량보다 흡수력과 안정도가 높은 유도체 성분 배합",
+      "share": 9
+     },
+     {
+      "name": "POINT 1 - 속잡티까지 5중 토닝케어",
+      "role": "비포애프터 근거",
+      "copy": "칙칙한 피부 톤 개선(노란톤 -19.06%, 투명도 +10.98%, 갈색톤 -13.08%) / 거뭇한 겉잡티 +23.7% / 속잡티 +20.5% (사용 전후 이미지, 2주 후)",
+      "share": 10
+     },
+     {
+      "name": "POINT 2 - 모공 다크닝까지 타겟팅",
+      "role": "비포애프터 근거",
+      "copy": "모공 부위 피부톤 밝기 개선 (사용 2주 후 비교 이미지)",
+      "share": 5
+     },
+     {
+      "name": "사용감 만족도 및 설문",
+      "role": "사회적 증거",
+      "copy": "사용 후 만족도 100% / 피부 톤이 밝아져 안색이 환해진 것 같아요 100% / 눈에 보이는 잡티가 옅어진 느낌 100% / 끈적임 없이 촉촉하고 산뜻 100% / 비타 캡슐이 부드럽게 녹으면서 잘 흡수 100%",
+      "share": 7
+     },
+     {
+      "name": "민감 피부 자극 인체적용시험",
+      "role": "안전성 근거",
+      "copy": "민감 피부 자극 인체적용시험 완료, 안심하고 사용하실 수 있습니다 (30명, 2026.04.21~04.23)",
+      "share": 5
+     },
+     {
+      "name": "텍스처 설명",
+      "role": "사용감 소구",
+      "copy": "TEXTURE: 롤링하는 순간 비타 캡슐이 부드럽게 터지고, 촉촉하게 흡수되는 사용감",
+      "share": 4
+     },
+     {
+      "name": "마무리 및 브랜드 메시지",
+      "role": "브랜드 각인",
+      "copy": "YOUR SKIN IS OUR PLANET / TORRIDEN 브랜드 로고",
+      "share": 3
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F8B257",
+     "pct": 26
+    },
+    {
+     "hex": "#ED8E2D",
+     "pct": 26
+    },
+    {
+     "hex": "#FEF3E2",
+     "pct": 24
+    },
+    {
+     "hex": "#FAD9AA",
+     "pct": 15
+    },
+    {
+     "hex": "#FEFCF6",
+     "pct": 9
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 30375,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2577&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "d5f27dafacd8",
+  "brand": "라운드랩",
+  "channel": "공식몰",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/",
+  "image_src": "https://roundlab.com/cdn/shop/files/award_winning_morning_2.png?v=1783328212&width=1000",
+  "collected_at": "2026-12-17",
+  "hash": "f7bfd6f1989acdcd",
+  "image": "images/d5f27dafacd8.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "라운드랩",
+   "product": "라운드랩 독도 라인업 (독도 토너, 자작나무 수분 선크림, 독도 마스크, 독도 클렌저, 자작나무 수분 크림, 소나무 진정 시카 앰플)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품군 통합 비주얼(브랜드 시그니처 독도·자작나무 일러스트)",
+    "secondary": [
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰색·하늘색 단상 위에 6개 제품을 높낮이를 달리해 배치하고, 중앙 상단에 독도 토너를 세워 시선을 모은다.",
+   "tone": [
+    "청량",
+    "미니멀",
+    "자연친화"
+   ],
+   "target": "깔끔하고 순한 수분 케어를 선호하며, 브랜드 세계관과 라인업을 함께 고르는 20~30대 여성 소비자",
+   "why_it_hooks": "흰색과 파란색 계열의 통일된 톤에 독도·자작나무 일러스트가 반복되어 한눈에 라운드랩 브랜드임을 인식시킨다. 여러 제품을 한 화면에 모아 루틴 구성을 자연스럽게 떠올리게 한다.",
+   "palette": [
+    {
+     "hex": "#D1D9E3",
+     "pct": 25
+    },
+    {
+     "hex": "#E0E5EE",
+     "pct": 23
+    },
+    {
+     "hex": "#A0ABB6",
+     "pct": 20
+    },
+    {
+     "hex": "#EAF0F7",
+     "pct": 17
+    },
+    {
+     "hex": "#F0F1F5",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://roundlab.com/products/award-winning-favorites-routine",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "6e0d129abe90"
+ },
+ {
+  "id": "5454cd97cb23",
+  "brand": "라운드랩",
+  "channel": "공식몰",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/",
+  "image_src": "https://roundlab.com/cdn/shop/files/261113_add-soybean-serum-bottle-1-existing-bundle_consist_1x1_agent_1.png?v=1794595763&width=1000",
+  "collected_at": "2026-12-17",
+  "hash": "7e6bf3f2c9cd91dd",
+  "image": "images/5454cd97cb23.jpg",
+  "analysis": null,
+  "alt": "",
+  "link_url": "https://roundlab.com/products/award-winning-night-day-nourish-routine",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "86bf834f972f"
+ },
+ {
+  "id": "c7e74e71f3c1",
+  "brand": "라운드랩",
+  "channel": "공식몰",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/",
+  "image_src": "https://roundlab.com/cdn/shop/files/mcp_edit_image_1796771992762_a7b00g4q8.png?v=1796774689&width=1000",
+  "collected_at": "2026-12-17",
+  "hash": "4b0d4b3368a978d4",
+  "image": "images/c7e74e71f3c1.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "라운드랩 시트 마스크 라인업 (자작나무 수분 마스크, 약콩 마스크, 독도 1025 워터젤 마스크, 동백 딥 콜라겐 탄력 젤 마스크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "자작나무 수액이 들어있는 촉촉한 수분 마스크 / 약콩이 들어있는 이로운 마스크 / 독도 1025 Water Gel / 동백 딥 콜라겐 탄력 젤 마스크",
+    "sub": "#수분진정 #히알루론산 #승편시트 / #콩론보습 #세라마이드 #극세사시트 / #딥 워터젤 / #모공탄력 #피부 결 #콜라겐",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "흰색·회색 배경 위 4종 패키지를 높이가 다른 화이트 큐브 받침대에 계단식으로 배치해 제품 라인업을 한눈에 보여주고, 각 박스의 일러스트 색감(블루·그린·스카이블루·핑크)으로 제품을 구분함",
+   "tone": [
+    "미니멀",
+    "청량",
+    "일러스트 감성"
+   ],
+   "target": "자연 성분과 부드러운 감성의 패키지를 선호하며, 수분·보습·탄력 등 피부 고민별로 마스크팩을 고르는 20~30대 여성 소비자",
+   "why_it_hooks": "패키지마다 다른 파스텔·블루 계열 일러스트와 여백이 많은 흰 배경이 깔끔하게 대비되어 매장 진열처럼 시선을 끕니다. 특히 자작나무 숲, 콩밭, 독도, 동백꽃 등 각기 다른 풍경 모티프가 제품 성분 스토리를 직관적으로 전달합니다.",
+   "palette": [
+    {
+     "hex": "#D8D4DA",
+     "pct": 30
+    },
+    {
+     "hex": "#D0CED5",
+     "pct": 24
+    },
+    {
+     "hex": "#C2A4B2",
+     "pct": 16
+    },
+    {
+     "hex": "#EDEAEE",
+     "pct": 15
+    },
+    {
+     "hex": "#E6E2E7",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://roundlab.com/products/barrier-reset-mask-bundle-34pcs",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "03ac7b958d03"
+ },
+ {
+  "id": "70986c1dec28",
+  "brand": "라운드랩",
+  "channel": "공식몰",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/",
+  "image_src": "https://roundlab.com/cdn/shop/files/Dokdo_Skin_Barrier_Hydration_Routine_Bundle_1.png?v=1777486333&width=1000",
+  "collected_at": "2026-12-17",
+  "hash": "f73fa6a8b8a8cccc",
+  "image": "images/70986c1dec28.jpg",
+  "analysis": null,
+  "alt": "",
+  "link_url": "https://roundlab.com/products/dokdo-skin-barrier-hydration-routine",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "551da050114c"
+ },
+ {
+  "id": "6e0d129abe90",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/award-winning-favorites-routine",
+  "image_src": "https://roundlab.com/products/award-winning-favorites-routine",
+  "collected_at": "2026-12-17",
+  "hash": "1e9f87ad0c27818f",
+  "image": "images/6e0d129abe90.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "1025 독도 토너 및 1025 독도 클렌저 (모닝 루틴 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "미니멀한 흰색·블루 독도 패키지와 '1025 독도' 시리즈 아이덴티티로 한 루틴을 한눈에 보여주는 구성",
+    "secondary": [
+     "수상작 모닝 루틴 (페이지 제목 기준 Award Winning Favorites)",
+     "자작나무 수분 선세럼 등 함께 구성된 제품 라인업",
+     "대용량 토너 + 소용량 트래블 사이즈 구성"
+    ]
+   },
+   "copy": {
+    "main": "독도 토너 / 독도 클렌저 (ROUND LAB 1025 DOKDO TONER / CLEANSER)",
+    "sub": "Award Winning Favorites Morning Routine | Round Lab",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 사진을 위에서 아래로 나열하며 토너·클렌저·선세럼·트래블 사이즈를 순차적으로 보여주고, 패키지의 독도 일러스트와 '1025' 넘버링을 반복 노출하는 구조",
+   "tone": [
+    "청량",
+    "미니멀",
+    "신뢰감"
+   ],
+   "target": "민감하거나 자극 없는 순한 기초를 찾는 20~30대 여성 소비자의 아침 루틴 입문자",
+   "why_it_hooks": "흰색과 연한 블루 톤의 깨끗한 패키지에 독도 일러스트가 더해져 '맑고 순한' 이미지를 즉각 전달합니다. 같은 시리즈 제품이 연속으로 보여 루틴 구매를 자연스럽게 떠올리게 합니다.",
+   "pdp": {
+    "first_screen_hook": "흰 바탕에 독도 일러스트와 '1025 DOKDO' 로고가 크게 배치된 토너·클렌저 제품컷으로 브랜드 시리즈를 한눈에 인식시킵니다.",
+    "sections": [
+     {
+      "name": "메인 제품 비주얼",
+      "role": "공감 후킹",
+      "copy": "ROUND LAB 1025 DOKDO TONER / CLEANSER",
+      "share": 15
+     },
+     {
+      "name": "제품 디테일 컷(토너)",
+      "role": "제품 신뢰 형성",
+      "copy": "1025 독도토너 (병 라벨·용량 노출)",
+      "share": 15
+     },
+     {
+      "name": "제품 디테일 컷(클렌저)",
+      "role": "제품 신뢰 형성",
+      "copy": "1025 독도클렌저 (튜브 라벨·제조정보 노출)",
+      "share": 20
+     },
+     {
+      "name": "트래블 사이즈 토너",
+      "role": "해결책 제시",
+      "copy": "1025 독도토너 소용량 구성",
+      "share": 15
+     },
+     {
+      "name": "사용 장면·라이프스타일 컷",
+      "role": "사용 장면 연상",
+      "copy": "욕실·세면대에서 손에 든 클렌저 컷",
+      "share": 20
+     },
+     {
+      "name": "라인업 마무리",
+      "role": "행동 유도",
+      "copy": "Award Winning Favorites Morning Routine",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#A49685",
+     "pct": 26
+    },
+    {
+     "hex": "#4D3827",
+     "pct": 24
+    },
+    {
+     "hex": "#81705F",
+     "pct": 24
+    },
+    {
+     "hex": "#E0D6C5",
+     "pct": 13
+    },
+    {
+     "hex": "#C0B4A5",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "Award Winning Favorites Morning Routine | Round Lab",
+  "height_px": 9605,
+  "link_url": "https://roundlab.com/products/award-winning-favorites-routine",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "d5f27dafacd8"
+ },
+ {
+  "id": "86bf834f972f",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/award-winning-night-day-nourish-routine",
+  "image_src": "https://roundlab.com/products/award-winning-night-day-nourish-routine",
+  "collected_at": "2026-12-17",
+  "hash": "1f87238d250c3389",
+  "image": "images/86bf834f972f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "라운드랩 1025 독도 토너, 독도 클렌저, 자작나무 수분 선세럼, 독도 수분 팩/밤, 독도 클렌징 오일 등 Night & Day Nourish 루틴 구성",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "리뷰·후기형 사용 루틴 노출",
+    "secondary": [
+     "루틴 제안",
+     "수상·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "Award-Winning Night & Day Nourish Routine",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 사용자 리뷰/비포 이미지, 이후 제품 단독컷과 실사용 연출컷이 세로로 이어지는 구조. 제품 라벨 중심으로 촬영되어 브랜드 아이덴티티(독도 일러스트, 블루 그라데이션)가 반복 노출됨.</layout>\n<parameter name=\"tone\">[\"청결·청량\", \"미니멀\", \"실사용 리얼\"]",
+   "target": "민감성·건조함을 느끼는 20~40대 여성 중 단계별 스킨케어 루틴을 원하는 소비자",
+   "why_it_hooks": "상단의 붉고 거친 피부 사진(비포 이미지)이 문제 상황을 직관적으로 보여주고, 이어지는 제품 컷이 해결책으로 연결되어 궁금증을 유발합니다. 흰색·블루 톤의 깨끗한 제품 디자인이 일관되게 반복되어 시선을 머물게 합니다.</why_it_hooks>\n<parameter name=\"pdp\">{\"first_screen_hook\": \"붉게 자극받은 피부 상태의 사진이 첫 화면에 나와 문제 상황에 대한 공감과 궁금증을 동시에 유발\", \"sections\": [{\"name\": \"문제 공감 후킹\", \"role\": \"공감 후킹\", \"copy\": \"피부 자극·붉은기 등 고민을 보여주는 사용 전 이미지\", \"share\": 10}, {\"name\": \"루틴 제품 소개(클렌저)\", \"role\": \"해결책 제시\", \"copy\": \"1025 독도 클렌저 제품 단독컷\", \"share\": 15}, {\"name\": \"토너 소개\", \"role\": \"해결책 제시\", \"copy\": \"1025 독도 토너 대용량 제품컷 및 라벨 클로즈업\", \"share\": 20}, {\"name\": \"세럼·수분 제품 연출\", \"role\": \"근거\", \"copy\": \"자작나무 수분 선세럼, 독도 밤 등 제품 조합 연출컷\", \"share\": 15}, {\"name\": \"실사용 루틴 연출\", \"role\": \"사회적 증거\", \"copy\": \"손에 든 제품과 욕실·화장대 실사용 연출\", \"share\": 15}, {\"name\": \"제품 디테일 클로즈업\", \"role\": \"근거\", \"copy\": \"토너 라벨·용기 질감을 여러 각도에서 보여주는 컷\", \"share\": 10}, {\"name\": \"클렌저 제형/사용감\", \"role\": \"근거\", \"copy\": \"클렌징 워터 제품 및 사용 장면\", \"share\": 10}, {\"name\": \"구매 결정 마무리\", \"role\": \"구매 결정\", \"copy\": \"제품 라인업 정돈 연출 및 최종 제품 노출\", \"share\": 5}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": false, \"비포애프터\": true, \"리뷰 캡처\": true, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": false}}",
+   "palette": [
+    {
+     "hex": "#A49685",
+     "pct": 26
+    },
+    {
+     "hex": "#4D3827",
+     "pct": 24
+    },
+    {
+     "hex": "#81705F",
+     "pct": 24
+    },
+    {
+     "hex": "#E0D6C5",
+     "pct": 13
+    },
+    {
+     "hex": "#C0B4A5",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "Award-Winning Night & Day Nourish Routine – Round Lab",
+  "height_px": 13189,
+  "link_url": "https://roundlab.com/products/award-winning-night-day-nourish-routine",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "5454cd97cb23"
+ },
+ {
+  "id": "03ac7b958d03",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/barrier-reset-mask-bundle-34pcs",
+  "image_src": "https://roundlab.com/products/barrier-reset-mask-bundle-34pcs",
+  "collected_at": "2026-12-17",
+  "hash": "4bb9f8b0b272f19d",
+  "image": "images/03ac7b958d03.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "Barrier Reset Mask Bundle (34pcs) – 라운드랩 마스크 번들 (자작나무 수분 마스크, 콩 마스크, 동백 콜라겐 마스크, 독도 토너/클렌저 등 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "성분·효능",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "자작나무 수분 마스크 / 약콩이 들어있는 이로운 마스크 / 동백 딥 콜라겐 탄력 젤 마스크",
+    "sub": "자작나무 수액이 들어있는 촉촉한 수분 마스크 · 수분란 · 비타민 · 시카 · 독도 토너 · 독도 클렌징 오일",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 이미지에서는 마스크 박스 5종을 높낮이 다른 흰색 큐브 위에 배치하고, 중단에서는 자작나무 선크림 튜브를 단독 확대, 하단에서는 토너·오일·마스크 박스를 파스텔 배경에 나란히 배치해 제품 구성을 보여줌.",
+   "tone": [
+    "청량",
+    "미니멀",
+    "자연 친화"
+   ],
+   "target": "건조·민감 피부 고민이 있고 저자극 수분 케어와 데일리 루틴을 함께 구성하려는 20~30대 여성 소비자",
+   "why_it_hooks": "파스텔 블루·핑크 톤의 통일된 일러스트 패키지가 시선을 모으고, 여러 제품을 한 번에 보여주는 번들 구성이 구매 가치를 직관적으로 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "흰색 큐브 위에 높낮이를 준 마스크 박스 5종을 한 화면에 배치해 번들 구성의 풍성함과 브랜드 일러스트 통일감을 동시에 보여줌",
+    "sections": [
+     {
+      "name": "번들 제품 메인 컷",
+      "role": "공감 후킹",
+      "copy": "자작나무 수분 마스크 / 약콩이 들어있는 이로운 마스크 / 동백 딥 콜라겐 탄력 젤 마스크",
+      "share": 20
+     },
+     {
+      "name": "선크림 단독 컷",
+      "role": "해결책 제시",
+      "copy": "자작나무 수분 선크림 SPF45 Broad spectrum 10ml",
+      "share": 15
+     },
+     {
+      "name": "루틴 제품 구성 컷",
+      "role": "루틴 제안",
+      "copy": "독도 토너 / 독도 클렌징 오일 / 동백 딥 콜라겐 탄력 젤 마스크",
+      "share": 20
+     },
+     {
+      "name": "스킨케어 라인업 컷",
+      "role": "구매 결정",
+      "copy": "독도 크림, 시카 세럼, 자작나무 수분 세럼, 독도 클렌저, 자작나무 수분 립밤 등 라인업 제시",
+      "share": 45
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#D9D9E1",
+     "pct": 33
+    },
+    {
+     "hex": "#FEFDFB",
+     "pct": 30
+    },
+    {
+     "hex": "#EAECF1",
+     "pct": 16
+    },
+    {
+     "hex": "#CCB2BC",
+     "pct": 15
+    },
+    {
+     "hex": "#FDFDFC",
+     "pct": 6
+    }
+   ]
+  },
+  "page_title": "Barrier Reset Mask Bundle (34pcs) – Round Lab",
+  "height_px": 2580,
+  "link_url": "https://roundlab.com/products/barrier-reset-mask-bundle-34pcs",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "c7e74e71f3c1"
+ },
+ {
+  "id": "551da050114c",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/dokdo-skin-barrier-hydration-routine",
+  "image_src": "https://roundlab.com/products/dokdo-skin-barrier-hydration-routine",
+  "collected_at": "2026-12-17",
+  "hash": "1e0c2703070038bd",
+  "image": "images/551da050114c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "라운드랩 독도 토너 (1025 Dokdo Toner, 100ml) 및 독도 시리즈 루틴 번들",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "리뷰·후기형 실사용 사진으로 신뢰 확보 후 제품 라인업 제시",
+    "secondary": [
+     "루틴 제안",
+     "성분·효능",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "독도 토너 1025",
+    "sub": "라운드랩 물 반해 프로젝트",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 실사용 제품 사진과 후기 컷을 나열하고, 하단에 흰 배경 제품 단독컷과 라인업(독도 로션·크림)을 순차 배치하는 세로 스크롤 구조",
+   "tone": [
+    "청량",
+    "깨끗함",
+    "신뢰감"
+   ],
+   "target": "자극 없이 수분 공급과 피부 장벽 관리를 원하는 20~30대 민감·건성 피부 사용자",
+   "why_it_hooks": "실제 사용자 사진과 여러 각도의 제품 사진이 쌓여 있어 실사용 신뢰를 주며, 파란 바다·빙하 톤의 라벨과 미니멀한 흰 배경이 시선을 끈다.",
+   "pdp": {
+    "first_screen_hook": "손에 든 실제 제품 사진과 자작나무 수분 선크림이 함께 보여 실사용 느낌으로 첫 시선을 잡는다.",
+    "sections": [
+     {
+      "name": "실사용 제품 사진 나열",
+      "role": "사회적 증거",
+      "copy": "독도 토너 1025 (병 사진, 각도별 컷)",
+      "share": 30
+     },
+     {
+      "name": "리뷰 사진 컷",
+      "role": "사회적 증거",
+      "copy": "실사용자 얼굴 후기 사진",
+      "share": 10
+     },
+     {
+      "name": "제품 단독 컷",
+      "role": "제품 소개",
+      "copy": "독도 토너 1025 / 라운드랩 물 반해 프로젝트 / 100ml",
+      "share": 10
+     },
+     {
+      "name": "라인업 소개",
+      "role": "루틴 제안",
+      "copy": "독도 로션, 독도 크림 등 독도 시리즈 제품 컷",
+      "share": 20
+     },
+     {
+      "name": "제품 질감·디테일",
+      "role": "근거",
+      "copy": "로션 텍스처 클로즈업 및 크림 제품 컷",
+      "share": 15
+     },
+     {
+      "name": "하단 브랜드 마무리",
+      "role": "구매 결정",
+      "copy": "ROUND LAB 로고",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": true,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#7E7469",
+     "pct": 26
+    },
+    {
+     "hex": "#9D968C",
+     "pct": 24
+    },
+    {
+     "hex": "#4D3F38",
+     "pct": 22
+    },
+    {
+     "hex": "#B2ADA6",
+     "pct": 15
+    },
+    {
+     "hex": "#D1D1CF",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "Dokdo Skin Barrier Hydration Routine Bundle | Round Lab",
+  "height_px": 10177,
+  "link_url": "https://roundlab.com/products/dokdo-skin-barrier-hydration-routine",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "70986c1dec28"
+ },
+ {
+  "id": "1d83b6d869be",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/birch-moisturizing-uv-sunscreen",
+  "image_src": "https://roundlab.com/products/birch-moisturizing-uv-sunscreen",
+  "collected_at": "2026-12-17",
+  "hash": "195b19ce4c03cf4f",
+  "image": "images/1d83b6d869be.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "자작나무 수분 선크림 (Birch Moisturizing UVLock Sunscreen SPF 50 Broad Spectrum)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "자작나무 수분 성분과 SPF50+ 자외선 차단을 함께 내세운 수분 선크림",
+    "secondary": [
+     "수분 진정 성분 강조",
+     "50ml 대용량 제품 컷",
+     "블루 톤 청량감 연출",
+     "여성 모델 사용 장면으로 실사용 신뢰 유도"
+    ]
+   },
+   "copy": {
+    "main": "자작나무 수분 선크림",
+    "sub": "촉촉한 수분이 필요할 때 지친 피부를 촉촉하게 출렁이는 수분 선크림 / SPF 50+ PA++++ / 50ml",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 실사용 손 모델컷을 배치하고 하단으로 갈수록 블루 배경의 단독 제품컷을 크게 배치해 제품 본연의 디자인을 부각한다.",
+   "tone": [
+    "청량",
+    "깨끗함",
+    "수분감"
+   ],
+   "target": "여름철 자외선 차단과 촉촉한 수분 보습을 함께 원하는 20~40대 여성 소비자",
+   "why_it_hooks": "짙은 블루 배경과 흰색 튜브의 강한 명도 대비로 즉각 눈에 띄며, 물방울 일러스트와 '수분' 키워드가 건조함 고민을 가진 소비자의 관심을 끈다.",
+   "pdp": {
+    "first_screen_hook": "짙은 블루 배경 위에 흰 튜브 제품이 크게 세워져 있고 '자작나무 수분 선크림'과 '수분 진정' 키워드가 즉시 보여 제품 정체성을 전달한다.",
+    "sections": [
+     {
+      "name": "제품 실사용 손 컷 (오프닝)",
+      "role": "공감 후킹",
+      "copy": "튜브를 손에 든 실사용 장면과 짜낸 제형 샘플",
+      "share": 12
+     },
+     {
+      "name": "제품 디테일 컷 (외관·패키지)",
+      "role": "제품 소개",
+      "copy": "자작나무 수분 선크림 / SUNSCREEN / SPF45 Broad spectrum / 50ml",
+      "share": 14
+     },
+     {
+      "name": "라이프스타일 연출 컷",
+      "role": "사용 상황 제안",
+      "copy": "창가·생활 공간에서 제품을 사용하는 장면",
+      "share": 10
+     },
+     {
+      "name": "블루 배경 제품 히어로 컷",
+      "role": "브랜드 이미지 각인",
+      "copy": "자작나무 수분 선크림 / 수분 진정 · 레이어드 #수분 #진정 / 촉촉한 수분이 필요할 때 지친 피부를 촉촉하게 출렁이는 수분 선크림 / SPF 50+ PA++++",
+      "share": 18
+     },
+     {
+      "name": "스타일링 제품 컷 (화이트 연출)",
+      "role": "제품 신뢰 강화",
+      "copy": "블루 하늘 배경과 빛 번짐 연출 위 제품 단독 컷, SPF45 Broad spectrum 표기",
+      "share": 14
+     },
+     {
+      "name": "제형·텍스처 및 사용감 장면",
+      "role": "근거 제시",
+      "copy": "튜브에서 짜낸 크림 텍스처 클로즈업 (<UNKNOWN>)",
+      "share": 12
+     },
+     {
+      "name": "패키지 박스·구성 컷",
+      "role": "구매 결정",
+      "copy": "라운드랩 로고, 자작나무 수분 선크림 SPF45 Broad spectrum 50ml 1.69 fl oz",
+      "share": 10
+     },
+     {
+      "name": "마무리 제품 컷",
+      "role": "행동 유도",
+      "copy": "<UNKNOWN>",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#A7A496",
+     "pct": 31
+    },
+    {
+     "hex": "#C9C5B9",
+     "pct": 22
+    },
+    {
+     "hex": "#664D45",
+     "pct": 20
+    },
+    {
+     "hex": "#8B8779",
+     "pct": 16
+    },
+    {
+     "hex": "#AC8778",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "Birch Moisturizing Sunscreen UVLock SPF 50 Broad Spectrum | Round Lab",
+  "height_px": 10172,
+  "link_url": "https://roundlab.com/products/birch-moisturizing-uv-sunscreen",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f9158f4a92a7",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/1025-dokdo-toner",
+  "image_src": "https://roundlab.com/products/1025-dokdo-toner",
+  "collected_at": "2026-12-17",
+  "hash": "8aea1ff0e9f85961",
+  "image": "images/f9158f4a92a7.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "1025 독도 토너 (1025 Dokdo Toner)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "수상·랭킹",
+    "secondary": [
+     "임상·근거",
+     "모델·셀럽",
+     "리뷰·랭킹",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "Olive Young's Top Choice - 5 Years in a Row -",
+    "sub": "Deep Hydration / Gentle Exfoliation / Light Watery Texture / For Sensitive Skin",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 올리브영 5년 연속 수상 문구와 뱃지를 배치하고, 중앙에 제품 병을 세운 뒤 좌우에 수상 뱃지를 대칭으로 두어 신뢰감을 먼저 전달한다.",
+   "tone": [
+    "청량",
+    "신뢰감",
+    "깨끗함"
+   ],
+   "target": "민감성·수분 부족 피부를 가진 20~30대 여성으로, 가볍고 자극 없는 토너를 찾는 소비자",
+   "why_it_hooks": "파란 물결 배경과 투명한 병이 청량한 첫인상을 주고, 올리브영 수상 뱃지가 검증된 제품이라는 신뢰를 빠르게 줍니다. 제품 사용감을 나타내는 키워드 4개가 함께 있어 원하는 효능을 바로 확인할 수 있습니다.</why_it_hooks>\n<parameter name=\"pdp\">{\"first_screen_hook\": \"올리브영 5년 연속 수상이라는 큰 헤드라인과 뱃지로 신뢰를 먼저 잡고, 파란 물결 속 제품 병으로 청량한 이미지를 함께 전달한다.\", \"sections\": [{\"name\": \"수상 헤드라인·제품 소개\", \"role\": \"사회적 증거\", \"copy\": \"Olive Young's Top Choice - 5 Years in a Row -\", \"share\": 12}, {\"name\": \"제품 특징 요약\", \"role\": \"해결책 제시\", \"copy\": \"1025 DOKDO TONER / Deep Hydration / Gentle Exfoliation / Light Watery Texture / For Sensitive Skin\", \"share\": 10}, {\"name\": \"임상 결과 요약\", \"role\": \"근거\", \"copy\": \"4 CLINICAL TESTS CONFIRM EFFECTIVENESS (피부결 개선, 피지 감소, 각질 세포 감소, 유분 분비 감소)\", \"share\": 8}, {\"name\": \"각질 세포 감소 비포애프터\", \"role\": \"근거\", \"copy\": \"Decrease in number of dead skin cells – 31.79% Decrease\", \"share\": 7}, {\"name\": \"사용법\", \"role\": \"행동 유도\", \"copy\": \"HOW TO USE – STEP 1 코튼에 토너를 적셔 / STEP 2 결 방향으로 부드럽게 닦기 / STEP 3 남은 토너를 두드려 흡수\", \"share\": 10}, {\"name\": \"리뷰 캡처\", \"role\": \"사회적 증거\", \"copy\": \"These products feel luxe... / Love this toner... helps to make me feel less greasy. (Verified Buyer ★★★★★)\", \"share\": 12}, {\"name\": \"제품 무드 이미지·1위 강조\", \"role\": \"공감 후킹\", \"copy\": \"1 (1위 강조 이미지, 카피 없음)\", \"share\": 6}, {\"name\": \"제품 라인업 연출\", \"role\": \"해결책 제시\", \"copy\": \"<UNKNOWN>\", \"share\": 8}, {\"name\": \"텍스처 설명\", \"role\": \"근거\", \"copy\": \"REFRESHING & HYDRATING WATER TYPE TEXTURE – A lightweight texture that hydrates and gently exfoliates, no stickiness, just soft, fresh skin\", \"share\": 8}, {\"name\": \"자매 제품 크로스셀\", \"role\": \"구매 결정\", \"copy\": \"BIRCH JUICE MOISTURIZING UVLOCK SPF45 (자작나무 수분 선크림) / 동백 딥 콜라겐 탄력 젤 마스크 / 자작나무 수분 립밤 세트 / 자작나무 수분 선세럼 등\", \"share\": 12}, {\"name\": \"마무리 제품 연출\", \"role\": \"구매 결정\", \"copy\": \"<UNKNOWN>\", \"share\": 7}], \"proofs\": {\"임상 시험\": true, \"성분 설명\": false, \"비포애프터\": true, \"리뷰 캡처\": true, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": true}}",
+   "palette": [
+    {
+     "hex": "#C6DFE8",
+     "pct": 27
+    },
+    {
+     "hex": "#F4F4F3",
+     "pct": 22
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 19
+    },
+    {
+     "hex": "#A0938E",
+     "pct": 16
+    },
+    {
+     "hex": "#DDEDF9",
+     "pct": 16
+    }
+   ]
+  },
+  "page_title": "1025 Dokdo Toner | Round Lab",
+  "height_px": 19767,
+  "link_url": "https://roundlab.com/products/1025-dokdo-toner",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b649bfcdb34f",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/1025-dokdo-cleanser",
+  "image_src": "https://roundlab.com/products/1025-dokdo-cleanser",
+  "collected_at": "2026-12-17",
+  "hash": "e6ba679339f07961",
+  "image": "images/b649bfcdb34f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "1025 독도 클렌저 (Dokdo Cleanser)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "리뷰·랭킹",
+     "모델·셀럽",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "DOKDO CLEANSER",
+    "sub": "Deep Yet Gentle Cleansing / Hydrating Finish / For sensitive & Acne Prone Skin / Soft Foam for smooth skin",
+    "cta": "Use morning and night"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품명 헤드카피와 4개 불릿을 좌측 배치하고, 이어서 제품 단독컷·연출컷을 세로로 나열한 뒤, 수상 뱃지와 사용법 3단계로 내려가며 하단에 리뷰 카드를 배치한 긴 세로형 상세페이지 구조.",
+   "tone": [
+    "청량",
+    "순수",
+    "신뢰"
+   ],
+   "target": "민감성·여드름 피부 등 자극에 예민해 순한 클렌징을 찾는 20~30대 여성",
+   "why_it_hooks": "밝은 블루·화이트 톤과 물방울·거품 연출이 맑고 부드러운 느낌을 즉시 전달합니다. 상단 대형 제품명과 '순한데 깊이 세정'이라는 상반된 효능 문구가 호기심을 자극합니다.",
+   "pdp": {
+    "first_screen_hook": "거품이 흐르는 블루 톤 배경 위 대형 'DOKDO CLEANSER' 헤드라인과 제품 사진이 맑고 순한 첫인상을 줍니다.",
+    "sections": [
+     {
+      "name": "히어로·제품명",
+      "role": "공감 후킹",
+      "copy": "DOKDO CLEANSER / Deep Yet Gentle Cleansing / Hydrating Finish / For sensitive & Acne Prone Skin / Soft Foam for smooth skin",
+      "share": 10
+     },
+     {
+      "name": "제품 연출컷",
+      "role": "제품 인지",
+      "copy": "(글자 없음) 물방울·거품 속 튜브 연출",
+      "share": 10
+     },
+     {
+      "name": "타깃 제시",
+      "role": "공감 후킹",
+      "copy": "WHO IT'S FOR: Sensitive & Reactive Skin / Dry Skin Gentle cleansing seekers / Acne prone & Combination Skin",
+      "share": 8
+     },
+     {
+      "name": "사용 장면",
+      "role": "모델·라이프스타일",
+      "copy": "(글자 없음) 여러 표정의 모델이 크림 제형을 바르는 컷",
+      "share": 6
+     },
+     {
+      "name": "수상 뱃지",
+      "role": "사회적 증거",
+      "copy": "MD's PICK OLIVE YOUNG AWARDS 2020 CLEANSERS / 2019 뷰티 리뷰 어워즈 Winner / Real Beauty Awards Winner 2021",
+      "share": 6
+     },
+     {
+      "name": "사용법",
+      "role": "해결책 제시",
+      "copy": "HOW TO USE: 1 Dispense just pea-sized amount of cleanser / 2 Lather into foam with wet palms / 3 Gently massage onto your face / Use morning and night",
+      "share": 12
+     },
+     {
+      "name": "텍스처 강조",
+      "role": "근거",
+      "copy": "(글자 없음) 손 위 풍성한 거품 클로즈업",
+      "share": 8
+     },
+     {
+      "name": "리뷰 캡처",
+      "role": "사회적 증거",
+      "copy": "Love Love Love 1025 Dokdo Cleanser, this foamy and creamy cleanser purifies and removes makeup. ★★★★★ Verified Buyer / It's gentle, yet leaves my skin feeling so smooth... I have sensitive and picky skin. ★★★★★ Verified Buyer",
+      "share": 16
+     },
+     {
+      "name": "라인업 크로스셀",
+      "role": "행동 유도",
+      "copy": "(제품명 글자 노출) 토너·클렌징 오일·크림·선크림 등 라운드랩 라인업 연출",
+      "share": 14
+     },
+     {
+      "name": "제품 세부 컷",
+      "role": "구매 결정",
+      "copy": "(글자 없음) 거품 흐름 연출 및 제품 단독컷",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#D7E6F0",
+     "pct": 34
+    },
+    {
+     "hex": "#E8F0F5",
+     "pct": 18
+    },
+    {
+     "hex": "#F8F8F8",
+     "pct": 18
+    },
+    {
+     "hex": "#F5F5F5",
+     "pct": 16
+    },
+    {
+     "hex": "#949FA7",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "1025 Dokdo Cleanser | Round Lab",
+  "height_px": 18907,
+  "link_url": "https://roundlab.com/products/1025-dokdo-cleanser",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f545bd914a08",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/birch-moisturizing-cream",
+  "image_src": "https://roundlab.com/products/birch-moisturizing-cream",
+  "collected_at": "2026-12-17",
+  "hash": "c8ccb8f12360d9f1",
+  "image": "images/f545bd914a08.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "자작나무 수분 크림",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상·근거 수치(여드름성 피부 임상, 48시간 수분 지속)",
+    "secondary": [
+     "수상·랭킹 뱃지",
+     "비포애프터",
+     "성분(자작나무 수액·비타 히알루론산)",
+     "모델 라이프스타일컷"
+    ]
+   },
+   "copy": {
+    "main": "CLINICALLY PROVEN FOR ACNE-PRONE SKIN",
+    "sub": "FRESH DEEP HYDRATION LASTING COMFORT For Oily, Acne-prone Skin",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 샷과 수상 뱃지를 배치하고, 이어서 비포애프터 사진과 임상 수치 그래프를 순서대로 나열하는 세로 스크롤 구조",
+   "tone": [
+    "청량함",
+    "신뢰감",
+    "산뜻함"
+   ],
+   "target": "지성·여드름성 피부로 수분 보충과 피부 트러블 관리를 함께 원하는 20~30대 여성",
+   "why_it_hooks": "파란색 계열의 깨끗한 톤과 '임상 입증' 문구가 신뢰를 주며, 수상 뱃지와 비포애프터가 효과를 시각적으로 확인시켜 스크롤을 멈추게 합니다.",
+   "pdp": {
+    "first_screen_hook": "제품 사진 옆에 '언니의 추천템' 랭킹 뱃지와 올리브영 어워즈 등 수상 뱃지를 배치해 첫 화면에서 신뢰도를 확보합니다.",
+    "sections": [
+     {
+      "name": "히어로 & 수상 뱃지",
+      "role": "공감 후킹·사회적 증거",
+      "copy": "자작나무 수분 크림 / #수분진정 #비타히알루론산 / 언니의 추천템, Trend Olive Young Awards 2021 Clean Beauty, Olive Young Beauty Awards Winner 2020",
+      "share": 8
+     },
+     {
+      "name": "비포애프터",
+      "role": "근거(시각적 효과)",
+      "copy": "BEFORE / AFTER",
+      "share": 10
+     },
+     {
+      "name": "임상 결과 수치",
+      "role": "근거",
+      "copy": "CLINICALLY PROVEN FOR ACNE-PRONE SKIN / Facial Sebum 19.41%↓, Skin Oil Level 23.47%↓, Blackheads 40.55%↓, Whiteheads 42.57%↓",
+      "share": 12
+     },
+     {
+      "name": "48시간 보습 지속력",
+      "role": "근거",
+      "copy": "48HR-LASTING MOISTURE / Before 35 → After 74 → 6hours 65 → 48hours 58 (Innoderm Dermatology Research Center, 2020)",
+      "share": 10
+     },
+     {
+      "name": "제품 핵심 콘셉트",
+      "role": "해결책 제시",
+      "copy": "FRESH DEEP HYDRATION LASTING COMFORT / For Oily, Acne-prone Skin",
+      "share": 10
+     },
+     {
+      "name": "캡슐 크림 사용감",
+      "role": "구매 결정(사용감 설득)",
+      "copy": "A HYDRATION BURST CAPSULE CREAM / Light & Fast Absorption, Non-Sticky & Moisture Finish, Acne-prone Skin Safe",
+      "share": 12
+     },
+     {
+      "name": "성분 설명",
+      "role": "근거(성분)",
+      "copy": "THE SECRET OF INTENSE HYDRATION / Contains Moisture Capsules, infused with Silver Birch Sap and Vita Hyaluronic Acid",
+      "share": 10
+     },
+     {
+      "name": "라인업 확장",
+      "role": "교차 구매 유도",
+      "copy": "자작나무 수분 선크림 SPF45 Broad spectrum, 자작나무 수분 토너·앰플·클렌저·마스크·립밤 등 시리즈 제품 노출",
+      "share": 18
+     },
+     {
+      "name": "브랜드 무드 컷",
+      "role": "브랜드 공감·세계관",
+      "copy": "제품 질감 및 자작나무 이미지 연출 컷 (텍스트 없음)",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 58
+    },
+    {
+     "hex": "#A6857D",
+     "pct": 19
+    },
+    {
+     "hex": "#DFDFDB",
+     "pct": 15
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 4
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 4
+    }
+   ]
+  },
+  "page_title": "Birch Moisturizing Cream | Round Lab",
+  "height_px": 18085,
+  "link_url": "https://roundlab.com/products/birch-moisturizing-cream",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f2cebd7b967f",
+  "brand": "라운드랩",
+  "channel": "상세페이지",
+  "source_name": "라운드랩 국내 공식몰",
+  "page_url": "https://roundlab.com/products/double-pack-birch-moisturizing-sunscreen-uvlock-spf-45-broad-spectrum",
+  "image_src": "https://roundlab.com/products/double-pack-birch-moisturizing-sunscreen-uvlock-spf-45-broad-spectrum",
+  "collected_at": "2026-12-17",
+  "hash": "b0e8e679f006a9b2",
+  "image": "images/f2cebd7b967f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "라운드랩",
+   "product": "자작나무 수분 선크림 (Birch Moisturizing UVLock Sunscreen SPF45 Broad Spectrum)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "올리브영 어워즈 다수 수상 및 NBC Select 1위 랭킹",
+    "secondary": [
+     "비포애프터 피부 광채 연출",
+     "민감성·트러블 피부 대상 제안",
+     "노 화이트캐스트·가벼운 흡수 등 사용감 강조",
+     "에디터 리뷰 인용"
+    ]
+   },
+   "copy": {
+    "main": "FOR SENSITIVE SKIN / FOR ACNE-PRONE SKIN",
+    "sub": "No White Cast · UVA&UVB Protection · Lightweight Fast absorb",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 비포애프터 컷으로 피부 변화를 먼저 보여주고, 제품 컷과 굵은 헤드라인(민감성·트러블 피부 대상)을 중단에 배치하며, 하단에 수상 뱃지와 에디터 리뷰를 세로로 나열하는 구조.",
+   "tone": [
+    "청량",
+    "깨끗함",
+    "신뢰감"
+   ],
+   "target": "민감성·트러블 피부를 가졌고 끈적임 없이 가벼운 선크림을 찾는 20~30대 여성",
+   "why_it_hooks": "상단의 비포애프터 컷으로 피부 광채 변화를 즉시 보여주고, 올리브영 어워즈 수상 뱃지와 해외 에디터 1위 랭킹이 신뢰를 빠르게 쌓아 구매 망설임을 줄입니다. 파랑·흰색 기반의 청량한 색감도 시선을 끕니다.",
+   "pdp": {
+    "first_screen_hook": "상단 BEFORE/AFTER 비교 컷으로 피부 광채 변화를 먼저 보여주며 시선을 붙잡고, 바로 아래 'FOR SENSITIVE SKIN / FOR ACNE-PRONE SKIN' 헤드라인으로 타깃을 좁힙니다.",
+    "sections": [
+     {
+      "name": "비포애프터 + 타깃 지정",
+      "role": "공감 후킹",
+      "copy": "BEFORE / AFTER, FOR SENSITIVE SKIN, FOR ACNE-PRONE SKIN",
+      "share": 12
+     },
+     {
+      "name": "제품 소개 컷",
+      "role": "제품 노출",
+      "copy": "BIRCH JUICE MOISTURIZING UVLOCK 자작나무 수분 선크림 SPF45 Broad spectrum",
+      "share": 8
+     },
+     {
+      "name": "사용감 핵심 포인트",
+      "role": "해결책 제시",
+      "copy": "No White Cast / UVA&UVB Protection / Lightweight Fast absorb",
+      "share": 12
+     },
+     {
+      "name": "제품 연출 컷",
+      "role": "분위기 연출",
+      "copy": "<UNKNOWN>",
+      "share": 10
+     },
+     {
+      "name": "에디터 랭킹·리뷰",
+      "role": "사회적 증거",
+      "copy": "The 100 best face sunscreens tested and ranked, according to NBC Select editors / #1 / Out of 110 sunscreens, I kept coming back to this one.",
+      "share": 15
+     },
+     {
+      "name": "사용 후기 요약",
+      "role": "근거",
+      "copy": "Creamy, no-clump texture / Light earthy scent (disappears fast) / Hydrating enough to skip moisturizer / No grease, no white cast, no shine / Blends beautifully on all skin tones",
+      "share": 13
+     },
+     {
+      "name": "제품 디테일 연출",
+      "role": "제품 신뢰",
+      "copy": "<UNKNOWN>",
+      "share": 12
+     },
+     {
+      "name": "수상 이력 뱃지",
+      "role": "사회적 증거",
+      "copy": "Olive Young Awards 1st / Best of the Best / 1위 Beauty Awards / Winner 등",
+      "share": 18
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": true,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": true,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#EAD6CD",
+     "pct": 29
+    },
+    {
+     "hex": "#F5F5F5",
+     "pct": 28
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 22
+    },
+    {
+     "hex": "#967C79",
+     "pct": 17
+    },
+    {
+     "hex": "#FBFBFB",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "Birch Moisturizing Sunscreen UVLock SPF 50 Broad Spectrum | Round Lab",
+  "height_px": 7721,
+  "link_url": "https://roundlab.com/products/double-pack-birch-moisturizing-sunscreen-uvlock-spf-45-broad-spectrum",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6b20ee10977e",
+  "brand": "코스알엑스",
+  "channel": "상세페이지",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.com/products/cosrx-skin-barrier-moisturizing-body-cream",
+  "image_src": "https://www.cosrx.com/products/cosrx-skin-barrier-moisturizing-body-cream",
+  "collected_at": "2026-12-17",
+  "hash": "f9bacef8d433e9db",
+  "image": "images/6b20ee10977e.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "코스알엑스 스킨 배리어 모이스춰라이징 크림 (바디·페이스 겸용 보습 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "루틴 제안",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "High-Performance Body care, Inspired by Facial Skincare",
+    "sub": "Deeply Absorbs to Strengthen the Moisture Barrier / Lock in moisture deep down, feel it for 100 hours.",
+    "cta": "Glides on Smoothly, Delivering Moisture with a Soft, Non-Sticky Finish"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 정면컷과 성분 라벨을 배치하고, 이후 모델 컷·임상 수치(100%, 72%, +90.79%, +97.75%)를 큰 숫자 타이포로 반복 배치하는 세로 스크롤형 구성",
+   "tone": [
+    "신뢰감 있는 임상",
+    "깨끗한 클린",
+    "전문적 피부과 무드"
+   ],
+   "target": "건조하고 당김이 잦은 노멀~드라이 피부 사용자, 특히 바디 보습과 얼굴 보습을 함께 챙기고 싶은 20~40대 여성",
+   "why_it_hooks": "흰색 용기와 파란 라벨의 단순한 구성이 피부과 제품 특유의 신뢰감을 주며, 긴 세로 상세페이지 곳곳에 큰 숫자 수치가 배치되어 스크롤을 멈추게 합니다.",
+   "pdp": "{\"first_screen_hook\": \"흰색 크림 용기와 'Skin Barrier Moisturizing Cream' 파란 라벨, 그리고 '100h Long-Lasting Hydration' 인증 배지를 한 화면에 배치해 제품 정체성과 핵심 효능을 즉시 전달합니다.\", \"sections\": [{\"name\": \"제품 메인 컷·헤드라인\", \"role\": \"제품 노출·첫 인상\", \"copy\": \"Skin Barrier Moisturizing Cream / Deeply Absorbs to Strengthen the Moisture Barrier\", \"share\": 8}, {\"name\": \"인증 배지 및 텍스처 소개\", \"role\": \"근거 제시\", \"copy\": \"Long-Lasting Hydration 100h / Non-Comedogenic Tested / Dermatologist Tested\", \"share\": 6}, {\"name\": \"바디·페이스 겸용 포지셔닝\", \"role\": \"문제 인식·차별점 제시\", \"copy\": \"High-Performance Body care, Inspired by Facial Skincare / #BODY SKIN CARE / #DERMA CARE\", \"share\": 10}, {\"name\": \"텍스처 강조\", \"role\": \"사용감 소구\", \"copy\": \"Fast-Absorbing & Non-Greasy / Glides on Smoothly, Delivering Moisture with a Soft, Non-Sticky Finish\", \"share\": 6}, {\"name\": \"바디~페이스 사용 장면\", \"role\": \"사용 상황 제안\", \"copy\": \"Use it Anywhere BODY TO FACE / Smoothly delivers deep hydration without a greasy feel.\", \"share\": 6}, {\"name\": \"임상 수치 요약\", \"role\": \"사회적 근거·효과 증명\", \"copy\": \"Clinically Proven Results* Amazing satisfaction felt after use / 100% Long-lasting deep hydration, 100% Smoothed & softened, 100% Fully moisturized, 100% Melts into skin with no stickiness\", \"share\": 10}, {\"name\": \"지속 보습 임상\", \"role\": \"핵심 효능 근거\", \"copy\": \"Lock in moisture deep down feel it for 100 hours. / Delivers moisture deep into 12 layers of the stratum corneum\", \"share\": 8}, {\"name\": \"피부결 개선 전후 비교\", \"role\": \"비포애프터 근거\", \"copy\": \"Visibly Smooths & Refines for Soft, Silky Skin / Smooths Skin texture +90.79% / Refines Skin Surface +97.75%\", \"share\": 9}, {\"name\": \"가려움 개선 임상\", \"role\": \"문제 해결 근거\", \"copy\": \"Improves Dryness-related Itching by boosting Hydration and preventing moisture loss / 72% Improved After 4 Weeks\", \"share\": 7}, {\"name\": \"저자극·피부 적합성 인증\", \"role\": \"안전성 보증\", \"copy\": \"Suitable for all skin types — A Low-irritation derma formula / Non-Comedogenic Tested, Dermatologist Tested, Primary Skin Irritation Test on sensitive skin\", \"share\": 6}, {\"name\": \"성분 메커니즘 설명\", \"role\": \"원리 설명·근거\", \"copy\": \"Fundamental Skin Care for Normal to Dry Skin / Ceramides, Cholesterol, and Fatty Acids / 논문 인용: 복합 지질이 세라마이드 단독보다 효과적\", \"share\": 9}, {\"name\": \"서브 성분 및 배리어 설명\", \"role\": \"성분 신뢰 강화\", \"copy\": \"Sub Ingredients: Hyaluronic Acid, NMF, Squalane, Phytosphingosine / The Importance of a Healthy Skin Barrier\", \"share\": 7}, {\"name\": \"사용법 및 라인업 제안\", \"role\": \"행동 유도·루틴 확장\", \"copy\": \"How to use: Apply to the body, hands, and face whenever the skin feels dry. / Deep Moisture Barrier Care Trio: Mist, Moisturizer, Body Cream\", \"share\": 8}], \"proofs\": {\"임상 시험\": true, \"성분 설명\": true, \"비포애프터\": true, \"리뷰 캡처\": false, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#ECECEC",
+     "pct": 40
+    },
+    {
+     "hex": "#D7D7DE",
+     "pct": 36
+    },
+    {
+     "hex": "#95B5D0",
+     "pct": 13
+    },
+    {
+     "hex": "#E4E5E6",
+     "pct": 8
+    },
+    {
+     "hex": "#F1F1F1",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "COSRX Skin Barrier Moisturizing Body Cream – COSRX Official",
+  "height_px": 20640,
+  "link_url": "https://www.cosrx.com/products/cosrx-skin-barrier-moisturizing-body-cream",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3cfc15278310",
+  "brand": "코스알엑스",
+  "channel": "상세페이지",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.com/products/cosrx-peptide-132-hair-bonding-mini-kit",
+  "image_src": "https://www.cosrx.com/products/cosrx-peptide-132-hair-bonding-mini-kit",
+  "collected_at": "2026-12-17",
+  "hash": "3bd69263ccce8e8c",
+  "image": "images/3cfc15278310.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "COSRX PEPTIDE-132 Hair Bonding Mini Kit (샴푸 100ml, 트리트먼트 60ml, 오일 세럼 28ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "루틴 제안",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "Complete PEPTIDE-132 / Hair Bonding Routine in Mini Sizes",
+    "sub": "3-STEP Repair routine 1.8× Smoother* 2.7× Protein bonding** Compared to using shampoo or treatment alone.",
+    "cta": "All in one!"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 패키지 제품컷과 대형 헤드카피를 배치하고, 이후 섹션마다 제품 3종을 단계별로 나열하며 수치·임상 문구를 큰 글씨로 강조하는 세로 긴 구성",
+   "tone": [
+    "클리니컬·과학적",
+    "미니멀 화이트 그레이",
+    "프리미엄 전문성"
+   ],
+   "target": "손상모·열손상으로 모발 찰랑거림이 줄어든 20~40대 여성 중, 샴푸·트리트먼트·오일을 한 번에 시도해보고 싶은 소비자",
+   "why_it_hooks": "검은 배경의 패키지 컷과 '1.8× Smoother, 2.7× Protein bonding'처럼 구체적인 수치가 첫 화면에서 바로 눈에 들어옵니다. 미니 사이즈 3종 구성은 가격 장벽을 낮추는 시도형 구매 동기를 자극합니다.",
+   "pdp": "{\"first_screen_hook\": \"검은 배경 위 PATENTED PEPTIDE-132 미니 키트 패키지와 Clinically Proven 비포애프터 사진으로 '임상으로 검증된 헤어 본딩 키트'라는 신뢰를 첫 화면에서 전달합니다.\", \"sections\": [{\"name\": \"키트 소개 헤드\", \"role\": \"제품 소개\", \"copy\": \"Complete PEPTIDE-132 / Hair Bonding Routine in Mini Sizes / All in one!\", \"share\": 8}, {\"name\": \"미니 구성 설명\", \"role\": \"해결책 제시\", \"copy\": \"Shampoo 100ml · Treatment 60ml · Oil Serum 28ml\", \"share\": 6}, {\"name\": \"3단계 루틴과 수치\", \"role\": \"근거 제시\", \"copy\": \"3-STEP Repair routine / 1.8× Smoother* / 2.7× Protein bonding** / Compared to using shampoo or treatment alone.\", \"share\": 12}, {\"name\": \"성분 설명\", \"role\": \"근거 제시\", \"copy\": \"Science-Based Formula: PEPTIDE-132 Hair Protein Recharge, Hair Keratin Bonding / 7 Plant based Oils / Ceramide, Hyaluronic Acid / Biotin, Panthenol, Niacinamide, Tocopherol / Hydrolyzed Plant Protein, 18 Types of Amino Acids\", \"share\": 12}, {\"name\": \"문제 공감\", \"role\": \"공감 후킹\", \"copy\": \"All Hair Types Are Damaged - Even Without Knowing (Heat Damage 등 폴더 그래픽)\", \"share\": 8}, {\"name\": \"비포애프터\", \"role\": \"사회적 증거\", \"copy\": \"PEPTIDE-132 for All Hair Types / Protect Healthy hair / Repair Damaged hair / BEFORE·AFTER UNRETOUCHED\", \"share\": 12}, {\"name\": \"샴푸 임상 결과\", \"role\": \"근거 제시\", \"copy\": \"100% Agreed scalp feels deeply cleansed / dandruff improved / damaged hair improved / hair feels softer (23명, P&K)\", \"share\": 8}, {\"name\": \"트리트먼트 임상 결과\", \"role\": \"근거 제시\", \"copy\": \"100% Agreed healthier hair improved / hair tangling reduced / hair strength and elasticity improved / hair seems to be shiny after use (21명, P&K)\", \"share\": 8}, {\"name\": \"오일 세럼 임상 결과\", \"role\": \"근거 제시\", \"copy\": \"100% Agreed hair looks shinier / hair tangling improved / damaged and coarse hair improved / dry and frizzy hair felt more tamed (20명, P&K)\", \"share\": 8}, {\"name\": \"3단계 사용 가이드\", \"role\": \"행동 유도\", \"copy\": \"A Hairceutical Solution for Healthy Scalp and Hair / 1. Bonding Shampoo / 2. Bonding Treatment / 3. Bonding Oil Serum + 해시태그\", \"share\": 10}, {\"name\": \"마무리 브랜드 로고\", \"role\": \"브랜드 각인\", \"copy\": \"COSRX / PEPTIDE-132\", \"share\": 8}], \"proofs\": {\\\"임상 시험\\\": true, \\\"성분 설명\\\": true, \\\"비포애프터\\\": true, \\\"리뷰 캡처\\\": false, \\\"수상·랭킹\\\": false, \\\"전문가 추천\\\": false, \\\"인증 마크\\\": false, \\\"모델·셀럽\\\": false}}",
+   "palette": [
+    {
+     "hex": "#050505",
+     "pct": 29
+    },
+    {
+     "hex": "#C5C5C4",
+     "pct": 25
+    },
+    {
+     "hex": "#D8D8D8",
+     "pct": 17
+    },
+    {
+     "hex": "#6E6C6C",
+     "pct": 14
+    },
+    {
+     "hex": "#E5E5E5",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "COSRX PEPTIDE-132 Hair Bonding Mini Kit – COSRX Official",
+  "height_px": 13435,
+  "link_url": "https://www.cosrx.com/products/cosrx-peptide-132-hair-bonding-mini-kit",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "46c0904a3ae3",
+  "brand": "코스알엑스",
+  "channel": "상세페이지",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.com/collections/best/products/cosrx-5-pdrn-nad-multi-repair-cream-bundle",
+  "image_src": "https://www.cosrx.com/collections/best/products/cosrx-5-pdrn-nad-multi-repair-cream-bundle",
+  "collected_at": "2026-12-17",
+  "hash": "e4c880cdc4b6f2d8",
+  "image": "images/46c0904a3ae3.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "5 PDRN NAD+ Multi Repair Cream (5 PDRN NAD+ 멀티 리페어 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상 시험 기반 수치 (피부 장벽 회복 109.93%, 붉은기 완화 87.01%)",
+    "secondary": [
+     "성분·효능 (5 PDRN, NAD+, NMN)",
+     "비포애프터 (붉은기·입체 리프팅 이미지)",
+     "사용자 자가평가 100% 동의",
+     "사용 편의 (슬라이드 & 트위스트 튜브 키 제공)"
+    ]
+   },
+   "copy": {
+    "main": "5 PDRN NAD+ MULTI REPAIR CREAM / Post-Procedure Barrier Recovery",
+    "sub": "Rapid Post-Procedure Recovery / Results by the Numbers / Powered by 5 Multi-Origin PDRNs",
+    "cta": "Clinically Proven / Use Every Last Drop / The Best Combination 5 PDRN Skin Revitalizing Boost"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 제품 단독컷으로 브랜드 인지를 잡은 뒤, 시술 후 장벽 회복이라는 메시지를 큰 헤드라인과 수치 박스로 배치하고, 중간에는 모델 사용컷과 비포애프터를 교차 배치, 하단에는 성분·사용법·세트 구매 유도를 두는 긴 세로 구조.",
+   "tone": [
+    "임상 신뢰감",
+    "활기·에너지",
+    "따뜻한 오렌지 프리미엄"
+   ],
+   "target": "시술(피부과 레이저·필링 등) 후 피부 장벽 회복과 재생을 원하는 민감성·손상 피부 사용자 및 안티에이징 관심층",
+   "why_it_hooks": "고채도 오렌지 튜브와 큰 퍼센트 수치가 한 화면에서 강하게 대비되어 시선을 끕니다. 시술 후 회복이라는 구체적 상황과 임상 수치가 결합되어 설득력을 높입니다.",
+   "pdp": {
+    "first_screen_hook": "오렌지 튜브 제품컷과 '5 PDRN NAD+ MULTI REPAIR CREAM' 대형 헤드라인으로 시술 후 장벽 회복 제품임을 즉시 전달",
+    "sections": [
+     {
+      "name": "히어로·제품 소개",
+      "role": "해결책 제시",
+      "copy": "5 PDRN NAD+ MULTI REPAIR CREAM / Post-Procedure Barrier Recovery / 5 PDRN×NAD+ Skin Revitalizing, Antioxidant Care",
+      "share": 10
+     },
+     {
+      "name": "피부 손상 신호",
+      "role": "공감 후킹",
+      "copy": "Signs of Skin Damage – Sensitivity, Weakened Barrier, Look of Redness, Dryness",
+      "share": 8
+     },
+     {
+      "name": "임상 회복 수치",
+      "role": "근거",
+      "copy": "Clinically Proven / Rapid Post-Procedure Recovery – 장벽 회복 109.93%, 붉은기 완화 87.01%, 수분 244.51%, 비포애프터",
+      "share": 10
+     },
+     {
+      "name": "자가평가 결과",
+      "role": "사회적 증거",
+      "copy": "Results by the Numbers – 100% 손상 장벽 회복 체감, 100% 피부 진정·붉은기 감소 체감, 100% 시술 후 사용 적합 (20명 대상)",
+      "share": 8
+     },
+     {
+      "name": "5 PDRN 성분 소개",
+      "role": "성분 설명",
+      "copy": "Powered by 5 Multi-Origin PDRNs – Salmon, Centella Asiatica, Rice, Lactobacillus, Green Caviar",
+      "share": 10
+     },
+     {
+      "name": "PDRN 기원별 설명",
+      "role": "성분 설명",
+      "copy": "Multiple Origins of PDRN – 각 원료별 해시태그(#Vitality #Soothing #Brightening #BarrierCare #HydrationBalance)",
+      "share": 8
+     },
+     {
+      "name": "NAD+·NMN 및 보조 성분",
+      "role": "성분 설명",
+      "copy": "The Next-Generation Age-Defying Ingredient – NAD+ & NMN, Peptide, Low-Molecular Collagen(100Da), 5 Types Hyaluronic Acid, Glutathione",
+      "share": 8
+     },
+     {
+      "name": "탄력·주름 개선 임상",
+      "role": "근거",
+      "copy": "Intense Skin Revitalizing Effect 81.14% / Collagen-Boosted 콜라겐 생성 169%, 항산화 21.7% / 360° Firmness 이마 +9.48%, 볼 +10.62%, 팔자 +26.07%",
+      "share": 12
+     },
+     {
+      "name": "일상 피부결·톤 변화",
+      "role": "근거",
+      "copy": "Daily Skin Revitalization – 피부 광채 30.31% 개선, Skin Density +25.67%, Pore -31.63%, Pigmentation -14.02%, Brightness +5.01%, Flakiness -95.62%",
+      "share": 8
+     },
+     {
+      "name": "민감성 피부 테스트",
+      "role": "인증 신뢰",
+      "copy": "For Sensitive Skin – Irritation-Tested PASS (Sensitive skin tested 마크)",
+      "share": 4
+     },
+     {
+      "name": "텍스처·사용법",
+      "role": "사용 편의",
+      "copy": "Absorbs quickly for a hydrated non-sticky finish / Daily & Post-Procedure Care / Intensive Soothing Care with 5 PDRN Hydrogel Mask",
+      "share": 5
+     },
+     {
+      "name": "튜브 사용법·구성",
+      "role": "사용 편의",
+      "copy": "Use Every Last Drop – Just Slide & Twist, Free Tube Squeezer Included",
+      "share": 3
+     },
+     {
+      "name": "세트 구매 유도",
+      "role": "행동 유도",
+      "copy": "The Best Combination 5PDRN Skin Revitalizing Boost – Toner, Cream, Gel Mask 함께 사용 제안",
+      "share": 4
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#ECECEC",
+     "pct": 44
+    },
+    {
+     "hex": "#E48646",
+     "pct": 22
+    },
+    {
+     "hex": "#EFD2BC",
+     "pct": 17
+    },
+    {
+     "hex": "#FBF7F4",
+     "pct": 14
+    },
+    {
+     "hex": "#EBECED",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "COSRX 5 PDRN NAD+ Multi Repair Cream – COSRX Official",
+  "height_px": 22937,
+  "link_url": "https://www.cosrx.com/collections/best/products/cosrx-5-pdrn-nad-multi-repair-cream-bundle",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3b3b53506480",
+  "brand": "코스알엑스",
+  "channel": "상세페이지",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.com/collections/best/products/ultra-light-invisible-sunscreen-spf50-pa",
+  "image_src": "https://www.cosrx.com/collections/best/products/ultra-light-invisible-sunscreen-spf50-pa",
+  "collected_at": "2026-12-17",
+  "hash": "c6e7c6d4ba94d9f0",
+  "image": "images/3b3b53506480.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "Ultra-Light Invisible Sunscreen (울트라 라이트 인비저블 선크림) SPF50 PA++++",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "Invisible yet the strongest shield (투명하지만 가장 강력한 방패)",
+    "secondary": [
+     "아마존 #1 선크림 배지",
+     "UV 카메라 비포애프터 비교",
+     "임상으로 입증된 보습·진정 수치",
+     "피부 톤 무관 무백탁 (Invisible on all skin tones)",
+     "민감성 자극 테스트 전 항목 통과"
+    ]
+   },
+   "copy": {
+    "main": "Invisible yet the strongest shield",
+    "sub": "Providing the most Powerful UV protection in its lightest formula.",
+    "cta": ""
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 단독컷과 아마존 1위 배지를 배치하고, 이어서 헤드카피와 UV 카메라 좌우 비교 이미지를 길게 나열하는 세로 스크롤 구조. 섹션마다 파란 톤 배경을 번갈아 써서 구획을 나눈다.",
+   "tone": [
+    "청량",
+    "가볍고 투명한",
+    "신뢰·과학적"
+   ],
+   "target": "자외선 차단제의 백탁과 끈적임을 싫어하며, 가볍고 보습감 있는 선크림을 찾는 20~30대 민감성·복합성 피부 소비자(다양한 피부톤 포함)",
+   "why_it_hooks": "흰 배경 위 파란 제품컷과 '아마존 #1' 금장 배지가 신뢰감을 주고, 'Invisible yet the strongest shield'라는 역설적 헤드카피가 \"가벼운데 강하다\"는 궁금증을 유발한다. 특히 UV 카메라로 본 얼굴 절반의 대비 이미지는 선크림의 효과를 한눈에 보여준다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경의 제품 단독컷과 금장 '#1 Amazon' 배지로 신뢰를 주고, 'Invisible yet the strongest shield' 헤드카피로 가벼움과 강한 차단력의 역설을 제시한다.",
+    "sections": [
+     {
+      "name": "제품 소개 & 아마존 1위 배지",
+      "role": "첫 시선 확보·신뢰 형성",
+      "copy": "Ultra-Light Invisible Sunscreen / Witch Hazel + Aloe + Hyaluronic Acid / amazon #1 Amazon UK/DE Sunscreen",
+      "share": 10
+     },
+     {
+      "name": "헤드카피",
+      "role": "핵심 약속 제시",
+      "copy": "Invisible yet the strongest shield / Providing the most Powerful UV protection in its lightest formula.",
+      "share": 5
+     },
+     {
+      "name": "UV 카메라 비포애프터 (선크림 유무)",
+      "role": "시각적 증명·공감 후킹",
+      "copy": "During UV camera shooting / NOT APPLIED SUNSCREEN / APPLIED SUNSCREEN / The distinct difference between the skin with sunscreen applied, as seen through a UV camera, and the skin without it.",
+      "share": 10
+     },
+     {
+      "name": "가벼움 우려 해소 & UV 카메라 효과",
+      "role": "공감 후킹·문제 제기 후 해결",
+      "copy": "Thin and lightweight, worried? Check out the vivid effects through the UV camera",
+      "share": 10
+     },
+     {
+      "name": "핵심 특징 소개",
+      "role": "제품 차별점 제시",
+      "copy": "Ultra-Light SPF50 PA++++ Invisible on all skin tones / Non-White cast, Non-Greasy, Natural finish / Hydrating & Soothing Skincare benefits, Serum-like texture",
+      "share": 10
+     },
+     {
+      "name": "사용감 시연",
+      "role": "사용 경험 시각화",
+      "copy": "Simple, Easy-To-Wear / BEFORE-DURING-AFTER / NO WHITE CAST, JUST UNDETECTABLE! Smoothly absorbed into the skin, leaving a fresh finish without any stickiness even with reapplication.",
+      "share": 10
+     },
+     {
+      "name": "성분 설명",
+      "role": "성분 근거 제시",
+      "copy": "Aloe & Witch hazel 66.4% highly concentrated / provides refreshing hydration... Key Ingredients: Aloe Barbadensis Leaf Water, Hamamelis Virginiana Leaf Water, Niacinamide, Tocopherol, Sodium Hyaluronate, Adenosine, Allantoin",
+      "share": 12
+     },
+     {
+      "name": "임상 결과 (보습·진정)",
+      "role": "효능 수치 근거",
+      "copy": "Clinically Proven Results over time / Quickly replenishing hydration +192.32% / Soothing -86.32% reduction / Clinical trials by Dermacosmetic Skin Science Laboratory",
+      "share": 10
+     },
+     {
+      "name": "UV 차단 시험 인증",
+      "role": "기능성 근거·인증",
+      "copy": "UV Protection Clinically Tested / Clinically validated Effective UV protection / Tested SPF 50 PA++++ / UVB SPF 53.1, UVA PA 18.3 (PA++++) / ISO standards",
+      "share": 8
+     },
+     {
+      "name": "사용 만족도 & 자극 테스트",
+      "role": "사회적 증거·안전성 보증",
+      "copy": "Amazing satisfaction felt after use / 100% self-assessment results / IRRITATION TESTED ALL PASS: Sensitive Skin, Ocular, Dermatology Tested",
+      "share": 8
+     },
+     {
+      "name": "제품 가이드 비교",
+      "role": "라인업 비교·선택 지원",
+      "copy": "Find the perfect sunscreen for you! Sunscreen Guide: Ultra-Light Invisible / Aloe 54.2 Aqua Tone-up / Aloe Soothing / Vitamin E Sunscreen",
+      "share": 4
+     },
+     {
+      "name": "타깃 확장 & 마무리",
+      "role": "포용성 메시지·구매 유도",
+      "copy": "Suitable for all skin types, tones and routine / Easy and enjoyable for everyone!",
+      "share": 3
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#ECECEC",
+     "pct": 43
+    },
+    {
+     "hex": "#393937",
+     "pct": 22
+    },
+    {
+     "hex": "#D5E5FB",
+     "pct": 19
+    },
+    {
+     "hex": "#ADB2BD",
+     "pct": 15
+    },
+    {
+     "hex": "#E7EDF3",
+     "pct": 2
+    }
+   ]
+  },
+  "page_title": "Ultra-Light Invisible Sunscreen SPF50 PA++++ – COSRX Official",
+  "height_px": 14910,
+  "link_url": "https://www.cosrx.com/collections/best/products/ultra-light-invisible-sunscreen-spf50-pa",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "47b7190aef83",
+  "brand": "코스알엑스",
+  "channel": "상세페이지",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.com/collections/best/products/cosrx-the-blue-peptide-bakuchiol-plump-glow-serum",
+  "image_src": "https://www.cosrx.com/collections/best/products/cosrx-the-blue-peptide-bakuchiol-plump-glow-serum",
+  "collected_at": "2026-12-17",
+  "hash": "7012dcd8f06030fe",
+  "image": "images/47b7190aef83.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "The Blue Peptide Bakuchiol Plump Glow Serum",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "Powered by Blue Peptides with Natural Blue Radiance",
+    "sub": "for Visibly Plump, Glowing Skin",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 파란 제품병을 중앙 배치하고, 그 아래 'Powered by Blue Peptides' 헤드카피와 제품 사진을 겹쳐 블루 톤의 젤리 구체 연출로 시선을 모음",
+   "tone": [
+    "청량",
+    "임상 신뢰",
+    "투명 글로우"
+   ],
+   "target": "피부 탄력과 모공 개선, 잔주름 등 초기 노화 신호를 신경 쓰는 20~50대 여성",
+   "why_it_hooks": "진한 블루 컬러의 제품과 젤 질감 연출이 화면에서 가장 먼저 눈에 띄며, 'Blue Peptide'라는 성분 키워드와 임상 인증 배지가 효능에 대한 기대를 바로 만든다.",
+   "pdp": {
+    "first_screen_hook": "진한 블루 제품병과 젤 방울 연출, 'Powered by Blue Peptides' 헤드카피로 성분 차별성을 즉시 전달",
+    "sections": [
+     {
+      "name": "첫 화면·제품 소개",
+      "role": "제품 후킹",
+      "copy": "Powered by Blue Peptides with Natural Blue Radiance / Sensitive Skin Tested / Clinically Proven",
+      "share": 8
+     },
+     {
+      "name": "사용 조합 가이드",
+      "role": "사용 안내",
+      "copy": "Please Read: 비타민 C 제품과 함께 사용하지 말고 아침/저녁으로 나눠 사용 권장",
+      "share": 6
+     },
+     {
+      "name": "제형·사용감 소개",
+      "role": "제품 특장점",
+      "copy": "Your everyday go-to Serum! 가볍게 흡수되는 수분 세럼 / Texture·Plumped·Quick Absorption 100%",
+      "share": 7
+     },
+     {
+      "name": "문제 공감",
+      "role": "공감 후킹",
+      "copy": "As skin recovery slows down, pore appearance becomes more noticeable / An Early Signal of Change / Skin Targets 고민 말풍선",
+      "share": 12
+     },
+     {
+      "name": "초기 신호와 안티에이징 케어",
+      "role": "문제 확장",
+      "copy": "Time to target Early Signals, Anti-aging Care! / 모공→주름, 점→색소침착으로 진행 / Step-by-step care",
+      "share": 10
+     },
+     {
+      "name": "임상 결과 요약",
+      "role": "근거 제시",
+      "copy": "Clinically Proven 17 Clinical Tests for Proven Results! / 탄력 장벽 +11.61%, 모공 면적 +30.47% 등",
+      "share": 12
+     },
+     {
+      "name": "모공·톤·광채 임상 상세",
+      "role": "근거·비포애프터",
+      "copy": "Multi-Angle Pore Care / Fades Dark Spots -7.16% / Refines Skin Texture -93.77% / Radiance +35.37%",
+      "share": 15
+     },
+     {
+      "name": "메커니즘·성분",
+      "role": "성분 설명",
+      "copy": "Powered by Firmness & Glassy Glow / Key Ingredients: Blue Peptide & Bakuchiol / 5 Multi-Peptide, Collagen, Adenosine, Hyaluronic Acid, Betaine",
+      "share": 12
+     },
+     {
+      "name": "자가평가·자극 테스트",
+      "role": "안전성 근거",
+      "copy": "Hydration feels dense and long-lasting / Irritation Test PASS / Skin Irritation Score 0.00",
+      "share": 10
+     },
+     {
+      "name": "컬러·텍스처 소개",
+      "role": "제품 매력 강조",
+      "copy": "a Naturally Vivid Blue Hue / No Synthetic Colorants / An Irresistibly Soft Texture with Next-level Refined Detail",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#EEEFF0",
+     "pct": 45
+    },
+    {
+     "hex": "#354FD7",
+     "pct": 23
+    },
+    {
+     "hex": "#AFC2EC",
+     "pct": 21
+    },
+    {
+     "hex": "#E6EDF8",
+     "pct": 9
+    },
+    {
+     "hex": "#EFEAF3",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "COSRX The Blue Peptide Bakuchiol Plump Glow Serum – COSRX Official",
+  "height_px": 32095,
+  "link_url": "https://www.cosrx.com/collections/best/products/cosrx-the-blue-peptide-bakuchiol-plump-glow-serum",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "fad0c4c6793e",
+  "brand": "달바",
+  "channel": "상세페이지",
+  "source_name": "달바 국내 공식몰",
+  "page_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000521",
+  "image_src": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000521",
+  "collected_at": "2026-12-17",
+  "hash": "ecfcf0ecc6c1cde4",
+  "image": "images/fad0c4c6793e.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "달바",
+   "product": "달바 화이트 트러플 리턴 오일 크림 클렌저 (튜브형) 100ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "루틴 제안",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "내 피부가 원하는 클렌징 케어 제품 선택 가이드",
+    "sub": "저자극 실크 클렌저로 환절기에도 속당김 없이 부드럽게! 이중 세안 필요 없는 달바 원스텝 클렌저",
+    "cta": "이런 분들께 추천 드려요 / How to USE"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 가이드 제목 후 제품 비교 차트로 시작해, 튜브 제품 히어로 컷과 인체적용시험 결과를 길게 배치하고, 하단에 사용법으로 마무리하는 세로 긴 구조",
+   "tone": [
+    "신뢰감",
+    "부드러움",
+    "프리미엄 내추럴"
+   ],
+   "target": "이중 세안이나 복잡한 클렌징 단계에 피로를 느끼고, 저자극이면서 세정력과 마무리 보습감을 함께 원하는 20~40대 여성",
+   "why_it_hooks": "'이중 세안 불필요'라는 결핍 해소 메시지와 세정력·보습감을 수치 차트로 한눈에 비교하게 해 구매 고민을 줄입니다. 금빛 오일이 흘러내리는 제품 연출이 텍스처를 직관적으로 보여줍니다.",
+   "pdp": {
+    "first_screen_hook": "'내 피부가 원하는 클렌징 케어 제품 선택 가이드'라는 질문형 타이틀과 오일 크림 클렌저 4종 비교 차트로 제품 선택 고민을 먼저 건드립니다.",
+    "sections": [
+     {
+      "name": "제품 선택 가이드 타이틀",
+      "role": "공감 후킹",
+      "copy": "내 피부가 원하는 클렌징 케어 제품 선택 가이드",
+      "share": 3
+     },
+     {
+      "name": "오일 크림 클렌저 소개 및 특징 태그",
+      "role": "해결책 제시",
+      "copy": "저자극 실크 클렌저로 환절기에도 속당김 없이 부드럽게! 이중 세안 필요 없는 달바 원스텝 클렌저 / #NO 더블 클렌징 #요철 OUT! #속보습&속당김 개선",
+      "share": 8
+     },
+     {
+      "name": "제품 스펙 및 세정력·보습감 비교 차트",
+      "role": "근거",
+      "copy": "세정력, 제형감, 마무리 보습감, 향세기 5단계 비교 / 용기타입·용량 100ml/160ml",
+      "share": 8
+     },
+     {
+      "name": "타 클렌저 라인업 비교",
+      "role": "근거",
+      "copy": "비타 캡슐 클렌징 오일, 딥 클린 폼 클렌저와 수치 비교",
+      "share": 7
+     },
+     {
+      "name": "임상 결과 헤드라인",
+      "role": "근거",
+      "copy": "인체적용시험으로 확인한 달바 오일 크림 클렌저 / 즉각적 요철 개선, 속보습, 속당김 개선, 미세먼지 세정, 워터프루프 선크림 세정, 색조 메이크업 잔여물 세정",
+      "share": 10
+     },
+     {
+      "name": "TEST 01 피부 요철 개선 수치",
+      "role": "근거",
+      "copy": "울퉁불퉁한 피부 요철(결) 개선 효과 13.294% 개선 (1회 사용 후)",
+      "share": 6
+     },
+     {
+      "name": "Point 2 올인원 딥 클렌징",
+      "role": "해결책 제시",
+      "copy": "모공 속 메이크업부터 워터프루프 선크림까지 모든 클렌징을 하나로! 올인원 딥 클렌징 / 비포애프터 사진",
+      "share": 10
+     },
+     {
+      "name": "Point 3 스파워터 보습",
+      "role": "근거",
+      "copy": "벨기에산 스파워터(온천수) 14% 세안 후 피부 속까지 당김 없는 피부",
+      "share": 8
+     },
+     {
+      "name": "Point 4 비건 식물성 계면활성제",
+      "role": "근거",
+      "copy": "비건 인증받은 식물성 계면활성제의 순하고 풍성한 거품으로 저자극 세안 / 이탈리아 브이라벨 인증",
+      "share": 8
+     },
+     {
+      "name": "추천 대상 및 사용법",
+      "role": "행동 유도",
+      "copy": "이런 분들께 추천 드려요 / How to USE 3단계 및 TIP",
+      "share": 14
+     },
+     {
+      "name": "제품 정보 및 법적 고지",
+      "role": "구매 결정",
+      "copy": "비기능성 화장품 / 오일크림클렌저 #스파워터클렌저 #보습영양 #비건저자극, 임상 출처 및 시험 기간 표기",
+      "share": 18
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFBF2",
+     "pct": 34
+    },
+    {
+     "hex": "#F0ECDF",
+     "pct": 20
+    },
+    {
+     "hex": "#FFFCF8",
+     "pct": 19
+    },
+    {
+     "hex": "#A19682",
+     "pct": 14
+    },
+    {
+     "hex": "#F8FBFD",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "화이트 트러플 리턴 오일 크림 클렌저(튜브형) 100ml - 달바부티크",
+  "height_px": 14670,
+  "link_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000521",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "c068811298ef",
+  "brand": "달바",
+  "channel": "상세페이지",
+  "source_name": "달바 국내 공식몰",
+  "page_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000387",
+  "image_src": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000387",
+  "collected_at": "2026-12-17",
+  "hash": "f0c1b43ca0c4cc4b",
+  "image": "images/c068811298ef.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "달바",
+   "product": "달바 워터풀 프레쉬 선쿠션 25g",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품",
+     "인증·임상",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "수분 에센스 52% 넘치게 촉촉한 세럼 포뮬러",
+    "sub": "자외선 차단(SPF50+ PA++++)과 동시에 진정·쿨링 효과, 백탁·끈적임 없이 은은하게 빛나는 수분광, 얼굴부터 바디까지 간편 자외선 차단",
+    "cta": "이런 분들께 추천 드려요 / 맞춤 달바 선케어 보기"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 포인트 번호와 큰 헤드라인을 중앙 정렬하고, 그 아래 제품 질감·사용 장면 컷과 성분 설명을 교차 배치한 세로 스크롤 구성",
+   "tone": [
+    "청초함",
+    "촉촉·산뜻",
+    "고급스러움"
+   ],
+   "target": "자외선 차단과 수분감, 진정·쿨링을 함께 원하는 저자극 선케어 수요층(얼굴~바디 간편 선케어 선호층 포함)",
+   "why_it_hooks": "'수분 에센스 52%'라는 구체적 수치와 '촉촉·산뜻'한 질감 이미지가 선크림의 끈적임 고민을 직접 건드립니다. 흰 배경과 물성 컷(흘러내리는 제형)이 감각적 신뢰를 줍니다.",
+   "pdp": {
+    "first_screen_hook": "파란 포인트 점과 큰 헤드라인 '수분 에센스 52% 넘치게 촉촉한 세럼 포뮬러'로 수치와 촉촉함을 첫 화면에서 제시합니다.",
+    "sections": [
+     {
+      "name": "핵심 포인트 요약",
+      "role": "공감 후킹·핵심 혜택 요약",
+      "copy": "수분 에센스 52% 넘치게 촉촉한 세럼 포뮬러 / 강력한 선케어와 동시에 진정·쿨링 / 백탁·끈적임 없이 은은한 수분광 / 얼굴부터 바디까지 간편 자외선 차단",
+      "share": 10
+     },
+     {
+      "name": "Point1 제형 시연",
+      "role": "제품 특장점 시각화",
+      "copy": "WATERFULL TEXTURE - 수분 에센스가 52% 함유된 가볍고 산뜻한 제형으로 끈적임 없는 촉촉한 보습 선사",
+      "share": 12
+     },
+     {
+      "name": "Point3 수분광 연출",
+      "role": "사용 후 결과 제시",
+      "copy": "백탁·끈적임 없이 은은하게 빛나는 수분광, 여러 번 두드려도 고급스러운 피부 결 연출",
+      "share": 8
+     },
+     {
+      "name": "Point4 사용 편의",
+      "role": "사용 편의성 강조",
+      "copy": "언제 어디서든 얼굴부터 바디까지 간편 자외선 차단, 손에 묻지 않는 위생적인 퍼프 선쿠션",
+      "share": 8
+     },
+     {
+      "name": "성분 설명 #1 화이트 트러플",
+      "role": "근거·차별화 성분 소개",
+      "copy": "달바의 땅속 다이아몬드 화이트트러플 핵심 원료, 7~10년 채집 귀한 성분, 트러페롤™ 독자 성분(특허 10-2332666호)",
+      "share": 13
+     },
+     {
+      "name": "성분 설명 #2 보습·진정 성분",
+      "role": "성분 구성 근거",
+      "copy": "히알루론산-8 Complex(수분·보습), Phyto-soother(편안한 수분케어), 트러페롤™, 달바-8 블렌딩 오일(보습·윤기)",
+      "share": 10
+     },
+     {
+      "name": "인증·안전성",
+      "role": "신뢰 근거",
+      "copy": "V-LABEL 비건 인증 완료 / 인체적용시험 저자극 완료 / FSC 친산림 패키지 인증 완료",
+      "share": 9
+     },
+     {
+      "name": "브랜드 가치",
+      "role": "브랜드 신뢰 형성",
+      "copy": "달바의 지속 가능한 뷰티, 엄선된 프리미엄 성분과 지구를 생각한 세심한 노력",
+      "share": 4
+     },
+     {
+      "name": "추천 대상",
+      "role": "타깃 자기 선별",
+      "copy": "얼굴부터 바디까지 하나로 선케어 / 진정과 쿨링 효과 / 촉촉한 산뜻 선쿠션 / 백탁·묻어남 없는 깔끔함 / 저자극 선케어",
+      "share": 6
+     },
+     {
+      "name": "사용법",
+      "role": "사용 방법 안내",
+      "copy": "스킨케어 마지막 단계에서 퍼프에 내용물을 덜어 톡톡 두드려 바르기, 자외선 노출 30분 전 사용 권장, 수시 덧바르기",
+      "share": 5
+     },
+     {
+      "name": "추가 제품 크로스셀",
+      "role": "구매 확장·행동 유도",
+      "copy": "톤업 케어, 수분 케어, 민감 케어, 맨즈 케어, 간편 케어(선쿠션·선스틱·선세럼) 맞춤 선택",
+      "share": 9
+     },
+     {
+      "name": "제품 정보·고지",
+      "role": "구매 전 필수 정보",
+      "copy": "제품명, 용량 25g, 사용기한, 사용방법, 전성분, 기능성 화장품 안내, 주의사항, 품질보증기준, 소비자 상담 전화",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 78
+    },
+    {
+     "hex": "#A3A3A3",
+     "pct": 10
+    },
+    {
+     "hex": "#EAEAEA",
+     "pct": 8
+    },
+    {
+     "hex": "#FEFFFE",
+     "pct": 4
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "워터풀 프레쉬 선쿠션 25g - 달바부티크",
+  "height_px": 18642,
+  "link_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000387",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "9bf2ef5e7741",
+  "brand": "달바",
+  "channel": "상세페이지",
+  "source_name": "달바 국내 공식몰",
+  "page_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000784",
+  "image_src": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000784",
+  "collected_at": "2026-12-17",
+  "hash": "9cc4c470f8ecf0f0",
+  "image": "images/9bf2ef5e7741.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "달바",
+   "product": "달바 비타 토닝 안티에이징 스프레이 세럼 8퍼센트 70ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "루틴 제안",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "피부를 환하게 밝히는 브라이트닝 생기 미스트",
+    "sub": "비타 토닝 스프레이 세럼 8퍼센트 / 액티브 세럼 8% · 비타 세럼 비타민나무수 58% / 단 2주, 주름 25.81%, 피부 리프팅 49.58%, 피부톤 1.15% 개선",
+    "cta": "PRO 2X COMING SOON / 26년 10월 출시"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품과 헤드카피를 배치하고, 중단에 모델 사용컷과 라인업 비교를 두며, 하단에 임상 결과 그래프와 포인트 6개를 세로로 나열하는 긴 스크롤 구조",
+   "tone": [
+    "고급스러움",
+    "생기·브라이트닝",
+    "과학적 신뢰"
+   ],
+   "target": "칙칙하고 탄력이 떨어진 피부를 가볍게 케어하고 싶은 20~40대 여성",
+   "why_it_hooks": "골드·옐로 톤과 트러플 오브제가 고급감을 주고, 'Test 01~03'의 큰 수치(25.81%, 49.58%)와 열화상 전후 사진이 효능을 시각적으로 증명해 시선을 붙잡습니다.",
+   "pdp": {
+    "first_screen_hook": "골드 톤 제품컷과 '피부를 환하게 밝히는 브라이트닝 생기 미스트' 헤드카피, 액티브 세럼 8%라는 수치가 한 화면에 들어와 효능을 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "헤드 카피·제품 소개",
+      "role": "공감 후킹",
+      "copy": "피부를 환하게 밝히는 브라이트닝 생기 미스트 / 비타 토닝 스프레이 세럼 8퍼센트 / #브라이트닝 #보습케어",
+      "share": 8
+     },
+     {
+      "name": "제형·기능 평가 지표",
+      "role": "근거",
+      "copy": "영양&광채감, 보습감, 산뜻함 점수 시각화",
+      "share": 6
+     },
+     {
+      "name": "타깃 피부 고민 + 사용 장면",
+      "role": "공감 후킹",
+      "copy": "기미, 잡티케어가 필요한 칙칙한 피부 / 피부에 수분과 브라이트닝 케어를 동시에 선사",
+      "share": 10
+     },
+     {
+      "name": "라인업 비교",
+      "role": "구매 결정",
+      "copy": "PRO 2X COMING SOON(26년 10월 출시), 퍼스트 펩타이드, 바이탈 나이아신아마이드 5퍼센트, 리프레쉬 아쿠아",
+      "share": 12
+     },
+     {
+      "name": "제품 개요 및 핵심 키워드",
+      "role": "해결책 제시",
+      "copy": "달바 비타 토닝 안티에이징 스프레이 세럼 8퍼센트 / #올인원케어 #농축탄력세럼 #비타민세럼 #뿌리는8퍼센트세럼",
+      "share": 6
+     },
+     {
+      "name": "인체적용 시험 인증",
+      "role": "인증 근거",
+      "copy": "안티에이징, 피부 주름 개선, 피부 리프팅 개선, 피부톤 개선 인체적용시험 완료 / 항산화 in-vitro 테스트 완료",
+      "share": 8
+     },
+     {
+      "name": "임상 결과 상세",
+      "role": "근거",
+      "copy": "TEST 01 주름 25.81% 감소 / TEST 02 피부 리프팅 49.58% 감소 / TEST 03 피부톤 1.15% 증가, 열화상 전후 사진",
+      "share": 16
+     },
+     {
+      "name": "핵심 포인트 1~3",
+      "role": "해결책 제시",
+      "copy": "오일과 세럼 8:92 황금비율 이중 포뮬러 / 단 2주 주름·리프팅·피부톤 개선 / 화이트 트러플 8%, 콜라겐수 8%, 보습오일 8% 부스팅 스프레이",
+      "share": 10
+     },
+     {
+      "name": "핵심 포인트 4~6",
+      "role": "해결책 제시",
+      "copy": "프리미엄 생기 케어 독자 성분 Truvita™ / 깃털처럼 내려앉는 섬세한 안개 분사 / 설페이트계 계면활성제 FREE 비건 멀티 케어 스프레이",
+      "share": 12
+     },
+     {
+      "name": "구매 유도",
+      "role": "행동 유도",
+      "copy": "하단 노란 배너 (세부 문구 없음)",
+      "share": 4
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#FFFBF2",
+     "pct": 34
+    },
+    {
+     "hex": "#EED7B7",
+     "pct": 29
+    },
+    {
+     "hex": "#C79763",
+     "pct": 18
+    },
+    {
+     "hex": "#FFFEFA",
+     "pct": 11
+    },
+    {
+     "hex": "#FDF8ED",
+     "pct": 8
+    }
+   ]
+  },
+  "page_title": "비타 토닝 안티에이징 스프레이 세럼 8퍼센트 70ml - 달바부티크",
+  "height_px": 13787,
+  "link_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000784",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "dc8fee8fb94e",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.com/products/celimax-the-real-noni-energy-ampoule-2-size",
+  "image_src": "https://celimax.com/products/celimax-the-real-noni-energy-ampoule-2-size",
+  "collected_at": "2026-12-17",
+  "hash": "32b28111b231185a",
+  "image": "images/dc8fee8fb94e.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "Real Noni Energy Ampoule 30ml & 50ml (노니 앰플, 진정+광채)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "비포애프터"
+    ]
+   },
+   "copy": {
+    "main": "NONI AMPOULE CALMING + RADIANCE",
+    "sub": "FOR HEALTHY SKIN / Noni-Energy™ Panthenol Collagen",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 흰 배경의 노니 앰플 병을 중앙 배치하고, 하단에 초록 앰플 질감 클로즈업으로 성분 이미지를 확장한 뒤, 모델 사용컷으로 사용 장면을 보여주는 구조입니다.",
+   "tone": [
+    "청량",
+    "자연 친화",
+    "깨끗함"
+   ],
+   "target": "진정과 광채를 함께 원하는 민감·칙칙한 피부 고민의 20~30대 여성 소비자",
+   "why_it_hooks": "선명한 연두빛 병과 투명한 앰플 방울 클로즈업이 시선을 바로 끌며, 제품 색감이 성분 이미지(노니)와 일관되어 신뢰감을 줍니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 중앙의 연두색 노니 앰플 병과 'CALMING + RADIANCE' 문구가 제품 정체성을 한눈에 전달합니다.",
+    "sections": [
+     {
+      "name": "제품 히어로",
+      "role": "제품 소개",
+      "copy": "NONI AMPOULE CALMING + RADIANCE / FOR HEALTHY SKIN",
+      "share": 12
+     },
+     {
+      "name": "성분 질감 클로즈업",
+      "role": "성분·효능 제시",
+      "copy": "Noni-Energy™ Panthenol Collagen",
+      "share": 18
+     },
+     {
+      "name": "제품 연출컷",
+      "role": "사용 이미지 확장",
+      "copy": "병에서 떨어지는 앰플 방울",
+      "share": 15
+     },
+     {
+      "name": "사용 장면",
+      "role": "행동 유도·사용감 연상",
+      "copy": "<UNKNOWN>",
+      "share": 30
+     },
+     {
+      "name": "피부 결 클로즈업",
+      "role": "결과 암시",
+      "copy": "<UNKNOWN>",
+      "share": 25
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#F9FAFC",
+     "pct": 43
+    },
+    {
+     "hex": "#EDEEED",
+     "pct": 28
+    },
+    {
+     "hex": "#C7D995",
+     "pct": 22
+    },
+    {
+     "hex": "#F2F3F3",
+     "pct": 7
+    },
+    {
+     "hex": "#FAFBFC",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "celimax Real Noni Energy Ampoule 30ml & 50ml",
+  "height_px": 4640,
+  "link_url": "https://celimax.com/products/celimax-the-real-noni-energy-ampoule-2-size",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3b2aaf082b59",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.com/products/celimax-dual-barrier-creamy-toner-150ml",
+  "image_src": "https://celimax.com/products/celimax-dual-barrier-creamy-toner-150ml",
+  "collected_at": "2026-12-17",
+  "hash": "5231876ef0f69f5b",
+  "image": "images/3b2aaf082b59.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "셀리맥스 듀얼 배리어 크리미 토너 150ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 중심의 미니멀 비주얼 (무채색 패키지 단독 노출)",
+    "secondary": [
+     "제형 질감 클로즈업 (흰 크리미 텍스처가 손바닥에 떨어지는 장면)",
+     "모델의 사용 장면 (촉촉한 피부 표현)",
+     "듀얼 배리어 장벽 케어 콘셉트"
+    ]
+   },
+   "copy": {
+    "main": "DUAL BARRIER CREAMY TONER",
+    "sub": "150ml / 5.07 fl. oz.",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단에 클렌저 단품을 여백 중앙에 배치하고, 이후 토너 패키지를 겹쳐 연출한 뒤 질감 컷과 모델 사용 컷으로 이어지는 세로 나열 구조",
+   "tone": [
+    "미니멀",
+    "클린",
+    "보습·진정"
+   ],
+   "target": "건조하고 자극에 민감한 피부를 가진, 간결한 저자극 스킨케어 루틴을 원하는 20~30대 여성",
+   "why_it_hooks": "무채색 흰 배경과 통일된 패키지 디자인이 과장 없이 깔끔하게 시선을 끕니다. 크리미한 제형이 손바닥에 떨어지는 클로즈업이 촉촉함을 직관적으로 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "흰 여백 위에 단독으로 놓인 클렌저 패키지가 미니멀한 브랜드 무드로 시선을 모읍니다.",
+    "sections": [
+     {
+      "name": "브랜드 제품 인트로",
+      "role": "제품 노출",
+      "copy": "DUAL BARRIER (클렌저 패키지)",
+      "share": 15
+     },
+     {
+      "name": "제형 질감 클로즈업",
+      "role": "해결책 제시",
+      "copy": "<UNKNOWN>",
+      "share": 15
+     },
+     {
+      "name": "제품 라인업 연출",
+      "role": "제품 노출",
+      "copy": "DUAL BARRIER CREAMY TONER 150ml / 5.07 fl. oz.",
+      "share": 25
+     },
+     {
+      "name": "모델 사용 장면",
+      "role": "사용 연출·구매 욕구",
+      "copy": "<UNKNOWN>",
+      "share": 45
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#F9FAFC",
+     "pct": 42
+    },
+    {
+     "hex": "#D3CED1",
+     "pct": 34
+    },
+    {
+     "hex": "#BE9E94",
+     "pct": 19
+    },
+    {
+     "hex": "#E8E8EC",
+     "pct": 4
+    },
+    {
+     "hex": "#FAFBFD",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "celimax Dual Barrier Creamy Toner 150ml | Hydrating",
+  "height_px": 3780,
+  "link_url": "https://celimax.com/products/celimax-dual-barrier-creamy-toner-150ml",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "35dcc37e3f14",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.com/products/celimax-dual-barrier-skin-wearable-cream-50ml",
+  "image_src": "https://celimax.com/products/celimax-dual-barrier-skin-wearable-cream-50ml",
+  "collected_at": "2026-12-17",
+  "hash": "34480e964d5d300c",
+  "image": "images/35dcc37e3f14.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "celimax Dual Barrier Skin Wearable Cream 50ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제공된 이미지는 빨간 배경 위에 흰색 꽃 모양(홍콩 깃발 문양)만 있는 단순 이미지로, 상세페이지 섹션 구조를 판단할 수 없습니다.",
+   "tone": [
+    "미니멀",
+    "단순"
+   ],
+   "target": "셀리맥스 Dual Barrier 워너블 크림 상세페이지를 보는 피부 장벽 관리에 관심 있는 소비자 (추정)",
+   "why_it_hooks": "제공된 이미지는 홍콩 깃발 문양으로 상품 상세페이지가 아닙니다. 상세페이지 분석에 필요한 카피·제품컷·섹션 정보가 없어 시선을 잡는 요소를 확인할 수 없습니다.",
+   "pdp": {
+    "first_screen_hook": "확인 불가 (홍콩 깃발 이미지만 제공됨)",
+    "sections": [
+     {
+      "name": "확인 불가",
+      "role": "확인 불가",
+      "copy": "",
+      "share": 0
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#BA0001",
+     "pct": 76
+    },
+    {
+     "hex": "#D36363",
+     "pct": 12
+    },
+    {
+     "hex": "#BE0002",
+     "pct": 6
+    },
+    {
+     "hex": "#B60001",
+     "pct": 5
+    },
+    {
+     "hex": "#BA0000",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "celimax Dual Barrier Skin Wearable Cream 50ml",
+  "height_px": 645,
+  "link_url": "https://celimax.com/products/celimax-dual-barrier-skin-wearable-cream-50ml",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "7fb96d3de661",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.com/products/celimax-ji-woo-gae-one-step-body-brightening-pad-60pads",
+  "image_src": "https://celimax.com/products/celimax-ji-woo-gae-one-step-body-brightening-pad-60pads",
+  "collected_at": "2026-12-17",
+  "hash": "8e1418d9d99944cd",
+  "image": "images/7fb96d3de661.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "셀리맥스 지우개 바디 브라이트닝 패드 60매 (JI WOO GAE ONE STEP BODY BRIGHTENING PAD)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "건조하고 칙칙한 바디 피부를 한 번에 밝게 케어하는 원스텝 패드",
+    "secondary": [
+     "간편함(원스텝)",
+     "모델 사용 장면으로 손쉬운 사용감 전달"
+    ]
+   },
+   "copy": {
+    "main": "JI WOO GAE ONE STEP BODY BRIGHTENING PAD",
+    "sub": "110ml / 3.71 fl. oz. / 60 pads · FOR FLAKY / DULL BODY SKIN",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "상단 홍콩 국기 이미지로 시작해 중앙에 제품 단독컷을 배치하고, 이후 패드 사용 장면과 제품을 든 모델컷을 교차 배치하는 구조",
+   "tone": [
+    "청량",
+    "깨끗함",
+    "미니멀"
+   ],
+   "target": "건조하거나 칙칙해진 바디 피부를 간편하게 관리하고 싶은 20~30대 여성",
+   "why_it_hooks": "상단의 강한 빨간 배경과 흰 꽃 문양이 시선을 먼저 끌고, 이어지는 흰 배경의 제품컷과 패드를 닦아내는 모델 장면이 \"한 번에 닦아내는 간편함\"을 직관적으로 보여줍니다.",
+   "pdp": "{\"first_screen_hook\": \"강렬한 빨간 배경 위 흰 꽃 문양으로 시선을 잡은 뒤, 민트그린 톤 제품 단독컷으로 브랜드와 제품을 인지시킵니다.\", \"sections\": [{\"name\": \"오프닝 비주얼\", \"role\": \"공감 후킹\", \"copy\": \"(글자 없음, 홍콩 국기 이미지)\", \"share\": 15}, {\"name\": \"제품 소개\", \"role\": \"해결책 제시\", \"copy\": \"JI WOO GAE ONE STEP BODY BRIGHTENING PAD / 110ml · 60 pads · FOR FLAKY / DULL BODY SKIN\", \"share\": 20}, {\"name\": \"사용 장면\", \"role\": \"근거·사용감 전달\", \"copy\": \"(글자 없음, 패드로 어깨 부위를 닦아내는 클로즈업)\", \"share\": 25}, {\"name\": \"모델 연출 제품컷\", \"role\": \"구매 결정\", \"copy\": \"JI WOO GAE ONE STEP BODY BRIGHTENING PAD / FOR FLAKY / DULL BODY SKIN\", \"share\": 40}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": false, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#F9FAFC",
+     "pct": 41
+    },
+    {
+     "hex": "#BA0001",
+     "pct": 27
+    },
+    {
+     "hex": "#DDB5A7",
+     "pct": 17
+    },
+    {
+     "hex": "#F3F4F7",
+     "pct": 14
+    },
+    {
+     "hex": "#F5FCFC",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "celimax Ji Woo Gae Body Brightening Pad 60 Pads",
+  "height_px": 3237,
+  "link_url": "https://celimax.com/products/celimax-ji-woo-gae-one-step-body-brightening-pad-60pads",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "96f93e8669eb",
+  "brand": "에스네이처",
+  "channel": "공식몰",
+  "source_name": "에스네이처 국내 공식몰",
+  "page_url": "https://snature.com/",
+  "image_src": "https://www.snature.com/modules/ps_imageslider/images/9e4dfc71d532c425dd0215a53936a5447fd31e7f_15de69ec1d26a0a71aa32962a55928e1679dc8ab_D3.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "cc6c6dc5683aa564",
+  "image": "images/96f93e8669eb.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "에스네이처",
+   "product": "D3 비타민 (100 comprimés, 100 tablets)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·라이프스타일컷",
+    "secondary": [
+     "루틴 제안",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "Pour toute la famille, toute l'année !",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "초록 들판 위에 가족 다섯 명을 중앙에 배치하고, 우측 상단에 D3 제품 병을 배치하며, 하단 좌측에 프랑스어 카피를 흰색 필기체로 얹은 구성",
+   "tone": [
+    "화사함",
+    "자연친화",
+    "가족 화목"
+   ],
+   "target": "온 가족의 건강을 챙기는 30~40대 부모와 자녀를 둔 가정",
+   "why_it_hooks": "밝은 햇살 아래 웃고 있는 가족 모델이 따뜻한 감정을 먼저 전달해 시선을 끌고, 비타민 D3라는 제품이 '온 가족·사계절 복용'이라는 메시지와 연결되어 자연스럽게 인지되도록 설계되었습니다.",
+   "palette": [
+    {
+     "hex": "#8F964D",
+     "pct": 26
+    },
+    {
+     "hex": "#565A2A",
+     "pct": 24
+    },
+    {
+     "hex": "#B5BE6C",
+     "pct": 21
+    },
+    {
+     "hex": "#D2D98B",
+     "pct": 16
+    },
+    {
+     "hex": "#EAEDC3",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "Vitamine D3 Vit'all+",
+  "link_url": "https://www.snature.com/fr/vitamines-d/11-50-vitamine-d3.html#/32-contenance-100",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "46c7afedfec8",
+  "brand": "에스네이처",
+  "channel": "공식몰",
+  "source_name": "에스네이처 국내 공식몰",
+  "page_url": "https://snature.com/",
+  "image_src": "https://www.snature.com/modules/ps_imageslider/images/342f030ebf28459d0ad583cf9a007fbfb6ea244b_26a887fb20d09c768dfc03cb472de27c41571932_Tresor.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "cb4313131213020e",
+  "image": "images/46c7afedfec8.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "트레조르 드 비 (Trésor de vie)",
+   "product": "Trésor de Vie 비타민·미네랄·항산화 복합 영양제 (30정)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "Trésor de vie",
+    "sub": "Vitamines, minéraux & antioxydants (비타민, 미네랄 & 항산화제)",
+    "cta": "30 comprimés (30정) / 30 tablets"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "중앙에 제품병을 세우고, 좌우에 눈을 감고 미소 짓는 여성과 남성 모델을 배치했으며, 좌상단에 브랜드명 핑크 띠 배너를 둔 가로형 구성",
+   "tone": [
+    "건강·활력",
+    "청초·밝음",
+    "신뢰감"
+   ],
+   "target": "건강과 활력을 중시하는 20~50대 성인 남녀로, 영양제로 일상 건강을 챙기고 싶은 사람",
+   "why_it_hooks": "눈을 감고 편안하게 웃는 클로즈업 모델 두 명이 흰 배경과 핑크 띠 로고 사이에서 평온한 분위기를 주고, 가운데 황금색 제품병이 시선을 모아 '건강한 일상'이라는 메시지를 한눈에 전달합니다.",
+   "palette": [
+    {
+     "hex": "#C69D8A",
+     "pct": 24
+    },
+    {
+     "hex": "#93595C",
+     "pct": 23
+    },
+    {
+     "hex": "#E8DDDB",
+     "pct": 23
+    },
+    {
+     "hex": "#FAFAFA",
+     "pct": 20
+    },
+    {
+     "hex": "#F7F6F9",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "Trésor de Vie Vit'all+",
+  "link_url": "https://www.snature.com/fr/capital-bien-etre/42-102-tresor-de-vie.html#/25-contenance-30",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "a3acc5f9ce18",
+  "brand": "에스네이처",
+  "channel": "공식몰",
+  "source_name": "에스네이처 국내 공식몰",
+  "page_url": "https://snature.com/",
+  "image_src": "https://www.snature.com/modules/ps_imageslider/images/efa09925b180f1971a1fdcd02b87fa9939493854_b46b2d80be323fdbbc6366f2ffb71a9529d5e9fa_Cetones.jpg",
+  "collected_at": "2026-12-17",
+  "hash": "8391929a9ada5859",
+  "image": "images/a3acc5f9ce18.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "에스네이처",
+   "product": "케톤 프람보이즈(Cétones de Framboise) 캡슐 30정",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "Cétones de Framboise",
+    "sub": "Complément Alimentaire (건강기능식품 아님, 식이보충제 표기)",
+    "cta": "30 Vcaps"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "좌측에 복부 라이프스타일 컷, 중앙에 제목 카피와 라즈베리 이미지, 우측에 제품 병샷을 배치한 3분할 구성이며 분홍색 테두리로 감쌌다.",
+   "tone": [
+    "상큼함",
+    "깔끔함",
+    "날씬함 어필"
+   ],
+   "target": "날씬한 복부 라인과 체중 관리에 관심 있는 20~40대 여성",
+   "why_it_hooks": "잘록한 복부 사진과 신선한 라즈베리 이미지가 함께 있어 '몸매 변화'와 '천연 성분'이라는 기대를 동시에 준다. 핑크 톤 테두리와 이미지 속 글자가 한눈에 제품을 인식하게 한다.",
+   "palette": [
+    {
+     "hex": "#E8C7AF",
+     "pct": 31
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 29
+    },
+    {
+     "hex": "#D15F80",
+     "pct": 20
+    },
+    {
+     "hex": "#FDFFFF",
+     "pct": 12
+    },
+    {
+     "hex": "#F5F3F0",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "Cétones de Framboise VIT'ALL+",
+  "link_url": "https://www.snature.com/fr/beaute-minceur/28-77-cetones-de-framboise-300mg.html#/25-contenance-30",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "79f37233e47c",
   "brand": "토니모리",
   "channel": "공식몰",
@@ -1151,7 +4699,56 @@
   "collected_at": "2026-12-16",
   "hash": "2f9b8f347549780b",
   "image": "images/7b582a644adc.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 77+ 토너, 100+ 부스터 토너, 77+ 시카 세럼, 10+ 나이아신아마이드 세럼, 100+ 캡슐 세럼, 100+ 아이크림 등 라인업",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "연말결산 SALE 56%",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 중앙에 '연말결산 SALE'과 '56%' 금색 타이포를 가장 크게 배치하고, 그 아래 하단에 아누아 제품 6종을 일렬로 나란히 배치했다.",
+   "tone": [
+    "연말 크리스마스",
+    "고급스러움",
+    "청량함"
+   ],
+   "target": "연말 세일을 기다리며 스킨케어를 보강하려는 20~30대 여성 소비자",
+   "why_it_hooks": "초록 크리스마스 숲과 금색 '56%' 숫자가 강하게 대비되어 할인 혜택이 한눈에 들어오며, 제품 6종이 나란히 노출돼 라인업 전체를 한 번에 보여준다.",
+   "palette": [
+    {
+     "hex": "#0B3E2B",
+     "pct": 29
+    },
+    {
+     "hex": "#37694E",
+     "pct": 21
+    },
+    {
+     "hex": "#98B4B6",
+     "pct": 18
+    },
+    {
+     "hex": "#CBC4B8",
+     "pct": 17
+    },
+    {
+     "hex": "#E0E0E0",
+     "pct": 15
+    }
+   ]
+  },
   "alt": "블랙 프라이데이 ~64% 할인 이벤트 - ANUA 프로모션 이미지",
   "link_url": "https://anua.kr/product/detail.html?product_no=603&cate_no=1&display_group=6",
   "slot": "메인 배너",
@@ -2679,7 +6276,56 @@
   "collected_at": "2026-12-16",
   "hash": "c049234d7d756d25",
   "image": "images/2b8a97e8d9cf.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 바이오 콜라겐 리얼 딥 마스크 4매입 + 콜라겐 펩타이드 아이 패치 세트 (16매 구성, 사은품 포함)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "한정·마감",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "ONLY 공식몰",
+    "sub": "BIO COLLAGEN REAL DEEP MASK · Probiotics-Galactomyces Ferment Filtrate · Low Molecular Hyaluronic Acid Solution · Low Molecular Collagen",
+    "cta": "+ (사은품 구성 이미지), 16매"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "제품 박스와 시트 패키지를 좌측 상단에서 우측 하단으로 계단식 배열하고, 우측 상단 원형 인셋으로 사은품을 강조하며, 좌측 상단 'ONLY 공식몰' 뱃지와 우측 하단 '16매' 뱃지로 구성 정보를 전달한다.",
+   "tone": [
+    "클린·청초",
+    "프리미엄",
+    "모이스처 케어"
+   ],
+   "target": "콜라겐·수분 케어에 관심 있는 20~40대 여성 중 공식몰에서 구성 혜택을 비교해 구매하려는 소비자",
+   "why_it_hooks": "대량 구성(16매)과 공식몰 전용 사은품 인셋이 한 화면에 함께 보여 가성비 기대를 즉시 자극한다. 핑크 톤의 패키지가 여러 겹으로 쌓여 있어 풍성한 세트 느낌을 주며 시선을 끈다.",
+   "palette": [
+    {
+     "hex": "#FBFDFC",
+     "pct": 31
+    },
+    {
+     "hex": "#000000",
+     "pct": 30
+    },
+    {
+     "hex": "#BB7976",
+     "pct": 19
+    },
+    {
+     "hex": "#E9BEBD",
+     "pct": 18
+    },
+    {
+     "hex": "#010001",
+     "pct": 3
+    }
+   ]
+  },
   "alt": "",
   "link_url": "https://biodance.co.kr/product/detail.html?product_no=759",
   "slot": "중간 배너",
@@ -3390,7 +7036,56 @@
   "collected_at": "2026-12-16",
   "hash": "b9cdc0961e367c54",
   "image": "images/fa31864c064c.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "그린티 PDRN 탄력크림 (NEW)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "0원 체험단 & 얼리버드 혜택",
+    "secondary": [
+     "신제품",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "0원 체험단 & 얼리버드 혜택",
+    "sub": "NEW 그린티 PDRN™ 탄력크림",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "좌상단에 제품명과 혜택 문구를 큰 네이비 텍스트로 배치하고, 우측 하단에 파란 튜브 제품을 배치했으며, 크림 질감 배경 위에 'NEW' 사선 스티커를 얹어 제품과 질감을 연결했다.",
+   "tone": [
+    "청량·깔끔",
+    "고급스러운 신뢰감",
+    "부드러운 크림감"
+   ],
+   "target": "그린티 등 자연 유래 성분과 탄력 케어에 관심 있으면서, 무료 체험과 신제품 혜택을 찾는 20~40대 여성 소비자",
+   "why_it_hooks": "'0원'이라는 무료 체험 문구가 크고 굵은 글씨로 가장 먼저 읽히며 클릭 동기를 만든다. 크림 텍스처 배경과 네이비 튜브 제품이 대비를 이루어 신제품임을 시각적으로 강조한다.",
+   "palette": [
+    {
+     "hex": "#F5EEDC",
+     "pct": 25
+    },
+    {
+     "hex": "#E4D9C0",
+     "pct": 24
+    },
+    {
+     "hex": "#FAF6EA",
+     "pct": 20
+    },
+    {
+     "hex": "#60617D",
+     "pct": 18
+    },
+    {
+     "hex": "#F8F3E4",
+     "pct": 13
+    }
+   ]
+  },
   "alt": "",
   "link_url": "https://www.innisfree.com/kr/ko/ca/event/106916",
   "slot": "팝업",
@@ -6360,7 +10055,53 @@
   "collected_at": "2026-12-14",
   "hash": "649491432624a618",
   "image": "images/7eeba7588ea4.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "힌스",
+   "product": "힌스 메이크업 제품군 (틴트/립, 아이섀도 팔레트, 쿠션, 블러셔, 스틱 제품)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "제품",
+   "layout": "좌측은 여백과 눈꽃·반짝이 패턴으로 비워두고, 우측에 여러 제품(스틱, 아이섀도 팔레트, 블러셔, 틴트, 쿠션)을 겹쳐 배치함",
+   "tone": [
+    "윈터 시즌감",
+    "로맨틱",
+    "몽환적 파스텔"
+   ],
+   "target": "겨울 시즌 메이크업 트렌드에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "딸기우유빛 와인 톤 배경에 눈꽃 패턴이 더해져 겨울 분위기를 즉시 전달하며, 같은 톤의 제품들이 모여 있어 시선이 자연스럽게 제품 구성으로 향합니다. 다만 홍보 문구가 없는 제품 연출 컷이라 판촉 광고보다는 시즌 메이크업 컬렉션 배너에 가깝습니다.",
+   "palette": [
+    {
+     "hex": "#A44D5F",
+     "pct": 29
+    },
+    {
+     "hex": "#CE9EA2",
+     "pct": 23
+    },
+    {
+     "hex": "#AD646F",
+     "pct": 21
+    },
+    {
+     "hex": "#A44A5D",
+     "pct": 17
+    },
+    {
+     "hex": "#9C4A5B",
+     "pct": 10
+    }
+   ]
+  },
   "alt": "",
   "link_url": "https://www.hince.co.kr/article/event/2/59815/categoryno/1/",
   "slot": "중간 배너",
