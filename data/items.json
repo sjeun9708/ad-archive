@@ -1,5 +1,747 @@
 [
  {
+  "id": "75a8a076f21d",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/display/popup/2026/12/bdfcc1b8-02b5-41f8-aef0-b60cb1fb4221.png",
+  "collected_at": "2026-12-20",
+  "hash": "314d96b63145cfb0",
+  "image": "images/75a8a076f21d.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "블랙티 에센스, 캐릭터 화이트 크림 등 이니스프리 제품군 (블랙티 트리트먼트 에센스, 콜리플라워 하이드레이팅 크림, 그린티 데일리 수딩 마스크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "매일 달라지는 50% 특가전",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "어두운 밤하늘 배경 위 중앙에 '50% 특가전' 숫자를 최대 크기로 배치하고, 하단에 제품 3종과 선물상자를 기차 모양 일러스트 위에 일렬로 나열",
+   "tone": [
+    "동화적·유쾌함",
+    "축제·설렘",
+    "산뜻한 파스텔"
+   ],
+   "target": "매일 바뀌는 할인 혜택을 기다리며 스킨케어 제품을 합리적으로 구매하려는 20~30대 여성 소비자",
+   "why_it_hooks": "짙은 남색 배경에 큰 '50%' 숫자가 가장 먼저 눈에 들어오고, '매일 달라지는'이라는 문구가 재방문 동기를 줍니다. 기차 위에 제품을 실은 일러스트는 귀여운 연출로 제품 노출과 호기심을 함께 끌어냅니다.",
+   "palette": [
+    {
+     "hex": "#182339",
+     "pct": 69
+    },
+    {
+     "hex": "#908274",
+     "pct": 20
+    },
+    {
+     "hex": "#172339",
+     "pct": 6
+    },
+    {
+     "hex": "#34233B",
+     "pct": 3
+    },
+    {
+     "hex": "#1C1E33",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.innisfree.com/kr/ko/ca/event/106912",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "af9457d85e82",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=3147&cate_no=471&display_group=1",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=3147&cate_no=471&display_group=1",
+  "collected_at": "2026-12-20",
+  "hash": "65d41d17131705cd",
+  "image": "images/af9457d85e82.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 하이 포커스 샷 플러스 (스킨 부스팅 & 초음파 탄력 윤곽 케어 디바이스)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "사은품",
+     "할인율 강조",
+     "랭킹·수상"
+    ]
+   },
+   "copy": {
+    "main": "메디큐브 2026 연말결산 최대 67% 마지막 세일",
+    "sub": "한정판 한교동 에디션 구매 시 헤어핀 2p 증정 / 연말결산 PDRN 1등템 20% 특가 / 2026 메디큐브 결산 올인원기기 1위",
+    "cta": "VIEW / 구매하기 / 혜택 보기"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "상단 연말결산 배너(기기·제품 라인업 + 최대 67% 텍스트) 후 한정판 에디션 구매 카드, 이어서 디바이스 세트를 가격·최대 혜택가 표와 함께 세로 나열하는 구조. 할인 숫자와 금액을 크게 배치하고 사은품 이미지를 카드 우측에 붙임.",
+   "tone": [
+    "연말 한정 세일감",
+    "프리미엄 클리닉",
+    "귀여운 콜라보 감성"
+   ],
+   "target": "연말 할인과 사은품을 노리는 20~30대 여성 스킨케어·뷰티 디바이스 구매자",
+   "why_it_hooks": "어두운 연말 배경과 '최대 67%', '마지막 세일' 같은 기간 한정 문구가 즉시 긴박감을 줍니다. 한교동 콜라보의 파스텔 캐릭터 제품과 금·레드 톤의 고급 연출이 대비되며 시선을 붙잡습니다.",
+   "pdp": "{\"first_screen_hook\": \"12.7~12.28 기간 한정과 '최대 67% 마지막 세일' 문구를 전면에 두고 제품 라인업을 함께 보여줘 즉시 할인 혜택을 인지시킵니다.\", \"sections\": [{\"name\": \"연말결산 메인 배너\", \"role\": \"공감 후킹\", \"copy\": \"메디큐브 2026 연말결산 / 최대 67% 마지막 세일\", \"share\": 5}, {\"name\": \"한교동 에디션 헤더\", \"role\": \"해결책 제시\", \"copy\": \"한정판 한교동 에디션 구매 시 헤어핀 2p 증정\", \"share\": 8}, {\"name\": \"PDRN 겔패드 한교동 에디션 상품 카드\", \"role\": \"구매 결정\", \"copy\": \"PDRN 콜라겐 겔 패드 / 증정 한교동 헤어핀 2개 / 회원특가 17,500원\", \"share\": 8}, {\"name\": \"한교동 PVC 파우치 추가 증정 배너\", \"role\": \"행동 유도\", \"copy\": \"한교동 에디션으로 3만원 이상 구매 시 한교동 PVC 파우치 증정\", \"share\": 4}, {\"name\": \"한교동 컬렉션 연출컷\", \"role\": \"사회적 증거\", \"copy\": \"(제품 연출 이미지, 글자 없음)\", \"share\": 6}, {\"name\": \"연말결산 1+1 배너\", \"role\": \"행동 유도\", \"copy\": \"매일 밤 단 12시간 야시장 1+1 더보기\", \"share\": 5}, {\"name\": \"사은품 유통기한 안내\", \"role\": \"근거\", \"copy\": \"사은품 딥 비타C 앰플 2.0 유통기한 2026.11.14, 품질 이상 없음\", \"share\": 4}, {\"name\": \"용기 리뉴얼 안내 및 PDRN 수분크림 라인업\", \"role\": \"근거\", \"copy\": \"제품 용기 리뉴얼 안내 / PDRN 수분크림 50ml 회원가 18,500원, 100ml 19,900원\", \"share\": 8}, {\"name\": \"공식몰 단독 제로모공패드 특가\", \"role\": \"구매 결정\", \"copy\": \"제로모공패드 추가 할인 & 증정 / 1개 구매 시 70매 구성특가 17,500원 / 제로모공쿨링마스크 3매 증정\", \"share\": 10}, {\"name\": \"레드 이레이징 크림 및 연말 PDRN 캡슐크림 특가\", \"role\": \"구매 결정\", \"copy\": \"레드 이레이징 크림 100ml 쿠폰가 18,400원 (20%) / 연말결산 PDRN 1등템 캡슐크림 20% 특가 19,100원 / 2026 PDRN 라인 매출 1위\", \"share\": 10}, {\"name\": \"연말결산 안티에이징·헤어·바디 1등템 특가\", \"role\": \"사회적 증거\", \"copy\": \"EGF NAD 앰플 20% 특가 / 소이시딜 탈모샴푸 20% 특가 19,200원 / 레드 바디워시 20% 특가 16,000원 (카테고리 매출 1위)\", \"share\": 8}, {\"name\": \"디바이스 에디션 세트 구성 및 최대 혜택가\", \"role\": \"구매 결정\", \"copy\": \"부스터 글로우 헬로키티 에디션 249,000원 최대 혜택가 241,000원 / VVIP 클리닉 6종 최대 혜택가 187,300원 / 장원영 PICK 시그니처 3종 최대 혜택가 763,000원\", \"share\": 12}, {\"name\": \"부스터 브이롤러·부스터 글로우·부스터프로X2 단독 특가\", \"role\": \"구매 결정\", \"copy\": \"부스터 브이롤러 최대 혜택가 146,500원 / 2026 결산 물광기기 1위 부스터 글로우 / 2026 결산 올인원기기 1위 부스터프로X2 최대 혜택가 322,200원\", \"share\": 10}, {\"name\": \"전 제품 라인업 및 카테고리 그리드\", \"role\": \"행동 유도\", \"copy\": \"제로모공패드 2.0 / PDRN 겔토너패드 / 딥 비타C 토너패드 / 터메릭 비타 토너패드 / 레드 석시닉 토너패드 / 엑소좀 시카 토너패드 / PDRN·딥비타C·히알루로닉 캡슐크림\", \"share\": 8}, {\"name\": \"사용 주의 안내\", \"role\": \"근거\", \"copy\": \"분사가 원활하지 않을 경우 토출구를 따뜻한 물로 30초간 세척해 주세요\", \"share\": 3}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#59A6EC",
+     "pct": 34
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 21
+    },
+    {
+     "hex": "#5E3743",
+     "pct": 20
+    },
+    {
+     "hex": "#9BC3EA",
+     "pct": 13
+    },
+    {
+     "hex": "#FCEFF2",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "[메디큐브 하이 포커스 샷 플러스] 스킨 부스팅 & 초음파 탄력 윤곽 케어 디바이스",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=3147&cate_no=471&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "eee266cf5c09",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=164",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=164",
+  "collected_at": "2026-12-20",
+  "hash": "ed270788763b03f4",
+  "image": "images/eee266cf5c09.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "듀얼배리어 크리미 토너 150ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "사은품",
+     "임상·인증",
+     "한정·마감",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "연말 빅세일 | 1+1",
+    "sub": "구매금액 사은품 · 4만원 이상 구매 시 · 12.14 - 12.21",
+    "cta": "전체상품주문 / 선택상품주문"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 두 개의 제품병을 나란히 배치하고 하단에 텍스처 클로즈업을 이어 붙였으며, 중반부에는 사은품 구매 화면과 임상 결과지를 카드처럼 나열해 정보와 혜택을 단계적으로 노출하는 세로 스크롤 구조입니다.",
+   "tone": [
+    "미니멀",
+    "클린",
+    "차분한 신뢰감"
+   ],
+   "target": "민감성·건조한 피부 고민이 있으며 성분과 임상 근거를 따지면서 연말 혜택으로 구매를 고려하는 20~40대 여성",
+   "why_it_hooks": "상단 '연말 빅세일 | 1+1'이라는 가격 혜택을 가장 먼저 제시하고, 흰색과 회색 위주의 절제된 화면에 제품병을 크게 배치해 시선이 자연스럽게 제품으로 향하게 합니다. 민감성 피부를 위한 저자극 임상이라는 근거가 바로 뒤따라 신뢰를 보강합니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 위 두 개의 제품병과 '연말 빅세일 | 1+1' 문구가 함께 노출되어 가격 혜택과 제품 이미지가 동시에 시선을 잡습니다.",
+    "sections": [
+     {
+      "name": "제품 히어로",
+      "role": "첫인상·제품 노출",
+      "copy": "연말 빅세일 | 1+1 / 듀얼배리어 크리미 토너 150ml",
+      "share": 10
+     },
+     {
+      "name": "텍스처 클로즈업",
+      "role": "사용감 전달",
+      "copy": "(카피 없음) 토너를 손바닥에 떨어뜨리는 장면",
+      "share": 8
+     },
+     {
+      "name": "사은품 혜택",
+      "role": "구매 유도·혜택 강조",
+      "copy": "구매금액 사은품 / 4만원 이상 구매 시 / 12.14 - 12.21 / 셀리맥스 쇼핑백 + 올리브영·신세계상품권·다이소 5천원 기프트카드",
+      "share": 8
+     },
+     {
+      "name": "구매 방법 안내",
+      "role": "구매 절차 안내",
+      "copy": "1. 로그인/회원가입 후 총 상품금액 4만원 이상이 되도록 장바구니에 담기 2. 하단 '상품주문' 클릭 후 사은품 1개 선택",
+      "share": 8
+     },
+     {
+      "name": "제품 디테일",
+      "role": "제품 재확인",
+      "copy": "(카피 없음) 제품병 단독 컷",
+      "share": 4
+     },
+     {
+      "name": "민감 피부 고민 공감",
+      "role": "공감 후킹",
+      "copy": "(일러스트) 얼굴 볼 부위 빗금 표시와 번쩍이는 자극 아이콘",
+      "share": 5
+     },
+     {
+      "name": "성분 설명",
+      "role": "성분·기술 근거",
+      "copy": "세라마이드·아쿠아타이드 특허 증서 및 인증서 나열",
+      "share": 10
+     },
+     {
+      "name": "제형 연출",
+      "role": "제형 신뢰 강화",
+      "copy": "(카피 없음) 페트리디시에 토너를 붓는 장면",
+      "share": 5
+     },
+     {
+      "name": "임상 결과",
+      "role": "근거 제시",
+      "copy": "선별된 민감성 피부 인체 피부 일차자극 시험 결과, 셀리맥스 듀얼 배리어 크리미 토너는 저(무)자극성으로 판정",
+      "share": 12
+     },
+     {
+      "name": "라이프스타일 연출",
+      "role": "사용 장면 연상",
+      "copy": "(카피 없음) 토너 사용 장면과 빛이 드는 공간",
+      "share": 8
+     },
+     {
+      "name": "무드 보드",
+      "role": "브랜드 세계관",
+      "copy": "sensitive / dry skin / dual barrier 키워드 콜라주",
+      "share": 7
+     },
+     {
+      "name": "사용자 후기 혜택",
+      "role": "사회적 증거·리뷰 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 500원 / 포토후기 1,000원 / 포토후기(200자 이상) 2,000원",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F9FAFC",
+     "pct": 41
+    },
+    {
+     "hex": "#D3CED1",
+     "pct": 33
+    },
+    {
+     "hex": "#BF9F95",
+     "pct": 19
+    },
+    {
+     "hex": "#EAEAED",
+     "pct": 5
+    },
+    {
+     "hex": "#FCFDFD",
+     "pct": 2
+    }
+   ]
+  },
+  "page_title": "[연말빅세일|1+1] 듀얼배리어 크리미 토너 150ml",
+  "height_px": 15622,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=164",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "70902062a381",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=160",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=160",
+  "collected_at": "2026-12-20",
+  "hash": "e117137131f473d1",
+  "image": "images/70902062a381.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "오일 컨트롤 모이스처라이징 크림 (지성·복합성 수분 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상 시험 기반 피지·모공·유수분 개선 수치(28.3% 개선)",
+    "secondary": [
+     "연말 빅세일 1+1",
+     "4만원 이상 구매 시 사은품(기프트티켓 3종)",
+     "진정효과까지 탁월한 촉촉함"
+    ]
+   },
+   "copy": {
+    "main": "피부 겉과 속 모두 촉촉하게 속보습 밀착잠금",
+    "sub": "과잉 피지로 넓어진 모공에 피지X모공 타이트닝 / 유수분 균형을 되찾아 완성된 매끈보들 피부결",
+    "cta": "상품주문 / 사은품 선택 안내"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 튜브 제품 2개를 나란히 배치하고, 이후 핑크 톤 사용 연출컷과 현미경 비포애프터 이미지를 교차 배치해 과학적 근거를 시각적으로 강조한 긴 세로형 구성",
+   "tone": [
+    "clean",
+    "임상적 신뢰감",
+    "핑크 프레시"
+   ],
+   "target": "지성·복합성 피부로 피지와 모공, 번들거림에 고민이 많아 가벼우면서도 충분히 보습되는 크림을 찾는 20~30대 여성",
+   "why_it_hooks": "흰색 튜브와 핑크 캡의 깨끗한 제품 이미지에 더해, 현미경 비포애프터와 28.3% 같은 구체적 수치가 '실제로 효과가 있다'는 신뢰를 빠르게 줍니다. 연말 1+1과 사은품 안내가 구매 이유를 함께 제시합니다.",
+   "pdp": {
+    "first_screen_hook": "상단 중앙에 제품 2개(1+1)를 나란히 배치하고 '연말빅세일|1+1' 표기로 즉시 구매 혜택을 전달합니다.",
+    "sections": [
+     {
+      "name": "첫 화면 제품 소개",
+      "role": "공감 후킹",
+      "copy": "OIL CONTROL MOISTURIZING CREAM / FOR COMBINATION/OILY SKIN / Anti Sebum P, Panthenol, Zinc PCA",
+      "share": 8
+     },
+     {
+      "name": "제형 연출컷",
+      "role": "제품 매력 전달",
+      "copy": "celimax 로고 튜브에서 짜지는 크림 텍스처 연출",
+      "share": 5
+     },
+     {
+      "name": "사은품 & 주문 안내",
+      "role": "구매 결정",
+      "copy": "4만원 이상 구매 시 올리브영·신세계상품권·다이소 5천원권 중 1개 선택",
+      "share": 8
+     },
+     {
+      "name": "제품 컷 모음",
+      "role": "제품 확인",
+      "copy": "튜브 및 캡슐 에센스 제품 이미지",
+      "share": 5
+     },
+     {
+      "name": "지성 피부 고민 공감",
+      "role": "공감 후킹",
+      "copy": "건조한 속당김, 번들거리는 유분, 넓어진 모공, 무너진 유수분 균형",
+      "share": 6
+     },
+     {
+      "name": "현미경 비포애프터",
+      "role": "근거 제시",
+      "copy": "시험 제품 사용 전/2주 사용 후 비교 이미지",
+      "share": 14
+     },
+     {
+      "name": "3대 핵심 효능",
+      "role": "해결책 제시",
+      "copy": "속보습 밀착잠금 / 피지X모공 타이트닝 / 매끈보들 피부결",
+      "share": 6
+     },
+     {
+      "name": "임상 시험 결과",
+      "role": "근거",
+      "copy": "피부 유수분 밸런스 개선 테스트(의뢰기관: (주)휴먼 임상시험센터), 2주 사용 후 28.3% 개선",
+      "share": 12
+     },
+     {
+      "name": "성분 & 진정 효과 강조",
+      "role": "성분 설명",
+      "copy": "+ 진정효과까지 탁월한 촉촉함",
+      "share": 6
+     },
+     {
+      "name": "캡슐 에센스 vs 에센스+크림 비교",
+      "role": "근거",
+      "copy": "에센스만 사용 9.04%* / 에센스+크림 사용 8.41%* 등 그래프 비교 (23.21%**, 19.28%**)",
+      "share": 8
+     },
+     {
+      "name": "라이프스타일 무드컷",
+      "role": "브랜드 무드",
+      "copy": "oil control, cream, moisturizing 무드 보드 연출",
+      "share": 6
+     },
+     {
+      "name": "리뷰 혜택 안내",
+      "role": "사회적 증거",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트 후기 500원, 포토후기 1,000원/2,000원",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F9FAFC",
+     "pct": 38
+    },
+    {
+     "hex": "#E8DCDF",
+     "pct": 29
+    },
+    {
+     "hex": "#E4C1C4",
+     "pct": 19
+    },
+    {
+     "hex": "#F4F3F4",
+     "pct": 12
+    },
+    {
+     "hex": "#FCFCFD",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "[연말빅세일|1+1] 오일 컨트롤 수분 크림 80ml",
+  "height_px": 21599,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=160",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3a438be7b50b",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202609/29a25579a37b33deecedb1ee33458295.jpg",
+  "collected_at": "2026-12-20",
+  "hash": "1e3e3c7c58f9f940",
+  "image": "images/3a438be7b50b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "캐비어 펩타이드 / 콜라겐 펩타이드 아이 패치",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "최저가 보장",
+     "한정 수량"
+    ]
+   },
+   "copy": {
+    "main": "9/23(수) 단, 하루! 오늘의 특가",
+    "sub": "최저가 보장 / 한정 수량",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "두 제품 패키지를 화면 중앙·상단에 배치하고, 하단에 날짜와 '오늘의 특가' 문구를 큰 글씨로 배치했으며, 우측 상단에 '최저가 보장'과 '한정 수량' 원형 뱃지를 세로로 나란히 둔 구조.",
+   "tone": [
+    "청량",
+    "프레시",
+    "한정 세일"
+   ],
+   "target": "당일 특가와 최저가에 반응하는, 아이 패치를 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "'단, 하루'와 '한정 수량'이라는 시간·수량 압박이 즉각적인 구매 행동을 유도합니다. 파스텔 핑크·퍼플 배경과 물방울 연출이 화장품 제품의 촉촉한 이미지를 함께 전달해 시선을 끕니다.",
+   "palette": [
+    {
+     "hex": "#FAF1F5",
+     "pct": 27
+    },
+    {
+     "hex": "#E18395",
+     "pct": 23
+    },
+    {
+     "hex": "#FBF6F9",
+     "pct": 21
+    },
+    {
+     "hex": "#E9C8D8",
+     "pct": 20
+    },
+    {
+     "hex": "#F9F7FA",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=725",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "433ad98d1bd1",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202612/bbe080ad3aca87f42a0224a103e00ebd.jpg",
+  "collected_at": "2026-12-20",
+  "hash": "113deecce4e4cc78",
+  "image": "images/433ad98d1bd1.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "하이드로 세라놀 리얼 딥 마스크 / 리쥬버네이팅 캐비어 콤플렉스 리얼 딥 마스크 (시트마스크 2종)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신규회원 전용",
+    "secondary": [
+     "성분·효능",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "신규회원 전용",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "두 개의 시트마스크 패키지를 대각선으로 배치해 투명한 물방울 형태의 오브 위에 올려두고, 좌상단에 주황색 원형 배지 '신규회원 전용'을 배치함",
+   "tone": [
+    "청량",
+    "투명감",
+    "프리미엄"
+   ],
+   "target": "신규 가입을 고민 중인 20~30대 여성 중 수분·탄력 케어용 시트마스크에 관심 있는 소비자",
+   "why_it_hooks": "좌상단의 주황색 원형 배지가 파스텔 블루·퍼플 배경과 대비되어 가장 먼저 눈에 들어오고, '신규회원 전용'이라는 혜택 문구가 즉시 구매 동기를 자극합니다. 투명한 물방울 오브 위 제품 연출이 수분감을 시각적으로 전달합니다.",
+   "palette": [
+    {
+     "hex": "#8B8DC1",
+     "pct": 26
+    },
+    {
+     "hex": "#B8B1DE",
+     "pct": 24
+    },
+    {
+     "hex": "#D4DBF1",
+     "pct": 22
+    },
+    {
+     "hex": "#E6EAF5",
+     "pct": 18
+    },
+    {
+     "hex": "#F0F3F8",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=821",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "10d4d5c54ef8"
+ },
+ {
+  "id": "7d2932ee2c07",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202512/4280171ce844e103a4452caa191f57be.png",
+  "collected_at": "2026-12-20",
+  "hash": "0698969696969696",
+  "image": "images/7d2932ee2c07.jpg",
+  "analysis": null,
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=353",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "bb43a4d75e82",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=279",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=279",
+  "collected_at": "2026-12-20",
+  "hash": "81e89e8bac4c31f8",
+  "image": "images/bb43a4d75e82.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 리얼 딥 마스크 (원조 겔 마스크) 시트마스크 라인",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "수상·랭킹",
+    "secondary": [
+     "리뷰·랭킹",
+     "성분·효능",
+     "한정·마감",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "올리브영 1등*! 원조 겔 마스크",
+    "sub": "공식몰 판매 1위 · Best Seller NO.1 amazon · 브랜드 기준 쇼피 1위 · 2024 상반기 hwahae awards 효능/효과 1위 · 2024·2025 OLIVE YOUNG AWARDS WINNER · 누적 판매 3억장 돌파",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 헤드라인과 수상 배지를 나열하고, 중앙에 분홍 투명 '1' 오브제를 크게 배치해 그 앞에 시트마스크 패키지들을 부채꼴로 깔아 1위 메시지를 강조함. 하단에 누적 판매 숫자를 최대 크기로 배치.",
+   "tone": [
+    "클린·미니멀",
+    "프레시·컬러풀",
+    "신뢰·권위"
+   ],
+   "target": "검증된 제품을 찾는 20~30대 여성 스킨케어 소비자, 올리브영 등 온라인 리뷰·랭킹을 참고해 구매하는 층",
+   "why_it_hooks": "'올리브영 1등', 'NO.1', '누적 3억장'처럼 숫자와 순위가 한눈에 들어오고, 파스텔 컬러의 시트마스크 패키지가 연속으로 노출되어 시각적으로 선명하게 기억된다.",
+   "pdp": {
+    "first_screen_hook": "상단 제품 사진 아래 '올리브영 1등*! 원조 겔 마스크' 헤드라인과 공식몰·아마존·올리브영 등 수상 배지를 나열해 첫 화면에서 신뢰와 순위를 먼저 제시한다.",
+    "sections": [
+     {
+      "name": "브랜드 무드 오프닝",
+      "role": "공감 후킹",
+      "copy": "(글자 없음) 흰색 배경의 시트 오브제 이미지",
+      "share": 5
+     },
+     {
+      "name": "제품 라인업 소개",
+      "role": "해결책 제시",
+      "copy": "Biodance 리얼 딥 마스크 박스 4종 (Hydro-Ceramide, Radiant Vita Niacinamide, Refreshing Sea Kelp 등)",
+      "share": 12
+     },
+     {
+      "name": "제품 시트 컷",
+      "role": "제품 이해",
+      "copy": "REFRESHING SEA KELP / BIO-COLLAGEN / HYDRO-CERAMIDE 등 시트 패키지 4종 펼친 컷",
+      "share": 10
+     },
+     {
+      "name": "제형 디테일",
+      "role": "근거",
+      "copy": "(글자 없음) 투명 시트 질감 클로즈업",
+      "share": 6
+     },
+     {
+      "name": "제품 세트 확장",
+      "role": "구매 결정",
+      "copy": "(글자 없음) 토너·세럼 등 제품 라인 컷",
+      "share": 6
+     },
+     {
+      "name": "한정 프로모션",
+      "role": "행동 유도",
+      "copy": "주말 한정",
+      "share": 6
+     },
+     {
+      "name": "신제품·구성 소개",
+      "role": "구매 결정",
+      "copy": "(글자 없음) 시트 패키지 오브제 컷",
+      "share": 8
+     },
+     {
+      "name": "배송 안내",
+      "role": "구매 결정",
+      "copy": "(글자 없음) 배송 트럭 일러스트",
+      "share": 5
+     },
+     {
+      "name": "수상·랭킹 메인 헤드라인",
+      "role": "사회적 증거",
+      "copy": "올리브영 1등*! 원조 겔 마스크 / 공식몰 판매 1위 / Best Seller NO.1 amazon / 브랜드 기준 쇼피 1위 / hwahae awards 효능/효과 1위 / 2024·2025 OLIVE YOUNG AWARDS WINNER / 1위 OLIVE YOUNG 전체 랭킹",
+      "share": 22
+     },
+     {
+      "name": "누적 판매 실적",
+      "role": "사회적 증거",
+      "copy": "100,000,000 누적 판매 3억장** 돌파",
+      "share": 10
+     },
+     {
+      "name": "판매 실적 산정 기준 고지",
+      "role": "근거",
+      "copy": "*2023.08~올리브영 판매 랭킹 1위 누적 20회 이상 / **2021.04~2026.07 바이오던스 리얼 딥 마스크 5종 생산 실적 기준",
+      "share": 3
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#E7E7E6",
+     "pct": 28
+    },
+    {
+     "hex": "#A3A4A3",
+     "pct": 26
+    },
+    {
+     "hex": "#ECECED",
+     "pct": 21
+    },
+    {
+     "hex": "#D4D9CE",
+     "pct": 12
+    },
+    {
+     "hex": "#F0F2F3",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 6586,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=279",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "c6ba41b69eb4",
   "brand": "이니스프리",
   "channel": "공식몰",
@@ -98692,7 +99434,53 @@
   "collected_at": "2026-11-17",
   "hash": "e0ba8a92929add23",
   "image": "images/58a1ee5d2f67.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "닥터지",
+   "product": "<UNKNOWN>",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "<UNKNOWN>",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "텍스트",
+   "layout": "검은 배경 중앙에 흰색 'Dr.G' 로고만 배치되고 하단에 흰색 가로 바가 있는 단순 로고 이미지",
+   "tone": [
+    "미니멀",
+    "모던",
+    "클린"
+   ],
+   "target": "닥터지 브랜드를 인지하고 공식몰을 방문하는 소비자",
+   "why_it_hooks": "홍보 문구나 제품 정보 없이 브랜드 로고만 있어 광고 훅으로 기능하지 않습니다. 시선을 끄는 요소는 대비가 강한 흰색 로고뿐입니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 69
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 24
+    },
+    {
+     "hex": "#AEAEAE",
+     "pct": 4
+    },
+    {
+     "hex": "#323232",
+     "pct": 2
+    },
+    {
+     "hex": "#ECECEC",
+     "pct": 1
+    }
+   ]
+  },
   "alt": "Brand logo (Back to home page)",
   "link_url": "https://www.dr-g.com/en",
   "slot": "중간 배너",
