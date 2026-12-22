@@ -1,5 +1,3163 @@
 [
  {
+  "id": "d6fef40962f3",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1797kZ843663461.webp",
+  "collected_at": "2026-12-22",
+  "hash": "ebea666d49188252",
+  "image": "images/d6fef40962f3.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토니모리",
+   "product": "비타민C 퍼밍 앰플 (2X 비타민 C 퍼밍 앰플) 외 클리어런스 제품군",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "UP TO 74% OFF",
+    "sub": "2026 GOOD BYE! / GOOD BUY / CLEARANCE",
+    "cta": "CLEARANCE"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "우표 모양 카드 여러 장을 사선으로 배치하고, 중앙 카드에 비타민C 앰플을 두어 'UP TO 74% OFF' 할인 문구를 제품 바로 위에 크게 배치",
+   "tone": [
+    "세일·클리어런스",
+    "연말 정리",
+    "레트로 우표 감성"
+   ],
+   "target": "연말 정리 시즌에 할인 제품을 찾는 가성비 중시 스킨케어 소비자",
+   "why_it_hooks": "짙은 레드 배경과 크림색 우표 카드의 강한 색 대비 속에서 'UP TO 74% OFF'라는 큰 숫자가 가장 먼저 눈에 들어옵니다. 여러 제품 카드를 반복 배치해 클리어런스 세일 규모가 큰 것처럼 보이게 합니다.",
+   "palette": [
+    {
+     "hex": "#782221",
+     "pct": 29
+    },
+    {
+     "hex": "#5A0C04",
+     "pct": 25
+    },
+    {
+     "hex": "#AE7661",
+     "pct": 16
+    },
+    {
+     "hex": "#E5C9AD",
+     "pct": 15
+    },
+    {
+     "hex": "#F8E7BC",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "연말 결산 \n클리어런스 BIG SALE🎉",
+  "link_url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26121715150906991&slide=1-7",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "44537d7b3d11",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1797Ch836180210.webp",
+  "collected_at": "2026-12-22",
+  "hash": "a48e8e1e4fce9632",
+  "image": "images/44537d7b3d11.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "토니모리 세라마이드 모찌 토너, 프리미엄 RX 제비집 아이 크림, 블랙 흑진주 인텐스 리페어 세럼(추정), 바이오 EX 셀 펩타이드 아이 세럼 라인업",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 라인업 비주얼",
+    "secondary": [
+     "리본 장식을 활용한 선물 세트 느낌",
+     "성분 표기(세라마이드 5,000ppm, 무자극 표기)"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "여러 제품을 파란 배경 위에 떠 있는 듯 사선으로 배치하고, 중앙 토너를 가장 크게 두어 붉은 리본이 제품들을 감싸는 구조",
+   "tone": [
+    "청량함",
+    "선물 같은 프리미엄감",
+    "깔끔한 제품 중심"
+   ],
+   "target": "건조하고 민감한 피부 고민이 있어 세라마이드·펩타이드 등 기능성 스킨케어를 찾는 20~40대 여성",
+   "why_it_hooks": "파란 그라데이션 배경과 붉은 리본이 대비를 이루어 시선을 끌고, 떠 있는 듯한 사선 구도로 여러 제품을 한눈에 보여줍니다. 제품 라벨의 \"Contains Ceramide 5,000ppm\"과 \"ZERO\" 무첨가 표기가 신뢰감을 더합니다.",
+   "palette": [
+    {
+     "hex": "#81A7B9",
+     "pct": 33
+    },
+    {
+     "hex": "#8AC0DA",
+     "pct": 29
+    },
+    {
+     "hex": "#65626F",
+     "pct": 16
+    },
+    {
+     "hex": "#D7E0E3",
+     "pct": 12
+    },
+    {
+     "hex": "#A2C4D4",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "미리 준비하는 새해!\n보습&수분케어 💛",
+  "link_url": "https://tonymoly.com/plan/shop_plan_exhb_view.do?planexhb=PEM26122114013007008&slide=2-7",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f479cdb245b6",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1761YpI899778235.webp",
+  "collected_at": "2026-12-22",
+  "hash": "160016170f8e8e00",
+  "image": "images/f479cdb245b6.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "토니모리 디지털 오디오 스튜디오 쿠션 (디즈니 에디션)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품을 정중앙에 배치하고 CD 케이스 형태의 투명 핑크 케이스를 전면에 두었으며, 주변에는 별도 텍스트 카피 없이 제품 자체만 노출",
+   "tone": [
+    "키치",
+    "팝",
+    "발랄함"
+   ],
+   "target": "디즈니 캐릭터 굿즈와 레트로 감성 소품을 좋아하는 10~20대 여성 소비자",
+   "why_it_hooks": "선명한 핑크 투명 케이스와 CD 형태의 독특한 패키지가 화장품 사진 중에서도 시각적으로 튀며, 디즈니 캐릭터 로고와 타이틀이 수집 욕구를 자극합니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 70
+    },
+    {
+     "hex": "#DD738F",
+     "pct": 17
+    },
+    {
+     "hex": "#821F35",
+     "pct": 9
+    },
+    {
+     "hex": "#4A0008",
+     "pct": 3
+    },
+    {
+     "hex": "#000001",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "[주토피아] 스킨톤 픽싱 커버 쿠션 이미지",
+  "link_url": "https://tonymoly.com/products/zootopia-skin-tone-fixing-cushion-00.do?i_sProductcd=TM20251031000152333",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "7a92a19475df",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/black-tea-intense-revive-oil-thumb-00-13.webp",
+  "collected_at": "2026-12-22",
+  "hash": "00080c4d9e8e0e00",
+  "image": "images/7a92a19475df.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "블랙티 인텐스 리바이브 오일 (BLACK TEA INTENSE REVIVE OIL, 50ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "BLACK TEA INTENSE REVIVE OIL",
+    "sub": "블랙티 인텐스 리바이브 오일 / With Fermented Black Tea Extract + PDRN / 50ml 1.69 fl. oz.",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "검은 배경 위 제품을 중앙에 단독 배치하고, 병 라벨의 제품명과 성분 문구를 작게 노출하는 구성",
+   "tone": [
+    "미니멀",
+    "고급스러움",
+    "다크 앰버"
+   ],
+   "target": "발효 성분과 리페어 효능에 관심 있는 건조하거나 칙칙한 피부의 20~30대 소비자",
+   "why_it_hooks": "검은 배경과 앰버색 유리병이 대비를 이루어 제품이 고급스럽게 돋보이며, 라벨의 'Fermented Black Tea Extract + PDRN' 문구가 성분 기반 효능을 짧게 전달합니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 79
+    },
+    {
+     "hex": "#6D5944",
+     "pct": 10
+    },
+    {
+     "hex": "#1A1614",
+     "pct": 7
+    },
+    {
+     "hex": "#020001",
+     "pct": 4
+    },
+    {
+     "hex": "#000002",
+     "pct": 1
+    }
+   ]
+  },
+  "alt": "블랙티 인텐스 리바이브 오일 이미지",
+  "link_url": "https://tonymoly.com/products/black-tea-intense-revive-oil.do?i_sProductcd=TM20250929000152241",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "21f7f34522d3",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1794MTA184876566.png",
+  "collected_at": "2026-12-22",
+  "hash": "000c4d4d4d4c0800",
+  "image": "images/21f7f34522d3.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "더 쵸쵸 그린티 워터리 아이크림 (THE CHOK CHOK GREEN TEA Watery Eye Cream)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "CONTAINS PURE 100% GREEN TEA FERMENT EXTRACT",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "검은 배경 위에 제품 튜브를 세로 중앙에 단독 배치하고, 녹색 튜브 라벨의 제품명과 성분 문구만 작게 노출했습니다.",
+   "tone": [
+    "청량함",
+    "자연주의",
+    "미니멀"
+   ],
+   "target": "녹차 성분 등 자연 유래 성분의 수분 케어를 선호하는 20~30대 여성 중 눈가 보습과 가벼운 제형을 찾는 소비자",
+   "why_it_hooks": "검은 배경과 선명한 녹색 튜브가 강한 대비를 이루어 제품이 즉시 눈에 들어옵니다. 라벨의 '100% 녹차 발효 추출물' 문구가 성분 신뢰감을 전달합니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 92
+    },
+    {
+     "hex": "#A6BE53",
+     "pct": 4
+    },
+    {
+     "hex": "#5A6F2D",
+     "pct": 2
+    },
+    {
+     "hex": "#000001",
+     "pct": 1
+    },
+    {
+     "hex": "#010000",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "더 촉촉 그린티 수분 아이크림 이미지",
+  "link_url": "https://tonymoly.com/products/the-chok-chok-green-tea-watery-eye-cream.do?i_sProductcd=TM20261109000153559",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "157f12cce14a",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/IMG1797832312960Ie.webp",
+  "collected_at": "2026-12-22",
+  "hash": "675b48e4b3767459",
+  "image": "images/157f12cce14a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토니모리",
+   "product": "세라마이드 모찌 토너, 100Da 콜라겐 파밍 하이드로겔 마스크",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "루틴 제안",
+    "secondary": [
+     "신제품",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "MOCHI ON, MAKEUP ON",
+    "sub": "Ceramide Mochi Toner / 100Da Collagen Firming Hydrogel Mask",
+    "cta": ""
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "좌측 세라마이드 모찌 토너 병과 우측 콜라겐 마스크 패키지를 유리 볼 안에 배치하고, 하단 좌측에 큰 영문 카피 'MOCHI ON, MAKEUP ON'을 배치했으며 우측 상단에 VOL.55 표기를 더했다.",
+   "tone": [
+    "귀여움",
+    "촉촉함",
+    "파스텔 핑크",
+    "가벼운 일상 무드"
+   ],
+   "target": "메이크업 전 수분·탄력 케어를 간편하게 하고 싶은 20~30대 여성 소비자",
+   "why_it_hooks": "파스텔 핑크 배경과 말랑한 모찌 질감의 하이드로겔 오브제가 시각적으로 귀엽고 촉촉해 보여 시선을 끈다. 'MOCHI ON, MAKEUP ON'이라는 짧은 카피가 토너·마스크를 메이크업 전 루틴으로 자연스럽게 연결한다.",
+   "palette": [
+    {
+     "hex": "#EACBC7",
+     "pct": 33
+    },
+    {
+     "hex": "#E4D7D2",
+     "pct": 20
+    },
+    {
+     "hex": "#BFA39B",
+     "pct": 18
+    },
+    {
+     "hex": "#EBE1DC",
+     "pct": 17
+    },
+    {
+     "hex": "#F6EDE9",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "undefined 상품 연출 이미지",
+  "link_url": "https://tonymoly.com/tiptalk/view.do?i_sTiptalkcd=TTM20261218000005330",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "0ff2e99fe050",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/display/banner/5f9f2a71-7f37-40d0-b44d-3c1c1ed39240.png",
+  "collected_at": "2026-12-22",
+  "hash": "b2636565656d49d9",
+  "image": "images/0ff2e99fe050.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "이니스프리 레티놀 시카 리페어 앰플 (디즈니/픽사 토이스토리 에디션)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "#레티놀 입문템",
+    "sub": "#모공·흔적 케어",
+    "cta": "빅세일"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "제품을 화면 중앙 우측에 크게 배치하고 박스 패키지를 뒤쪽 좌측에 겹쳐 세웠으며, 상단 좌측에 해시태그 칩 두 개를 가로로 나열하고 우측 상단에 빅세일 로고를 배치했다.",
+   "tone": [
+    "캐릭터 콜라보·유쾌함",
+    "청량한 스카이블루",
+    "입문자 친화적"
+   ],
+   "target": "레티놀이 처음이라 자극이 걱정되는 20~30대 여성으로, 모공과 흔적 고민이 있으면서 캐릭터 굿즈 감성에 끌리는 소비자.",
+   "why_it_hooks": "파란 배경 위에 토이스토리 버즈 라이트이어 캐릭터가 더해진 제품과 박스가 시선을 먼저 끌고, '레티놀 입문템'이라는 문구가 처음 써보는 소비자의 진입 장벽을 낮춰 클릭을 유도합니다.",
+   "palette": [
+    {
+     "hex": "#665E51",
+     "pct": 26
+    },
+    {
+     "hex": "#71A5B7",
+     "pct": 22
+    },
+    {
+     "hex": "#B3D9E6",
+     "pct": 21
+    },
+    {
+     "hex": "#8FD1EA",
+     "pct": 18
+    },
+    {
+     "hex": "#C2E7F7",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "레티놀 앰플 50%",
+  "link_url": "https://www.innisfree.com/kr/ko/dp/product/104722",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f7cb596319b4",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/display/popup/2026/12/5977e5dc-32e2-48d6-b1d2-aeaea8632ee5.png",
+  "collected_at": "2026-12-22",
+  "hash": "b271ebe161706969",
+  "image": "images/f7cb596319b4.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "그린티 PDRN 탄력크림",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "그린티 PDRN™ 탄력크림",
+    "sub": "단독 선런칭 / 12.23(수) 아침 8시 오픈런 라이브!",
+    "cta": "오픈런 라이브!"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 '단독 선런칭' 태그와 제품명을 배치하고, 중앙에 제품 용기와 크림 텍스처를 크게 배치했으며, 하단에 날짜·시간과 '오픈런 라이브!' 문구를 굵게 강조했다. 'NEW' 손글씨 스티커가 제품 옆에서 신제품임을 알린다.</layout>\n<parameter name=\"tone\">[\"신제품 기대감\", \"깔끔한 네이비·베이지 대비\", \"시즌 한정 긴박감\"]",
+   "target": "출시 소식에 민감하고 탄력 케어와 식물성 성분(그린티·PDRN)에 관심 있는 20~40대 스킨케어 소비자",
+   "why_it_hooks": "'NEW' 스티커와 '오픈런 라이브' 문구가 신제품 출시와 선착순 긴박감을 동시에 전달한다. 네이비 용기와 크림 텍스처의 선명한 대비가 베이지 배경 위에서 제품을 즉시 식별하게 만든다.",
+   "palette": [
+    {
+     "hex": "#F5EDDA",
+     "pct": 31
+    },
+    {
+     "hex": "#F3E7D0",
+     "pct": 25
+    },
+    {
+     "hex": "#EBDEC3",
+     "pct": 23
+    },
+    {
+     "hex": "#5D6583",
+     "pct": 19
+    },
+    {
+     "hex": "#F8F0DA",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.innisfree.com/kr/ko/ca/event/106916",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b376a9be99b2",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image//display/main/a9f4679d-ff94-4368-a95c-e0612482b2b5.webp",
+  "collected_at": "2026-12-22",
+  "hash": "132c1ccedacae295",
+  "image": "images/b376a9be99b2.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "그린티 씨드 히알루로닉 세럼 130mL 기획세트 (증정품: 그린티 씨드 히알루로닉 세럼 15mL 2개, 그린티 세라마이드 크림 15mL 2개)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "성분·효능",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "GIFT",
+    "sub": "GREEN TEA SEED HYALURONIC SERUM / HYDRATE + GLOW / GREEN TEA + HA™ / GREEN TEA CERAMIDE CREAM / NOURISH + STRENGTHEN / 7 Ceramide Colloidal Oatmeal",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "대형 세럼 병을 왼쪽에 세우고, 오른쪽 상단에 초록 'GIFT' 뱃지와 함께 미니어처 증정품 4개를 계단식으로 배치해 사은품 구성을 한눈에 보여줌",
+   "tone": [
+    "청량·깨끗함",
+    "내추럴 그린",
+    "미니멀 화이트"
+   ],
+   "target": "촉촉한 보습과 피부 장벽 케어를 원하는 20~40대 여성 중 세럼과 크림을 함께 써보려는 소비자",
+   "why_it_hooks": "민트빛 배경과 흰색 용기, 브랜드 초록색 포인트가 깔끔하게 어우러져 시선을 모읍니다. 초록 'GIFT' 뱃지가 증정품 구성을 바로 알려줘 구매 혜택을 빠르게 인지하게 합니다.",
+   "palette": [
+    {
+     "hex": "#D0EFE5",
+     "pct": 35
+    },
+    {
+     "hex": "#E7E8EB",
+     "pct": 24
+    },
+    {
+     "hex": "#E4E5EA",
+     "pct": 17
+    },
+    {
+     "hex": "#E3F2EC",
+     "pct": 15
+    },
+    {
+     "hex": "#88AE9C",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "그린티 세럼 대용량",
+  "link_url": "https://www.innisfree.com/kr/ko/dp/product/37580",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "05196fdf8b4b",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image//display/main/ee305d90-134b-47fb-a66e-723952127d70.webp",
+  "collected_at": "2026-12-22",
+  "hash": "936c6ce6eaeae215",
+  "image": "images/05196fdf8b4b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "그린티 씨드 히알루로닉 세럼 기획세트 (사은품: 그린티 씨드 히알루로닉 세럼 미니 2개, 그린티 세라마이드 크림 미니 2개)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "GIFT",
+    "sub": "GREEN TEA SEED HYALURONIC SERUM / GREEN TEA CERAMIDE CREAM (미니 사이즈 2개씩)",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "대형 세럼 병을 왼쪽에 세워 시선을 고정하고, 오른쪽 상단에 초록 'GIFT' 뱃지와 미니 제품 4개를 2단으로 배치해 구성품을 한눈에 보여준다.",
+   "tone": [
+    "청량함",
+    "내추럴",
+    "깔끔한 그린 톤"
+   ],
+   "target": "그린티·보습 제품에 관심 있는 20~30대 여성 중, 세럼과 크림을 함께 써보고 싶은 구매 고려층",
+   "why_it_hooks": "민트빛 배경과 그린 계열 제품이 깔끔하게 어우러져 시선이 먼저 머문다. 'GIFT' 뱃지와 미니 제품 4개가 함께 보여 추가 혜택을 즉시 인지하게 한다.",
+   "palette": [
+    {
+     "hex": "#D0EFE5",
+     "pct": 34
+    },
+    {
+     "hex": "#E5E7EA",
+     "pct": 29
+    },
+    {
+     "hex": "#DAF2E9",
+     "pct": 14
+    },
+    {
+     "hex": "#7BA98F",
+     "pct": 13
+    },
+    {
+     "hex": "#E9F1ED",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "수분 세럼 대용량",
+  "link_url": "https://www.innisfree.com/kr/ko/dp/product/104592",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5bd1330de0de",
+  "brand": "클리오, 페리페라",
+  "channel": "공식몰",
+  "source_name": "클럽클리오 국내 공식몰",
+  "page_url": "https://clubclio.co.kr/",
+  "image_src": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/958294906_18483619825184669_6800485910623617560_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=agrn7Ks23_oQ7kNvwGUCgtD&_nc_oc=Adr7_OaeS3SqP2P01NPdukDE9kLc4G0Ndt2EcMrjBFb5aWjV8_gvFxDHPVpPcpVOh04&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=WuNRaV78oc9373bJtdL7Rg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQUQ4K4AgJbyMKW8Oc0Z_DAAiEVi0zNdCrZENjcYcYcBdw&oe=6B2EC540",
+  "collected_at": "2026-12-22",
+  "hash": "992c32135b5ba5e3",
+  "image": "images/5bd1330de0de.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "클리오, 페리페라",
+   "product": "클리오 프로 아이 팔레트(브라운 계열), 페리페라 잉크 틴트(무드 핑크 계열), 페리페라 블러셔(로즈 브라운 계열), 타입넘버 슬로우다운 향 손소독제",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "Bambi Core",
+    "sub": "WINTER TREND",
+    "cta": ""
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 WINTER TREND와 Bambi Core 헤드카피를 배치하고, 좌측 대형 원형 레이스 프레임에 아이 팔레트를 두고 우측 상·하 프레임에 틴트와 블러셔를 나란히 배치했으며, 하단 좌측에 아기 사슴 이미지를 걸쳐 시선을 모읍니다.",
+   "tone": [
+    "레트로 로맨틱",
+    "따뜻한 브라운 무드",
+    "귀여운 감성"
+   ],
+   "target": "겨울 시즌 트렌드 메이크업에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "아기 사슴과 레이스 프레임, 브라운 톤이 어우러진 '밤비 코어'라는 트렌드 키워드가 따뜻하고 독특한 분위기를 만들어 피드에서 눈에 띕니다. 여러 제품을 한 장에 묶어 하나의 룩으로 제안하는 구성이라 구매 동기를 자극합니다.",
+   "palette": [
+    {
+     "hex": "#F3EBE2",
+     "pct": 27
+    },
+    {
+     "hex": "#663E29",
+     "pct": 23
+    },
+    {
+     "hex": "#B89786",
+     "pct": 21
+    },
+    {
+     "hex": "#5A3623",
+     "pct": 18
+    },
+    {
+     "hex": "#6C4632",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.instagram.com/p/DhMyMwhI3t_/",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "8682f0fcac86",
+  "brand": "어뮤즈",
+  "channel": "상세페이지",
+  "source_name": "어뮤즈 국내 공식몰",
+  "page_url": "https://amusemakeup.com/product/detail.html?product_no=486",
+  "image_src": "https://amusemakeup.com/product/detail.html?product_no=486",
+  "collected_at": "2026-12-22",
+  "hash": "e0f4e4f4d4c6f880",
+  "image": "images/8682f0fcac86.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "어뮤즈",
+   "product": "어뮤즈 듀 틴트 (4g, 다채로운 컬러 라인업)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 컬러 라인업과 데이지 꽃 디자인으로 시선 고정",
+    "secondary": [
+     "35% 고수분 워터 틴트",
+     "어뮤즈 생일 기념 최대 30% 할인쿠폰",
+     "베스트셀러 #01 라 비 앙 코랄"
+    ]
+   },
+   "copy": {
+    "main": "촉촉 산뜻하게 반짝이는 35% 고수분 워터 틴트",
+    "sub": "맑은 꽃물처럼 촉촉 산뜻, 워터-오일-워터 3중 구조의 35% 고수분 워터 틴트",
+    "cta": "AMUSE BIRTHDAY ALL-NEW MEMBERSHIP / 12.14(MON)~12.30(WED) / 어뮤즈 생일 기념 최대 30% 할인쿠폰 발급"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰 배경에 제품과 발색 스와치를 대각선으로 배치해 반복 노출하고, 하단으로 갈수록 컬러 차트·성분·혜택 텍스트 섹션으로 전환",
+   "tone": [
+    "청량한",
+    "데이지 플로럴",
+    "귀여운 파스텔"
+   ],
+   "target": "촉촉하면서도 가볍게 발리는 워터 틴트를 찾고, 다양한 컬러로 데일리 메이크업을 즐기는 20~30대 여성",
+   "why_it_hooks": "흰 배경 위에 데이지 캡의 아이코닉한 실루엣과 선명한 발색 스와치가 대비를 이뤄 한눈에 제품을 인식시킵니다. 같은 제품을 컬러별로 반복 배치해 다채로운 선택지를 즉시 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 위 데이지 캡 제품과 대담한 코랄·핑크 스와치가 대각선으로 맞물려 컬러 다양성과 아이코닉 디자인을 동시에 전달합니다.",
+    "sections": [
+     {
+      "name": "제품 컬러 전시",
+      "role": "공감 후킹",
+      "copy": "(로고 AMUSE, 컬러별 제품 및 스와치 반복 배치)",
+      "share": 30
+     },
+     {
+      "name": "생일 프로모션 배너",
+      "role": "행동 유도",
+      "copy": "AMUSE BIRTHDAY ALL-NEW MEMBERSHIP / 어뮤즈 생일 기념 최대 30% 할인쿠폰 발급 / 27년부터 어뮤즈 걸 VIP라면, 신제품 우선 체험 기회를 드립니다!",
+      "share": 4
+     },
+     {
+      "name": "비건 철학",
+      "role": "인증·신뢰",
+      "copy": "AMUSE는 피부와 지구를 함께 생각하는 클린 & 비건 뷰티를 지향합니다. 동물성 원료와 동물 실험을 배제하고, 업사이클링 원료와 친환경 추출 공정으로 지속가능한 아름다움을 만들어 갑니다.",
+      "share": 5
+     },
+     {
+      "name": "컬러 차트",
+      "role": "제품 선택 가이드",
+      "copy": "COLOR SHADES - 맑은 꽃잎 이슬 톤의 듀 틴트 컬러 차트 (Warm/Cool, Light/Deep 축, #01 La Vie en Coral BEST)",
+      "share": 12
+     },
+     {
+      "name": "발색·톤 소개",
+      "role": "제품 이해",
+      "copy": "#01 La Vie en Coral 라 비 앙 코랄 / 오묘한 무화과 로즈 / #07 Rose Bean 로즈 빈 청량한 로즈 베이지 / KEY POINTS 5가지 제시",
+      "share": 10
+     },
+     {
+      "name": "핵심 포인트 요약",
+      "role": "근거 제시",
+      "copy": "Point 1. 촉촉 산뜻하게 반짝이는 35% 고수분 워터 틴트 / Point 2. 여린 생기 가득 맑은 꽃잎 이슬 톤 컬러 / Point 3. 묻어남 없는 롱래스팅 틴트 & 고발색 투명 광택 / Point 4. 아이코닉 데이지 꽃 틴트 디자인 / Point 5. 환경과 지속 가능성을 추구하는 비건 틴트",
+      "share": 8
+     },
+     {
+      "name": "35% 고수분 워터 틴트 상세",
+      "role": "해결책 제시",
+      "copy": "01 촉촉 산뜻하게 반짝이는 35% 고수분 워터 틴트 / 맑은 꽃물처럼 촉촉 산뜻, 워터-오일-워터 3중 구조 / 산뜻 촉촉! 오일 함량이 높아 무거운 글로시 틴트의 단점을 개선한 신개념 텍스처",
+      "share": 12
+     },
+     {
+      "name": "리뷰 보상 안내",
+      "role": "사회적 증거",
+      "copy": "리뷰 작성 가능 기간: 배송 완료일로부터 30일 이내 / 텍스트 리뷰 1,000원 지급 / 포토&동영상 리뷰 2,000원 지급 / 지급이 어려운 경우 안내",
+      "share": 4
+     },
+     {
+      "name": "제품 정보·성분",
+      "role": "근거·고지",
+      "copy": "용량 4g / 사용기한 개봉 전 30개월·개봉 후 12개월 / 제조사 (주)씨앤씨인터내셔널 / 주식회사 어뮤즈코리아 / 전성분 / 사용 시 주의사항 / 품질보증 기준 / 고객상담실 1833-7689",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 67
+    },
+    {
+     "hex": "#F0EEEA",
+     "pct": 14
+    },
+    {
+     "hex": "#EC8F90",
+     "pct": 13
+    },
+    {
+     "hex": "#FDFFFF",
+     "pct": 5
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "AMUSE | 듀 틴트 - 다채로운 컬러 선택 가능한 베스트셀러",
+  "height_px": 27439,
+  "link_url": "https://amusemakeup.com/product/detail.html?product_no=486",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "9e9b6fe526a2",
+  "brand": "투쿨포스쿨",
+  "channel": "상세페이지",
+  "source_name": "투쿨포스쿨 국내 공식몰",
+  "page_url": "https://www.toocoolforschool.com/product/detail.html?product_no=1079",
+  "image_src": "https://www.toocoolforschool.com/product/detail.html?product_no=1079",
+  "collected_at": "2026-12-22",
+  "hash": "6930b2b2b4e490e6",
+  "image": "images/9e9b6fe526a2.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "투쿨포스쿨",
+   "product": "아트클래스 스머징 트임 라이너 (2EA)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "루틴 제안",
+     "사은품",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "Smudging Under Liner",
+    "sub": "It is smoothed gently with a liner that makes your eyes wider, then strongly fixed, and the soft tone is a natural fit for everyone",
+    "cta": "3만 원 이상 구매 시 메쉬 파우치 증정"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "상단 제품 나열 후 룩별로 모델 사진과 사용 제품 목록을 교차 배치하고, 하단에 성분·사용 팁과 구매 혜택을 순서대로 배치",
+   "tone": [
+    "내추럴",
+    "소프트 누드",
+    "세련된 에디토리얼"
+   ],
+   "target": "데일리로 자연스러운 눈매와 입술 메이크업을 원하는 20~30대 여성",
+   "why_it_hooks": "모델의 완성된 룩 사진과 누드·로즈 톤 제품 컷이 한 화면에 어우러져 '나도 이렇게 될 수 있다'는 기대감을 주며, 세로형 긴 페이지 안에서 제품 질감과 색감을 강조합니다.",
+   "pdp": {
+    "first_screen_hook": "누드 톤 스머징 라이너를 손에 든 듯한 클로즈업 연출과 'Smudging Under Liner' 헤드라인이 로즈 베이지 배경 위에서 즉시 시선을 끕니다.",
+    "sections": [
+     {
+      "name": "타이틀 & 제품 첫인상",
+      "role": "공감 후킹",
+      "copy": "Smudging Under Liner / 눈을 넓혀주는 라이너와 강한 고정력, 누구에게나 자연스러운 소프트 톤",
+      "share": 8
+     },
+     {
+      "name": "스토어 공지·판매처 안내",
+      "role": "신뢰 확보",
+      "copy": "투쿨포스쿨 공식 스토어 / 무단 전재·도용 시 법적 제재 / 10개 이상 구매 제한",
+      "share": 4
+     },
+     {
+      "name": "구매금액별 증정 이벤트",
+      "role": "행동 유도",
+      "copy": "3만 원 이상 구매 시 메쉬 파우치 증정 (사전 공지 없이 변경 가능)",
+      "share": 5
+     },
+     {
+      "name": "제품 클로즈업 무드컷",
+      "role": "감성 연출",
+      "copy": "SMUDGING UNDER LINER 제품 사진 (로즈 베이지 배경)",
+      "share": 4
+     },
+     {
+      "name": "스토리 헤드라인",
+      "role": "공감 후킹",
+      "copy": "Smudging Under Liner / 눈매를 넓히고 단단히 고정하는 소프트 톤",
+      "share": 4
+     },
+     {
+      "name": "룩 01 레이지 로즈",
+      "role": "사용 예시 / 사회적 증거",
+      "copy": "#레이지 로즈 룩 · 무드 스위치 아이팔레트 01, 스머징 트임 라이너 02 피치, 스웨이 립 벨벳 05 로지오트 + NEW 14 네이키드",
+      "share": 12
+     },
+     {
+      "name": "룩 02 뉴 누드 포트",
+      "role": "사용 예시",
+      "copy": "#뉴드 포트 룩 · 무드 스위치 아이팔레트 02, 프로타주 쉐이딩 11 듀 베이지, 스머징 트임 라이너 02 피치 + NEW 14 네이키드, 스웨이 립 벨벳 NEW 15 밀키 워그",
+      "share": 12
+     },
+     {
+      "name": "룩 03 허그 모브 룩",
+      "role": "사용 예시",
+      "copy": "#허그 모브 룩 · 무드 스위치 아이팔레트 03 허그 모브, 스머징 트임 라이너 06 더스크 + 12 위그, 스웨이 립 벨벳 05 로지 오트",
+      "share": 12
+     },
+     {
+      "name": "립 활용 팁",
+      "role": "근거·활용 확장",
+      "copy": "립 라이너 & 립 쉐이딩으로 입술 확장까지 / #4 MELLOW, #5 POSH 입술산·라인 확장 / #6 DUSK, #13 TOFFEE 인중 커버·입꼬리 쉐이딩",
+      "share": 8
+     },
+     {
+      "name": "스머징 & 픽싱 특징",
+      "role": "해결책 제시",
+      "copy": "섀도우의 자연스러움과 라이너의 픽싱력을 하나로 / 끊김 없이 부드럽게 스머징되며 밀착 고정",
+      "share": 8
+     },
+     {
+      "name": "컬러 라인업",
+      "role": "선택 유도",
+      "copy": "Art Class 스머징 트임 라이너 다양한 누드·브라운·모브 톤 라인업",
+      "share": 7
+     },
+     {
+      "name": "실사용 후기 컷",
+      "role": "사회적 증거",
+      "copy": "엄지 척 리뷰 사진 (자연스러운 사용 만족감)",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": true,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F5F5F5",
+     "pct": 83
+    },
+    {
+     "hex": "#E5B7BA",
+     "pct": 11
+    },
+    {
+     "hex": "#F5F5F3",
+     "pct": 4
+    },
+    {
+     "hex": "#F6F7F7",
+     "pct": 1
+    },
+    {
+     "hex": "#F4F5F4",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "[2EA] 아트클래스 스머징 트임 라이너 - 투쿨포스쿨 공식 온라인몰",
+  "height_px": 16901,
+  "link_url": "https://www.toocoolforschool.com/product/detail.html?product_no=1079",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f8ca226950f7",
+  "brand": "투쿨포스쿨",
+  "channel": "상세페이지",
+  "source_name": "투쿨포스쿨 국내 공식몰",
+  "page_url": "https://www.toocoolforschool.com/product/detail.html?product_no=317",
+  "image_src": "https://www.toocoolforschool.com/product/detail.html?product_no=317",
+  "collected_at": "2026-12-22",
+  "hash": "e9e9e9b2f0f8e84b",
+  "image": "images/f8ca226950f7.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "투쿨포스쿨",
+   "product": "아트클래스 프로타주 펜슬 (+샤프너) 2EA",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "사은품",
+     "구매 주의(가품 안내)"
+    ]
+   },
+   "copy": {
+    "main": "아트클래스 프로타주 펜슬",
+    "sub": "2EA + 샤프너 구성, 투쿨포스쿨 공식 온라인몰",
+    "cta": "3만 원 이상 구매 시 메쉬 파우치 증정"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단에 2EA 제품과 샤프너 구성을 흰 배경에 배치하고, 이후 핑크 배경 위 다색 펜슬 열을 세우거나 눕혀 컬러 라인업을 보여주는 구조. 가루·깎은 부스러기 컷으로 발색감을 강조.",
+   "tone": [
+    "상큼·사랑스러움",
+    "미니멀 아트 감성",
+    "파스텔 핑크"
+   ],
+   "target": "펜슬형 섀도·하이라이터로 간단히 음영과 포인트 메이크업을 하고 싶은 20~30대 여성",
+   "why_it_hooks": "핑크 배경과 파스텔 펜슬 컬러 라인업이 한눈에 들어오고, 깎인 가루와 발색 선으로 질감을 바로 보여줘 제품 특성이 직관적으로 전달됩니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 중앙에 2EA 펜슬과 샤프너를 세워 구성품을 한 번에 보여주며 '2개+샤프너' 구매 가치를 제시합니다.",
+    "sections": [
+     {
+      "name": "구성 소개",
+      "role": "제품 구성 제시",
+      "copy": "FROTTAGE PENCIL ART CLASS 2EA + 샤프너",
+      "share": 8
+     },
+     {
+      "name": "컬러 라인업 무드",
+      "role": "공감 후킹",
+      "copy": "(텍스트 없음) 핑크 배경 위 다양한 컬러 펜슬 연출",
+      "share": 14
+     },
+     {
+      "name": "컬러 군집 연출",
+      "role": "컬러 선택 유도",
+      "copy": "(텍스트 없음) 펜슬 다발 연출로 컬러 다양성 강조",
+      "share": 10
+     },
+     {
+      "name": "질감·발색 클로즈업",
+      "role": "제품 특성 증명",
+      "copy": "(텍스트 없음) 깎인 가루와 발색 선으로 펜슬 텍스처 시연",
+      "share": 12
+     },
+     {
+      "name": "라인업 재연출",
+      "role": "제품 이해 강화",
+      "copy": "(텍스트 없음) 다양한 색상 펜슬을 배열해 톤 선택지 제시",
+      "share": 8
+     },
+     {
+      "name": "단품 제품 컷",
+      "role": "제품 디테일",
+      "copy": "(텍스트 없음) 아이섀도 스틱형 단품 연출",
+      "share": 5
+     },
+     {
+      "name": "추가 제품 소개",
+      "role": "관련 상품 교차 판매",
+      "copy": "VELOUR 립·무드 스위치 팔레트 등 연관 제품 노출",
+      "share": 10
+     },
+     {
+      "name": "추가 제품 구성",
+      "role": "구매 확장 유도",
+      "copy": "무드 스위치 팔레트 + 브러시 구성, 프로타주 펜슬 + 샤프너 구성",
+      "share": 8
+     },
+     {
+      "name": "브랜드 라인업 확장",
+      "role": "브랜드 신뢰·선택지",
+      "copy": "투쿨포스쿨 아이섀도 팔레트, 스웨이 립 벨벳 소개",
+      "share": 6
+     },
+     {
+      "name": "공식몰 고지",
+      "role": "신뢰 확보",
+      "copy": "투쿨포스쿨 공식 스토어 / 본 판매처는 본사 공식 스토어 / 고객센터 1566-3128",
+      "share": 4
+     },
+     {
+      "name": "구매금액별 사은품",
+      "role": "구매 결정 유도",
+      "copy": "3만 원 이상 구매 시 메쉬 파우치 증정 (ID당 1개)",
+      "share": 6
+     },
+     {
+      "name": "가품 주의 안내",
+      "role": "신뢰·안전 고지",
+      "copy": "가품은 성분·발색·사용감 등 품질이 전혀 다르며 성분의 안정성을 보장할 수 없습니다. 길이 차이·펜슬 깎인 정도·샤프너 비교 제시",
+      "share": 7
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#F5F5F5",
+     "pct": 35
+    },
+    {
+     "hex": "#E5B4B9",
+     "pct": 32
+    },
+    {
+     "hex": "#C8898A",
+     "pct": 16
+    },
+    {
+     "hex": "#EED4D7",
+     "pct": 15
+    },
+    {
+     "hex": "#F9F9F9",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "[2EA] 아트클래스 프로타주 펜슬 (+샤프너) - 투쿨포스쿨 공식 온라인몰",
+  "height_px": 22639,
+  "link_url": "https://www.toocoolforschool.com/product/detail.html?product_no=317",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "01637720698b",
+  "brand": "메디큐브",
+  "channel": "공식몰",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/",
+  "image_src": "https://themedicube.co.kr/web/upload/popup/2026/261221_hellokitty.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "e48c98b9686e5ef4",
+  "image": "images/01637720698b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "부스터프로 X2 헬로키티 에디션",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "한정·마감",
+     "신제품",
+     "할인율 강조"
+    ]
+   },
+   "copy": {
+    "main": "런칭특가 쿠폰 + 사은품",
+    "sub": "부스터프로 X2 헬로키티 - 12.28 10AM 공식몰 단독 구성",
+    "cta": "12.28 10AM 공식몰 단독 구성"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "우측에 헬로키티 에디션 디바이스를 세로로 크게 배치하고, 좌상단에 쿠폰·사은품 박스를 두며, 하단 좌측에 굵은 헤드카피를 배치함",
+   "tone": [
+    "키치·귀여움",
+    "한정판 프리미엄",
+    "핑크 팝"
+   ],
+   "target": "헬로키티 등 캐릭터 굿즈를 좋아하고, 홈 뷰티 디바이스를 구매하려는 20~30대 여성 소비자",
+   "why_it_hooks": "핑크 그라데이션 배경 위 블랙·핑크 헬로키티 디바이스가 강한 색 대비를 만들고, '2만원 쿠폰'과 '사은품' 박스가 혜택을 한눈에 보여줍니다. 시간 한정 오픈 문구가 구매를 서두르게 만듭니다.",
+   "palette": [
+    {
+     "hex": "#D795B1",
+     "pct": 30
+    },
+    {
+     "hex": "#DCA8BE",
+     "pct": 22
+    },
+    {
+     "hex": "#E1B9CA",
+     "pct": 19
+    },
+    {
+     "hex": "#60364E",
+     "pct": 18
+    },
+    {
+     "hex": "#F2E3EA",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=3140",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "42f02f0f84ef",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=3044&cate_no=471&display_group=1",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=3044&cate_no=471&display_group=1",
+  "collected_at": "2026-12-22",
+  "hash": "65d41d4713170dcc",
+  "image": "images/42f02f0f84ef.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "딥 비타C 패드 140매 대용량 기획세트 (상세페이지 내 PDRN 겔패드·제로모공패드·PDRN 캡슐크림·부스터 기기 등 다수 제품 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "사은품",
+     "할인율 강조",
+     "랭킹",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "한정판 한교동 에디션 구매 시 헤어핀 2p 증정",
+    "sub": "메디큐브 2026 연말결산 최대 67% 마지막 세일 / 12.7 - 12.28 10AM",
+    "cta": "VIEW / 구매하기"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 기간·최대 할인 배너를 두고, 이후 한교동 한정 에디션 제품컷과 굵은 헤드카피를 중앙에 배치한 뒤, 제품별 카드(제품 사진·증정품 박스·회원가 대비 특가 가격)를 세로로 반복 나열하는 구조. 연말결산 섹션은 다크 레드 배경과 할인 쿠폰 박스로 통일.",
+   "tone": [
+    "연말 한정 세일감",
+    "귀여운 캐릭터 감성",
+    "프리미엄 겨울 무드"
+   ],
+   "target": "연말 할인과 한정 에디션·사은품을 함께 노리는 20~30대 여성 스킨케어 및 뷰티 기기 구매자",
+   "why_it_hooks": "'한정판'과 '헤어핀 2p 증정', '최대 67% 마지막 세일'처럼 기간과 혜택이 숫자로 명확하게 제시되어 즉시 구매 욕구를 자극합니다. 산리오 캐릭터 한교동 콜라보의 귀여운 비주얼이 기존 메디큐브 이미지와 차별화되어 시선을 끕니다.",
+   "pdp": "{\"first_screen_hook\": \"12.7~12.28 기간 한정과 '최대 67% 마지막 세일' 문구를 상단 배너에 크게 배치하고, 바로 아래 한교동 에디션 헤드카피와 증정 혜택으로 한정감과 사은품 혜택을 동시에 전달합니다.\", \"sections\": [{\"name\": \"연말결산 상단 배너\", \"role\": \"공감 후킹\", \"copy\": \"메디큐브 2026 연말결산 / 최대 67% 마지막 세일 / 12.7 - 12.28 10AM\", \"share\": 5}, {\"name\": \"한교동 에디션 히어로\", \"role\": \"해결책 제시\", \"copy\": \"메디큐브 공식몰 단독 에디션 / 한정판 한교동 에디션 구매 시 헤어핀 2p 증정\", \"share\": 8}, {\"name\": \"PDRN 겔패드 한교동 에디션 구매 카드\", \"role\": \"구매 결정\", \"copy\": \"PDRN 콜라겐 겔 패드 / 증정 한교동 헤어핀 2개 / 비회원가 26,600원 → 회원특가 17,500원\", \"share\": 8}, {\"name\": \"3만원 이상 구매 사은품\", \"role\": \"행동 유도\", \"copy\": \"한교동 에디션으로 3만원 이상 구매 시 한교동 PVC 파우치 증정\", \"share\": 4}, {\"name\": \"한교동 에디션 제품 연출\", \"role\": \"감성 연출\", \"copy\": \"한교동 에디션 라인업 (겔토너패드, 스크럽, 립/밤 제품)\", \"share\": 6}, {\"name\": \"연말결산 1+1 야시장 배너\", \"role\": \"행동 유도\", \"copy\": \"메디큐브 2026 연말결산 / 매일 밤 단 12시간 야시장 1+1 더보기\", \"share\": 4}, {\"name\": \"사은품 유통기한 안내\", \"role\": \"신뢰 확보\", \"copy\": \"사은품 딥 비타C 앰플 2.0 1개입 유통기한 2026.11.14, 품질 이상 없음\", \"share\": 4}, {\"name\": \"용기 리뉴얼 안내 및 PDRN 수분크림 구성\", \"role\": \"근거\", \"copy\": \"제품 용기 리뉴얼 안내 / PDRN 수분크림 50ml 회원가 18,500원, 100ml 회원가 19,900원\", \"share\": 6}, {\"name\": \"제로모공패드 공식몰 단독 특가\", \"role\": \"구매 결정\", \"copy\": \"제로모공패드 추가 할인 & 증정 / 1개 구매 시 제로모공쿨링마스크 3매 증정, 70매 구성특가 17,500원 / 2개 구매 시 4매 증정\", \"share\": 9}, {\"name\": \"레드 이레이징 크림 쿠폰\", \"role\": \"구매 결정\", \"copy\": \"레드 이레이징 크림 100ml 대용량 / 쿠폰가 18,400원 / 이레이징 크림 챔페이스 로션/크림 부문 1위 (2023.12)\", \"share\": 4}, {\"name\": \"연말 결산 1등템 쿠폰 카드\", \"role\": \"사회적 증거\", \"copy\": \"PDRN 캡슐크림 20% 특가 19,100원 (26년 PDRN 라인 매출 1위) / EGF NAD 앰플 20% 특가 / 소이시딜 탈모샴푸 20% 특가 19,200원 / 레드 바디워시 20% 특가 16,000원\", \"share\": 10}, {\"name\": \"부스터 기기 세트 카드\", \"role\": \"구매 결정\", \"copy\": \"부스터 글로우 헬로키티 에디션 / VVIP 클리닉 6종 / 장원영 PICK 시그니처 3종 / 부스터 브이롤러 등 기기 세트별 최대 혜택가 표기\", \"share\": 12}, {\"name\": \"2026 물광기기 1위 및 올인원기기 1위 특가\", \"role\": \"사회적 증거\", \"copy\": \"2026 메디큐브 결산 물광기기 1위 (에이지알 올해의 브랜드 대상) / 부스터프로X2 최대 혜택가 322,200원, 1만원 추가 시 PDRN 캡슐크림 증정\", \"share\": 9}, {\"name\": \"정품 구매 안내 및 공지\", \"role\": \"신뢰 확보\", \"copy\": \"메디큐브 공식 판매처입니다 안심하고 구매하세요 / 분사가 원활하지 않을 경우 토출구 세척 안내\", \"share\": 4}, {\"name\": \"성분 근거 및 제품 라인업 소개\", \"role\": \"근거\", \"copy\": \"비타민C 함량 비교 (비타민나무 1500mg, 다래 400mg 등) / 모공&블랙헤드, 미백&광채, 기미&잡티, 비타&토닝 패드 라인업\", \"share\": 10}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#59A6EC",
+     "pct": 34
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 21
+    },
+    {
+     "hex": "#5E3743",
+     "pct": 20
+    },
+    {
+     "hex": "#9BC3EA",
+     "pct": 13
+    },
+    {
+     "hex": "#FCEFF2",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "딥 비타C 패드 140매 대용량 기획세트 - medicube",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=3044&cate_no=471&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "7184bc083715",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/big/202503/a1592985dc8477eb276a468e3332367c.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "6606686949717179",
+  "image": "images/7184bc083715.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 트리플 애씨드 스팟 케어 마이크로닷 패치 (12매)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "For Advanced & Special Care",
+    "sub": "200+ MICRODARTS IN ONE PATCH",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 박스를 중앙에 배치하고, 우측에 마이크로닷·스팟케어 원형 배지를 세로로 나열해 핵심 기능을 한눈에 전달하는 구조. 박스 전면의 패치 이미지와 Night Care·Microdart·Spot Care 아이콘이 상단 정보를 보조한다.",
+   "tone": [
+    "선명한 그린",
+    "미니멀",
+    "전문적"
+   ],
+   "target": "트러블·스팟 고민이 있어 집중 케어 제품을 찾는 20~30대 여성",
+   "why_it_hooks": "강렬한 그린 바탕과 흰 배경의 대비가 시선을 바로 붙잡고, 우측 원형 배지의 '마이크로닷', '스팟 케어' 키워드가 제품의 기능을 짧게 전달한다. 패치 질감 이미지가 실제 사용 장면을 떠올리게 한다.",
+   "palette": [
+    {
+     "hex": "#F9F9F9",
+     "pct": 67
+    },
+    {
+     "hex": "#73BC8B",
+     "pct": 17
+    },
+    {
+     "hex": "#F8F9F9",
+     "pct": 13
+    },
+    {
+     "hex": "#FCFCFC",
+     "pct": 3
+    },
+    {
+     "hex": "#FAF9F8",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "트리플 애씨드 스팟 케어 마이크로닷 패치 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=410&cate_no=1&display_group=6",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "b3018895e559"
+ },
+ {
+  "id": "c7fcfa0d8277",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/big/202506/73e556b4f480f4ddf329297ae4a55cad.png",
+  "collected_at": "2026-12-22",
+  "hash": "0a22d8ccf4e4d49c",
+  "image": "images/c7fcfa0d8277.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 피치 70 나이아신 미백 콜라겐 마스크",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "PEACH 70 + NIACIN",
+    "sub": "ANUA PEACH 70 NIACIN BRIGHTENING COLLAGEN MASK / 미백 탄력",
+    "cta": "BRIGHTENING"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 패키지를 화면 중앙·하단에 크게 배치하고, 복숭아 이미지를 좌우 모서리에 배치한 뒤, 우상단 원형 뱃지에 '미백 탄력' 핵심 효능을 표기함",
+   "tone": [
+    "청량함",
+    "산뜻한",
+    "프레시"
+   ],
+   "target": "복숭아 원료와 미백 효능에 관심 있는 20~30대 여성 중 시트 마스크로 간편하게 피부 톤과 탄력을 관리하고 싶은 소비자",
+   "why_it_hooks": "파스텔 블루와 핑크 대비가 선명해 매대나 피드에서 눈에 잘 띄며, 우상단 원형 뱃지 '미백 탄력'이 한눈에 효능을 전달합니다. 실제 복숭아 이미지가 원료를 직관적으로 보여줍니다.",
+   "palette": [
+    {
+     "hex": "#F9F9F9",
+     "pct": 58
+    },
+    {
+     "hex": "#E3CAD2",
+     "pct": 24
+    },
+    {
+     "hex": "#F7FAF9",
+     "pct": 10
+    },
+    {
+     "hex": "#FBF9F7",
+     "pct": 7
+    },
+    {
+     "hex": "#FCFCFB",
+     "pct": 2
+    }
+   ]
+  },
+  "alt": "복숭아 70 나이아신 브라이트닝 콜라겐 마스크 4매 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=430&cate_no=1&display_group=6",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "575312060705"
+ },
+ {
+  "id": "afeebf1eef0a",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/big/202412/009ce71b81f538c206905213addddc10.png",
+  "collected_at": "2026-12-22",
+  "hash": "0a12717232327a38",
+  "image": "images/afeebf1eef0a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 자작나무 70 수분 부스팅 토너 (BIRCH 70 + HYALURON, 250ML)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "BIRCH 70 + HYALURON",
+    "sub": "This watery toner filled with hydrating birch sap and moisturizing ingredients, with a light and dewy finish.",
+    "cta": "속당김 개선"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰 배경 중앙에 제품병을 크게 배치하고, 우측 상단에 '속당김 개선' 원형 뱃지를 달아 핵심 효능을 보조 강조함.",
+   "tone": [
+    "청량",
+    "미니멀",
+    "수분감"
+   ],
+   "target": "속당김과 건조함으로 수분 케어가 필요한 20~30대 여성 소비자",
+   "why_it_hooks": "파란 계열 라벨과 투명한 병이 '물처럼 맑고 촉촉한' 느낌을 직관적으로 전달하며, 우측 상단 원형 뱃지 '속당김 개선'이 고민을 바로 짚어 구매 이유를 제시합니다.",
+   "palette": [
+    {
+     "hex": "#F9F9F9",
+     "pct": 79
+    },
+    {
+     "hex": "#C8D1E1",
+     "pct": 13
+    },
+    {
+     "hex": "#F8F9FB",
+     "pct": 6
+    },
+    {
+     "hex": "#FCFCFC",
+     "pct": 2
+    },
+    {
+     "hex": "#FAF9F8",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "자작나무 70 수분 부스팅 토너 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=123&cate_no=1&display_group=6",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "22180ad372d5"
+ },
+ {
+  "id": "af1d21965683",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/big/202506/8291cabd22c0a06d06d84d02d93d9ba5.png",
+  "collected_at": "2026-12-22",
+  "hash": "0622313232b23230",
+  "image": "images/af1d21965683.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 복숭아 나이아신 스프레드 클렌징 폼 (150ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "PEACH + NIACIN",
+    "sub": "ANUA PEACH NIACIN SPREAD CLEANSING FOAM / ANUA PURÉE DE PÊCHE NIACINE MOUSSE NETTOYANTE",
+    "cta": "결·톤케어"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰색 배경 중앙에 분홍 그라데이션 튜브 제품을 단독 배치하고, 하단에 성분명 'PEACH + NIACIN'을 작게 넣었으며, 우측 상단에 '결·톤케어' 원형 뱃지를 배치함",
+   "tone": [
+    "청초함",
+    "산뜻함",
+    "여성스러움"
+   ],
+   "target": "피부 결과 칙칙한 톤이 고민인 20~30대 여성 소비자",
+   "why_it_hooks": "복숭아 빛을 연상시키는 부드러운 핑크 그라데이션이 흰 배경에서 선명하게 돋보여 시선을 끕니다. 또한 '결·톤케어'라는 원형 뱃지가 기능을 한눈에 전달해 제품 정보에 대한 관심을 높입니다.",
+   "palette": [
+    {
+     "hex": "#F9F9F9",
+     "pct": 79
+    },
+    {
+     "hex": "#F0D2D6",
+     "pct": 13
+    },
+    {
+     "hex": "#FAF9F9",
+     "pct": 4
+    },
+    {
+     "hex": "#F8F9F9",
+     "pct": 3
+    },
+    {
+     "hex": "#FAFBFB",
+     "pct": 1
+    }
+   ]
+  },
+  "alt": "복숭아 나이아신 스프레드 클렌징 폼 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=432&cate_no=1&display_group=6",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "31d1347c839a"
+ },
+ {
+  "id": "99d6befc24d9",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/medium/202503/44b20db8edf241e98fe0431d533849de.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "56653b033efcd9f2",
+  "image": "images/99d6befc24d9.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "어드밴스드 스페셜 케어 마이크로 다트 패치 (200+ 마이크로다트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "For Advanced & Special Care",
+    "sub": "200+ MICRODARTS IN ONE PATCH",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "민트 그린 배경 위에 투명 패치 시트와 진한 그린 패키지를 대각선으로 배치하고, 흰색 대형 헤드카피를 패키지 상단에 크게 얹어 제품과 메시지를 함께 노출했다.",
+   "tone": [
+    "청량함",
+    "깔끔함",
+    "전문적"
+   ],
+   "target": "여드름 흉터·트러블 등 고민이 여러 가지인 20~30대 중 집중 케어 패치를 찾는 소비자",
+   "why_it_hooks": "녹색 배경과 패키지가 화면 대부분을 차지해 시선을 빠르게 끌고, 원형 패치 열 개 이상이 한눈에 들어와 '200개 이상 마이크로다트'라는 수치가 직관적으로 전달된다. 대각선 구도가 역동감을 주어 정지 이미지임에도 주목도가 높다.</dd>\n",
+   "palette": [
+    {
+     "hex": "#D3EBC6",
+     "pct": 43
+    },
+    {
+     "hex": "#089A13",
+     "pct": 28
+    },
+    {
+     "hex": "#DEE7D9",
+     "pct": 16
+    },
+    {
+     "hex": "#E2F2D8",
+     "pct": 7
+    },
+    {
+     "hex": "#A7D19D",
+     "pct": 5
+    }
+   ]
+  },
+  "alt": "트리플 애씨드 스팟 케어 마이크로닷 패치 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=410&cate_no=1&display_group=6",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "b3018895e559"
+ },
+ {
+  "id": "383162b16f59",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/medium/202506/09d6fc1ba66fc9d83cdd00a26aea1b85.png",
+  "collected_at": "2026-12-22",
+  "hash": "0f1678fcb4949f3f",
+  "image": "images/383162b16f59.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아누아",
+   "product": "아누아 피치 70 나이아신 브라이트닝 콜라겐 마스크 (4매입)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "PEACH 70 + NIACIN",
+    "sub": "ANUA PEACH 70 NIACIN BRIGHTENING COLLAGEN MASK / ANUA MASQUE ÉCLAT AU COLLAGÈNE ET NIACINE PÊCHE 70",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 박스를 화면 중앙에 크게 배치하고, 분홍 풍선 오브제 위에 세워 올린 구도이며, 복숭아 일러스트와 브랜드명·성분명을 박스 전면 상단에 배치함",
+   "tone": [
+    "상큼함",
+    "청량·맑음",
+    "귀여움"
+   ],
+   "target": "복숭아 향과 톤업·브라이트닝 효과를 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "분홍과 하늘색이 어우러진 파스텔 배경과 복숭아 일러스트가 시각적으로 강한 인상을 주고, 'PEACH 70 + NIACIN'이라는 성분 조합이 큰 글씨로 전면에 드러나 제품의 핵심 가치를 한눈에 전달합니다.",
+   "palette": [
+    {
+     "hex": "#FCE9EC",
+     "pct": 27
+    },
+    {
+     "hex": "#F3C4D3",
+     "pct": 24
+    },
+    {
+     "hex": "#EC8E9E",
+     "pct": 22
+    },
+    {
+     "hex": "#FDF1F2",
+     "pct": 18
+    },
+    {
+     "hex": "#ECE6F0",
+     "pct": 10
+    }
+   ]
+  },
+  "alt": "복숭아 70 나이아신 브라이트닝 콜라겐 마스크 4매 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=430&cate_no=1&display_group=6",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "575312060705"
+ },
+ {
+  "id": "16da28b9ad12",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/medium/202412/189c18aecd27d58f9bd1f5d201250537.png",
+  "collected_at": "2026-12-22",
+  "hash": "57cf591959a9b939",
+  "image": "images/16da28b9ad12.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아누아",
+   "product": "아누아 버치 70 모이스처 부스팅 토너 (BIRCH 70 + HYALURON)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "BIRCH 70 + HYALURON",
+    "sub": "This watery toner filled with hydrating birch sap and moisturizing ingredients, with a light and dewy finish.",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "물결무늬 수면 위에 제품을 세로로 중앙 배치하고, 주변 여백을 넓게 두어 제품 실루엣과 라벨의 '70+' 숫자를 부각함",
+   "tone": [
+    "청량",
+    "수분감",
+    "미니멀"
+   ],
+   "target": "건조하고 당김이 잦은 피부를 가진 수분 케어에 관심 많은 20~30대 여성",
+   "why_it_hooks": "하늘색 물결과 투명한 워터 질감이 '촉촉함'을 시각적으로 즉시 전달하고, 큰 '70+' 숫자와 'BIRCH 70 + HYALURON' 성분 문구가 제품 정체성을 한눈에 알려줍니다. 여백이 많은 미니멀 구도라 피드에서도 깔끔하게 눈에 띕니다.",
+   "palette": [
+    {
+     "hex": "#B9D8E9",
+     "pct": 34
+    },
+    {
+     "hex": "#C3E1F1",
+     "pct": 20
+    },
+    {
+     "hex": "#CBE6F4",
+     "pct": 19
+    },
+    {
+     "hex": "#98BACF",
+     "pct": 16
+    },
+    {
+     "hex": "#D4EEF8",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "자작나무 70 수분 부스팅 토너 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=123&cate_no=1&display_group=6",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "22180ad372d5"
+ },
+ {
+  "id": "f194e939119f",
+  "brand": "아누아",
+  "channel": "공식몰",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/",
+  "image_src": "https://anua.kr/web/product/medium/202506/77f49a60c81c996df1bffca3259a593d.png",
+  "collected_at": "2026-12-22",
+  "hash": "8080d0dabcdcca38",
+  "image": "images/f194e939119f.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "아누아",
+   "product": "아누아 피치 나이아신 스프레드 클렌징 폼 (150ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "PEACH + NIACIN",
+    "sub": "ANUA PEACH NIACIN SPREAD CLEANSING FOAM / ANUA PURÉE DE PÊCHE NIACINE MOUSSE NETTOYANTE",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "제품 튜브를 화면 중앙에 세우고, 좌우에 복숭아 반쪽과 조각을 배치해 제품과 원료를 한 화면에 연결함. 하단에는 물방울 연출을 깔아 청량감을 줌.",
+   "tone": [
+    "청량",
+    "상큼",
+    "베이비 핑크 무드"
+   ],
+   "target": "복숭아 향과 산뜻한 세안감을 선호하고, 피부 톤 개선에 관심 있는 20~30대 여성",
+   "why_it_hooks": "실제 복숭아와 물방울이 함께 연출되어 '과일 원료 + 촉촉한 세안' 이미지가 직관적으로 전달됩니다. 핑크 단색 배경이 제품 컬러와 맞물려 화면 전체가 하나의 무드로 묶여 시선을 끕니다.",
+   "palette": [
+    {
+     "hex": "#F6C5C4",
+     "pct": 32
+    },
+    {
+     "hex": "#FBE2E8",
+     "pct": 20
+    },
+    {
+     "hex": "#EC8A81",
+     "pct": 18
+    },
+    {
+     "hex": "#F9D7DD",
+     "pct": 18
+    },
+    {
+     "hex": "#FDEAEF",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "복숭아 나이아신 스프레드 클렌징 폼 - 아누아 Anua",
+  "link_url": "https://anua.kr/product/detail.html?product_no=432&cate_no=1&display_group=6",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품",
+  "linked_pdp": "31d1347c839a"
+ },
+ {
+  "id": "b3018895e559",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=410&cate_no=1&display_group=6",
+  "image_src": "https://anua.kr/product/detail.html?product_no=410&cate_no=1&display_group=6",
+  "collected_at": "2026-12-22",
+  "hash": "6869dfd0d387e869",
+  "image": "images/b3018895e559.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "트리플 애씨드 스팟 케어 마이크로닷 패치",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "마이크로닷 패치로 스팟 케어 (200+ 마이크로닷, AHA+BHA+PHA 트리플 산)",
+    "secondary": [
+     "밤 사이 케어 (Night Care)",
+     "국소 집중 케어 (Spot Care)",
+     "성분·효능 (AHA+BHA+PHA)"
+    ]
+   },
+   "copy": {
+    "main": "For Advanced & Special Care 200+ MICRODARTS IN ONE PATCH",
+    "sub": "ANUA TRIPLE ACID SPOT CARE MICRODART PATCH / AHA + BHA + PHA / 12 EA",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 박스 정면을 중앙 배치하고 원형 뱃지(마이크로닷·스팟케어)를 우측 상단에 배치하며, 이후 패치 클로즈업과 손가락 위 패치 컷으로 질감을 보여주는 흐름",
+   "tone": [
+    "깔끔함",
+    "청량함",
+    "기능성"
+   ],
+   "target": "여드름·트러블 등 국소 피부 고민이 있어 밤 사이 집중 케어 패치를 찾는 20~30대 소비자",
+   "why_it_hooks": "선명한 그린 패키지와 '마이크로닷', '스팟 케어' 원형 뱃지가 한눈에 제품 기능을 전달하며, 흰색 패치 클로즈업으로 제형과 사용감을 직관적으로 보여줍니다.",
+   "pdp": {
+    "first_screen_hook": "선명한 그린 박스와 '마이크로닷·스팟케어' 원형 뱃지가 제품 기능을 첫눈에 전달한다.",
+    "sections": [
+     {
+      "name": "제품 히어로",
+      "role": "해결책 제시",
+      "copy": "For Advanced & Special Care / 200+ MICRODARTS IN ONE PATCH / AHA + BHA + PHA",
+      "share": 15
+     },
+     {
+      "name": "패치 디테일 컷",
+      "role": "근거",
+      "copy": "ANUA TRIPLE ACID SPOT CARE MICRODART PATCH (패치 시트 구성 노출)",
+      "share": 20
+     },
+     {
+      "name": "패치 질감 클로즈업",
+      "role": "근거",
+      "copy": "손가락 위 마이크로닷 패치 질감 (텍스트 없음)",
+      "share": 20
+     },
+     {
+      "name": "제품 구성 및 사용 포인트",
+      "role": "해결책 제시",
+      "copy": "Night Care / Microdart / Spot Care 아이콘, 12 EA",
+      "share": 20
+     },
+     {
+      "name": "제품 정보 마무리",
+      "role": "구매 결정",
+      "copy": "제품명, 성분 표기, 12 EA 구성 재확인",
+      "share": 15
+     },
+     {
+      "name": "하단 여백",
+      "role": "행동 유도",
+      "copy": "<UNKNOWN>",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFAFA",
+     "pct": 35
+    },
+    {
+     "hex": "#D2E1CC",
+     "pct": 26
+    },
+    {
+     "hex": "#28A438",
+     "pct": 22
+    },
+    {
+     "hex": "#DFF0D5",
+     "pct": 16
+    },
+    {
+     "hex": "#FCF9FC",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "트리플 애씨드 스팟 케어 마이크로닷 패치 - 아누아 Anua",
+  "height_px": 5245,
+  "link_url": "https://anua.kr/product/detail.html?product_no=410&cate_no=1&display_group=6",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "99d6befc24d9"
+ },
+ {
+  "id": "575312060705",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=430&cate_no=1&display_group=6",
+  "image_src": "https://anua.kr/product/detail.html?product_no=430&cate_no=1&display_group=6",
+  "collected_at": "2026-12-22",
+  "hash": "ecec9c9970b698ec",
+  "image": "images/575312060705.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "복숭아 70 나이아신 브라이트닝 콜라겐 마스크 4매",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능 (복숭아 70 + 나이아신 미백)",
+    "secondary": [
+     "신제품",
+     "비포애프터"
+    ]
+   },
+   "copy": {
+    "main": "미백 탄력",
+    "sub": "PEACH 70 + NIACIN / ANUA PEACH 70 NIACIN BRIGHTENING COLLAGEN MASK",
+    "cta": "BRIGHTENING"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 첫 화면에 제품 패키지 정면과 원형 '미백 탄력' 뱃지를 배치하고, 하단으로 내려가며 패키지 연출컷과 마스크 시트 질감 클로즈업을 교차 배치",
+   "tone": [
+    "청순",
+    "상큼",
+    "프리미엄"
+   ],
+   "target": "칙칙함과 탄력 저하가 고민인 20~40대 여성 중 간편한 마스크팩으로 피부 톤업을 원하는 소비자",
+   "why_it_hooks": "복숭아의 분홍 색감과 파스텔 블루 배경이 대비를 이루며 시선을 끌고, 투명한 콜라겐 시트와 물방울 클로즈업이 촉촉함을 시각적으로 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "분홍 복숭아와 파스텔 블루 패키지 정면, 그리고 '미백 탄력' 원형 뱃지로 제품 효능을 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "첫 화면 제품 정면",
+      "role": "공감 후킹",
+      "copy": "PEACH 70 + NIACIN / 미백 탄력 / BRIGHTENING",
+      "share": 10
+     },
+     {
+      "name": "4매 구성 연출컷",
+      "role": "제품 소개",
+      "copy": "ANUA PEACH 70 NIACIN BRIGHTENING COLLAGEN MASK / 38G x 4EA",
+      "share": 15
+     },
+     {
+      "name": "시트 질감 클로즈업",
+      "role": "해결책 제시",
+      "copy": "투명 콜라겐 시트와 물방울 연출로 촉촉한 밀착감 강조 (텍스트 없음)",
+      "share": 20
+     },
+     {
+      "name": "패키지·시트 플랫레이",
+      "role": "제품 설명",
+      "copy": "복숭아 과즙 연출과 함께 제품 구성 노출 (텍스트: PEACH 70 + NIACIN, 38G / NET WT. 1.34OZ.)",
+      "share": 20
+     },
+     {
+      "name": "단품 패키지 재노출",
+      "role": "구매 결정",
+      "copy": "미백 탄력 뱃지 / BRIGHTENING / 38G / NET WT. 1.34OZ.",
+      "share": 15
+     },
+     {
+      "name": "하단 여백",
+      "role": "행동 유도",
+      "copy": "별도 CTA 문구 없음",
+      "share": 20
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFAFA",
+     "pct": 30
+    },
+    {
+     "hex": "#F2D7DF",
+     "pct": 21
+    },
+    {
+     "hex": "#EA99A6",
+     "pct": 20
+    },
+    {
+     "hex": "#FCEFF0",
+     "pct": 20
+    },
+    {
+     "hex": "#DBEFFA",
+     "pct": 8
+    }
+   ]
+  },
+  "page_title": "복숭아 70 나이아신 브라이트닝 콜라겐 마스크 4매 - 아누아 Anua",
+  "height_px": 5245,
+  "link_url": "https://anua.kr/product/detail.html?product_no=430&cate_no=1&display_group=6",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "383162b16f59"
+ },
+ {
+  "id": "22180ad372d5",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=123&cate_no=1&display_group=6",
+  "image_src": "https://anua.kr/product/detail.html?product_no=123&cate_no=1&display_group=6",
+  "collected_at": "2026-12-22",
+  "hash": "79f8f8f0ccdae6c4",
+  "image": "images/22180ad372d5.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "아누아 자작나무 70 수분 부스팅 토너 (Anua Birch 70 Moisture Boosting Toner)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "루틴 제안",
+     "인증·임상"
+    ]
+   },
+   "copy": {
+    "main": "자작나무 70 수분 부스팅 토너",
+    "sub": "달아오른 피부를 채우고 산뜻하게 수분 부스팅",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 한글 헤드카피와 제품 병을 중앙 배치하고, 이후 섹션마다 큰 한글 헤드라인 아래 제품 연출컷·성분 설명·pH 차트·사용법을 세로로 이어 붙이는 구조",
+   "tone": [
+    "청량함",
+    "투명·수분감",
+    "신뢰·친환경 자연"
+   ],
+   "target": "건조하고 당기는 피부 고민이 있어 수분 케어를 강화하고 싶은 20~40대 여성",
+   "why_it_hooks": "물방울·물결·자작나무 수액 등 '물광' 이미지를 파란 톤으로 일관되게 묶어 한눈에 수분감을 전달합니다. 헤드카피 \"달아오른 피부를 채우고 산뜻하게 수분 부스팅\"이 피부 고민을 바로 건드립니다.",
+   "pdp": "{\"first_screen_hook\": \"파란 수분 톤의 자작나무 제품 연출컷과 '달아오른 피부를 채우고' 헤드카피가 첫 화면에서 수분 고민을 자극합니다.\", \"sections\": [{\"name\": \"제품 무드 연출 (마스크·패드·세럼·크림 라인업)\", \"role\": \"브랜드 세계관 제시\", \"copy\": \"BIRCH + HYALURON 라인 제품 연출\", \"share\": 18}, {\"name\": \"토너 헤드 후킹\", \"role\": \"공감 후킹\", \"copy\": \"달아오른 피부를 채우고 산뜻하게 수분 부스팅 / 자작나무 70 수분 부스팅 토너\", \"share\": 5}, {\"name\": \"피부 고민 공감\", \"role\": \"공감 후킹\", \"copy\": \"뜨는 화장, 푸석한 피부 고민 / 피부의 수분이 대부분 피부 고민의 치트키인 거 알고 계시나요?\", \"share\": 4}, {\"name\": \"제품 특징 소개\", \"role\": \"해결책 제시\", \"copy\": \"수분 토너도 토너 장인 아누아가 만들면 다릅니다! / 기초부터 탄탄하게 차오르는 수분감!\", \"share\": 6}, {\"name\": \"사용 장면·감각 연출\", \"role\": \"감각 설득\", \"copy\": \"#수분토너 #촉촉물광피부 #메이크업전필수템\", \"share\": 8}, {\"name\": \"작동 원리 설명\", \"role\": \"근거\", \"copy\": \"수분이 부족한 푸석한 피부 → 물광 수분 공급으로 촉촉한 피부 / 촉촉한 보습막을 형성하여 실크같이 부드러운 피부결 연출 (소비자 이해용 이미지 명시)\", \"share\": 6}, {\"name\": \"POINT 2 진정 성분\", \"role\": \"성분 설명\", \"copy\": \"달아오른 피부, 토닥토닥 DOWN ABC CALMPLEX / A 알란토인(민감 피부 진정), B 베타인(장벽케어·유수분 밸런스), C 오이열매추출물(민감 피부 진정) / 자극으로부터 민감해진 피부를 빠르게 진정\", \"share\": 14}, {\"name\": \"POINT 3 pH·자극 테스트\", \"role\": \"임상·인증 근거\", \"copy\": \"피부를 닮은 건강한 미산성 토너 / 피부 자극 테스트 완료 · 자극 없이 순한 수분 토너 (한국피부과학연구원, 성인 여성 35명, 일시적·개인차 있음)\", \"share\": 12}, {\"name\": \"무첨가 표기·텍스처\", \"role\": \"성분 설명\", \"copy\": \"2無 인공 색소 | 인공 향료 / 치자추출물로 낸 푸른빛 / 수분 잠금 워터리 텍스처\", \"share\": 7}, {\"name\": \"사용법 가이드\", \"role\": \"행동 유도\", \"copy\": \"찹토 / 닦토 / 수분팩 / 미스트\", \"share\": 8}, {\"name\": \"제형 지표 요약\", \"role\": \"구매 결정\", \"copy\": \"수분광채 · 보습감 · 탄력감 · 끈적임 (수치 그래프)\", \"share\": 6}], \"proofs\": {\"임상 시험\": true, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": false}}}",
+   "palette": [
+    {
+     "hex": "#AFC9E0",
+     "pct": 42
+    },
+    {
+     "hex": "#C3DBE9",
+     "pct": 20
+    },
+    {
+     "hex": "#B6D5E4",
+     "pct": 19
+    },
+    {
+     "hex": "#D8E6F1",
+     "pct": 10
+    },
+    {
+     "hex": "#95B2C9",
+     "pct": 9
+    }
+   ]
+  },
+  "page_title": "자작나무 70 수분 부스팅 토너 - 아누아 Anua",
+  "height_px": 25510,
+  "link_url": "https://anua.kr/product/detail.html?product_no=123&cate_no=1&display_group=6",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "16da28b9ad12"
+ },
+ {
+  "id": "31d1347c839a",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=432&cate_no=1&display_group=6",
+  "image_src": "https://anua.kr/product/detail.html?product_no=432&cate_no=1&display_group=6",
+  "collected_at": "2026-12-22",
+  "hash": "32d0c821c8c4b432",
+  "image": "images/31d1347c839a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "복숭아 나이아신 스프레드 클렌징 폼 (PEACH + NIACIN, 150ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "복숭아 질감의 스프레드 제형과 복숭아 실물 연출로 시선을 잡는 성분 후킹",
+    "secondary": [
+     "성분·효능 (복숭아 + 나이아신아마이드)",
+     "제형 시연 (펌핑된 스프레드 질감 클로즈업)",
+     "결·톤케어 기능 강조",
+     "거품 질감 시각화로 세정력 암시"
+    ]
+   },
+   "copy": {
+    "main": "PEACH + NIACIN",
+    "sub": "ANUA PEACH NIACIN SPREAD CLEANSING FOAM / ANUA PURÉE DE PÊCHE NIACINE MOUSSE NETTOYANTE",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "핑크 그라데이션 튜브를 중앙에 배치하고, 실제 복숭아 반쪽과 거품·물방울 연출을 하단·주변에 배치해 제품과 성분을 한 화면에 묶음",
+   "tone": [
+    "청순",
+    "상큼",
+    "말랑한 감성"
+   ],
+   "target": "결과 톤 개선과 순한 클렌징을 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "파스텔 핑크 톤과 실제 복숭아·스프레드 질감 클로즈업이 '부드럽고 달콤한' 제형을 직관적으로 전달해 스크롤을 멈추게 합니다. 제품 색감과 과일 색이 맞물려 시각적 통일감이 큽니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경의 핑크 튜브 단독컷과 '결·톤케어' 뱃지로 제품 정체성과 기능을 첫눈에 전달",
+    "sections": [
+     {
+      "name": "제품 히어로 컷",
+      "role": "제품 소개",
+      "copy": "PEACH + NIACIN / ANUA PEACH NIACIN SPREAD CLEANSING FOAM",
+      "share": 8
+     },
+     {
+      "name": "복숭아 연출 컷",
+      "role": "성분 연상 후킹",
+      "copy": "PEACH + NIACIN (실제 복숭아·물 튀김 연출)",
+      "share": 12
+     },
+     {
+      "name": "스프레드 제형 클로즈업",
+      "role": "제형 시연",
+      "copy": "펌핑된 스프레드 질감 (텍스트 없음)",
+      "share": 10
+     },
+     {
+      "name": "용량·라인업 컷",
+      "role": "제품 구성 안내",
+      "copy": "150 ML / 5.07 FL. OZ.",
+      "share": 8
+     },
+     {
+      "name": "거품 질감 컷",
+      "role": "사용감 시각화",
+      "copy": "거품이 묻은 튜브 연출 (텍스트 없음)",
+      "share": 12
+     },
+     {
+      "name": "거품 배경 연출",
+      "role": "감성·세정 암시",
+      "copy": "PEACH + NIACIN (거품 배경 위 제품컷)",
+      "share": 12
+     },
+     {
+      "name": "결·톤케어 제품 정보",
+      "role": "기능 요약",
+      "copy": "결·톤케어 / ANUA PEACH NIACIN SPREAD CLEANSING FOAM",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FAFAFA",
+     "pct": 39
+    },
+    {
+     "hex": "#F8D7DC",
+     "pct": 27
+    },
+    {
+     "hex": "#EEA29E",
+     "pct": 17
+    },
+    {
+     "hex": "#FAEDF0",
+     "pct": 15
+    },
+    {
+     "hex": "#FAFBFB",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "복숭아 나이아신 스프레드 클렌징 폼 - 아누아 Anua",
+  "height_px": 6294,
+  "link_url": "https://anua.kr/product/detail.html?product_no=432&cate_no=1&display_group=6",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "f194e939119f"
+ },
+ {
+  "id": "3943a68c5d0b",
+  "brand": "코스알엑스",
+  "channel": "공식몰",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.co.kr/",
+  "image_src": "https://ecimg.cafe24img.com/pg3307b33863671083/cosrxinc2026/web/upload/appfiles/F5JK4Z6QAFtnognpDBQ0pA/8e0c0b77ac8feafd08e209ceb0a289b7.webp",
+  "collected_at": "2026-12-22",
+  "hash": "7e3636373a125a72",
+  "image": "images/3943a68c5d0b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "더 세라마이드 스킨 배리어 모이스춰라이저 (토너/로션 제품군, 미스트 및 튜브 제품 포함)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "겨울 시즌 감성",
+     "건성·민감성 피부 타깃 성분 메시지(판테놀·히알루론산)"
+    ]
+   },
+   "copy": {
+    "main": "up to 35%",
+    "sub": "The Ceramide Skin Barrier Moisturizer / Panthenol (B5) + Hyaluronic acid / FOR DRY & SENSITIVE SKIN",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "제품 두 개를 화면 중앙·우측에 배치하고, 우측 상단 파란 원형 뱃지에 'up to 35%' 할인 숫자를 크게 넣어 시선을 유도하며, 눈 덮인 설경과 눈사람·선물상자·썰매 소품을 배경에 둔 구성",
+   "tone": [
+    "겨울 감성",
+    "청량·쿨톤",
+    "신뢰·순함"
+   ],
+   "target": "겨울철 건조함과 피부 자극에 민감한 건성·민감성 피부 소비자로, 할인 혜택을 찾는 온라인 공식몰 구매층",
+   "why_it_hooks": "우측 상단의 파란 원형 뱃지 'up to 35%'가 가장 큰 대비를 이루어 할인 혜택이 즉시 눈에 들어옵니다. 눈 덮인 설경과 파란 톤의 배경이 제품의 청량한 이미지를 강조하며 겨울 시즌 구매 욕구를 자극합니다.",
+   "palette": [
+    {
+     "hex": "#CAD9F8",
+     "pct": 30
+    },
+    {
+     "hex": "#C0CFF0",
+     "pct": 22
+    },
+    {
+     "hex": "#9BB2DF",
+     "pct": 21
+    },
+    {
+     "hex": "#D1DBF5",
+     "pct": 16
+    },
+    {
+     "hex": "#DBE2F7",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "겨울 속건조엔<br>세라마이드 보습막!",
+  "link_url": "https://cosrx.co.kr/ceramide.html",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "29c3116baa81",
+  "brand": "코스알엑스",
+  "channel": "공식몰",
+  "source_name": "코스알엑스 국내 공식몰",
+  "page_url": "https://www.cosrx.co.kr/",
+  "image_src": "https://ecimg.cafe24img.com/pg3307b33863671083/cosrxinc2026/file_data/cd61b0b44b397977d2f243caa96d4681.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "1f173bdd0d8bce4e",
+  "image": "images/29c3116baa81.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "코스알엑스",
+   "product": "더 세라마이드 스킨 배리어 모이스춰라이저 및 모이스춰라이징 미스트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "성분·효능",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "겨울 속건조엔 세라마이드 보습막",
+    "sub": "Panthenol (B5) + Hyaluronic acid / FOR DRY & SENSITIVE SKIN",
+    "cta": "up to 35%"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "제품 두 개를 중앙 하단에 배치하고, 상단 헤드카피를 크게 배치했으며, 파란 원형 배지의 'up to 35%' 할인 숫자를 우측 상단 제품 옆에 강조했다.",
+   "tone": [
+    "겨울 감성",
+    "청량·쿨톤",
+    "신뢰·클린 스킨케어"
+   ],
+   "target": "건조하고 민감해진 피부로 겨울철 보습 루틴을 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "눈 덮인 겨울 배경과 큼직한 입체 한글 카피가 계절성 고민(속건조)을 바로 건드리고, 파란 원형 배지의 'up to 35%'가 할인 혜택을 한눈에 보여줍니다. 흰색·블루 톤이 제품 패키지와 맞물려 브랜드 아이덴티티를 강하게 전달합니다.",
+   "palette": [
+    {
+     "hex": "#E3E6F5",
+     "pct": 25
+    },
+    {
+     "hex": "#BBCDED",
+     "pct": 22
+    },
+    {
+     "hex": "#6C92C6",
+     "pct": 21
+    },
+    {
+     "hex": "#9FB5DB",
+     "pct": 16
+    },
+    {
+     "hex": "#81A6D8",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "[겨울 보습 기획전] 세라마이드 최대 35% (12.21~12.31)",
+  "link_url": "https://www.cosrx.co.kr/board/gallery/read.html?no=568708&board_no=8",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "71cf3358fb3a",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/5095ac846f4c0316583fe38efb4e6715.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "e6daeac8c8da94ac",
+  "image": "images/71cf3358fb3a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "넘버즈인 전 라인 (홀리데이 마켓 프로모션)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "할인율 강조",
+     "한정·마감",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "넘버즈인 최초! 전 라인 마켓 OPEN!",
+    "sub": "Holiday Market 2026 | 12/21(월) 10:00 ~ 12/27(일) 23:59",
+    "cta": "마켓 바로 입장하기"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "모델",
+   "layout": "좌측에 세리프 필기체 'Holiday Market 2026' 타이틀과 기간·CTA를 배치하고, 우측 중앙에 NCT WISH 6인 모델을 크게 배치했으며, 하단 우측에 제품 라인업을 소형으로 배치하고 우상단에 'UP TO 74% OFF' 할인 뱃지와 콘서트 티켓 응모권 원형 뱃지를 겹쳐 강조했다.",
+   "tone": [
+    "크리스마스·홀리데이 감성",
+    "화사하고 트렌디함",
+    "파스텔 팝"
+   ],
+   "target": "NCT WISH 팬덤을 포함한 10~20대 연령층 중심의 온라인 공식몰 쇼핑 고객, 연말 선물·할인 혜택을 찾는 소비자",
+   "why_it_hooks": "멤버 6인의 모델 컷이 화면 중앙을 차지해 팬덤의 즉각적인 관심을 끌고, 'UP TO 74% OFF'와 콘서트 티켓 응모권 뱃지가 혜택을 한눈에 전달해 클릭을 유도합니다.",
+   "palette": [
+    {
+     "hex": "#F5EFEB",
+     "pct": 29
+    },
+    {
+     "hex": "#7C5960",
+     "pct": 20
+    },
+    {
+     "hex": "#D8D7D5",
+     "pct": 19
+    },
+    {
+     "hex": "#F6F4F2",
+     "pct": 19
+    },
+    {
+     "hex": "#F2F0EF",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "261216_KR_공식몰_12월 NCT WISH 홀리데이 마켓 배너(수정3)_프로모션 메인배너(PC)_ver1",
+  "link_url": "https://www.numbuzin.com/board/event/read.html?no=23516&board_no=5",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6e15fc3113be",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/bd19d048e8b9f985c341ed264da25a37.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "d9929e9e9e989896",
+  "image": "images/6e15fc3113be.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "넘버즈인 홀리데이 마켓 혜택 (4번 세럼 소용량, NCT WISH 콘서트 응모권, 0번 스팟 크림, 3번 로션 시딩키트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "한정·마감",
+     "할인율 강조",
+     "리뷰·랭킹"
+    ]
+   },
+   "copy": {
+    "main": "2026 넘버즈인 어워즈 홀리데이 마켓 오픈!",
+    "sub": "12/21(월) 10:00 ~ 12/27(일) 23:59 / 역대급 풍성한 마켓 혜택 / 구매 고객 전원 4번 세럼 소용량 10ea (20,000원 상당) / 35,000원↑ NCT WISH 콘서트 응모권 20명 / 50,000원↑ 0번 스팟 크림 100% 증정 (19,000원 상당 제품) / 70,000원↑ 3번 로션 시딩키트 10명 추첨증정 (10개 추첨증정)",
+    "cta": "마켓 바로 입장하기"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "좌측에 시즌 타이틀과 기간·CTA를 배치하고, 우측에 금액 구간별 사은품 카드 4장을 가로로 나열해 구매 금액이 오를수록 혜택이 커지는 단계 구조를 보여줌",
+   "tone": [
+    "크리스마스 홀리데이",
+    "풍성함·축제감",
+    "프리미엄 한정"
+   ],
+   "target": "연말 선물이나 스킨케어를 한꺼번에 준비하려는, 넘버즈인 기존 고객과 혜택에 민감한 20~30대 여성 소비자",
+   "why_it_hooks": "금액대별로 사은품이 단계적으로 커지는 구성과 '20명', '10명' 같은 인원 한정 문구가 결합되어 '더 사면 더 받는다'는 심리를 자극합니다. 크리스마스 트리 일러스트와 버건디·골드 톤의 홀리데이 무드가 시즌 이벤트임을 한눈에 전달합니다.",
+   "palette": [
+    {
+     "hex": "#F6ECE5",
+     "pct": 29
+    },
+    {
+     "hex": "#601F27",
+     "pct": 27
+    },
+    {
+     "hex": "#E5DBD3",
+     "pct": 18
+    },
+    {
+     "hex": "#B49491",
+     "pct": 17
+    },
+    {
+     "hex": "#FBF8F6",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "261216_KR_공식몰_12월 NCT WISH 홀리데이 마켓 배너(수정3)_프로모션 메인배너(PC)_ver2",
+  "link_url": "https://www.numbuzin.com/board/event/read.html?no=23516&board_no=5",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3eb823cdc956",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e751f1e8a2b09de1f0cdacab8491ea59.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "ca8a94c8ce9095d0",
+  "image": "images/3eb823cdc956.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "넘버즈인 홀리데이 마켓 이벤트 (NCT WISH 팬 사인회 참여 이벤트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "한정·마감",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "새해 스킨케어템 미리 쟁이고 NCT WISH 팬 사인회 가자!",
+    "sub": "12/21(월) 10:00 ~ 12/27(일) 23:59",
+    "cta": "이벤트 보러가기"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "모델",
+   "layout": "좌측 상단에 홀리데이 마켓 2026 타이틀과 카피를 배치하고, 우측에 NCT WISH 멤버 6명을 크게 배치해 시선이 인물로 향하도록 구성했으며, 하단 좌측에 검은색 CTA 버튼을 둠.",
+   "tone": [
+    "밝고 청량한",
+    "겨울 축제·홀리데이 무드",
+    "팬덤 친화적"
+   ],
+   "target": "NCT WISH 팬덤을 중심으로 연말 스킨케어를 미리 준비하려는 20대 여성 및 K-팝 팬 소비자",
+   "why_it_hooks": "인기 아이돌 그룹 NCT WISH 6명이 한 화면에 등장해 팬들의 즉각적인 관심을 끌며, 사인회라는 참여 혜택과 12/27까지의 기간 한정 문구가 행동을 유도합니다.",
+   "palette": [
+    {
+     "hex": "#EBF0F4",
+     "pct": 42
+    },
+    {
+     "hex": "#A59BA1",
+     "pct": 25
+    },
+    {
+     "hex": "#F4F6F9",
+     "pct": 18
+    },
+    {
+     "hex": "#E8F1F5",
+     "pct": 9
+    },
+    {
+     "hex": "#EFF1F1",
+     "pct": 5
+    }
+   ]
+  },
+  "alt": "261216_KR_공식몰_12월 NCT WISH 홀리데이 마켓 배너(수정3)_4. 하단 서브 배너(PC)",
+  "link_url": "https://www.numbuzin.com/board/event/read.html?no=23516&board_no=5",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "37ddb2e4d182",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/51900fb9fc5da907fed4098177bb82d6.png",
+  "collected_at": "2026-12-22",
+  "hash": "00098899004a4300",
+  "image": "images/37ddb2e4d182.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "넘버즈인",
+   "product": "<UNKNOWN>",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "<UNKNOWN>",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "텍스트",
+   "layout": "검은색 소문자 'numbuzin' 로고 워드마크만 단독으로 배치되어 있음",
+   "tone": [
+    "미니멀",
+    "모던"
+   ],
+   "target": "<UNKNOWN>",
+   "why_it_hooks": "홍보 문구나 제품 이미지 없이 브랜드 로고만 있어 시선을 끄는 요소가 거의 없습니다. 광고 이미지가 아닌 브랜드 로고로 판단됩니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 66
+    },
+    {
+     "hex": "#060709",
+     "pct": 21
+    },
+    {
+     "hex": "#000001",
+     "pct": 8
+    },
+    {
+     "hex": "#030304",
+     "pct": 5
+    },
+    {
+     "hex": "#010000",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "로고_MO",
+  "link_url": "https://numbuzin.com/",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "21a64449064c",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/2c4e46c2625982caff30a954e792b974.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "0b6937135d332b37",
+  "image": "images/21a64449064c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "Holiday Market 2026 기획전 (NCT WISH 콘서트 티켓 응모 이벤트 포함)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "모델·셀럽",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "역대급 구성 & 역대급 할인",
+    "sub": "12/21(월) 10:00 ~ 12/27(일) 23:59 / NCT WISH 콘서트 티켓 응모권 / UP TO 74% OFF",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "폴라로이드 액자 형태의 NCT WISH 단체 사진을 중앙 상단에 배치하고, 'Holiday Market 2026' 필기체 타이틀을 사진 하단에 겹쳐 올렸으며, 'UP TO 74% OFF' 원형 뱃지와 'NCT WISH 콘서트 티켓 응모권' 배지를 우측에 배치하고, 하단에 기간과 '역대급 구성 & 역대급 할인' 문구를 배치했다.",
+   "tone": [
+    "크리스마스·홀리데이",
+    "빈티지 감성",
+    "팝 아이돌 화보"
+   ],
+   "target": "NCT WISH 팬덤을 포함한 연말 선물·기획전을 찾는 10~20대 뷰티 소비자",
+   "why_it_hooks": "멤버 6명이 함께 나온 선명한 단체 사진이 첫눈에 들어오고, 붉은 배경과 원형 뱃지의 'UP TO 74% OFF'가 할인 혜택을 바로 인지시킵니다. 팬들에게는 콘서트 응모권이라는 추가 동기도 줍니다.",
+   "palette": [
+    {
+     "hex": "#400108",
+     "pct": 32
+    },
+    {
+     "hex": "#F2EDEA",
+     "pct": 21
+    },
+    {
+     "hex": "#CFCBCD",
+     "pct": 18
+    },
+    {
+     "hex": "#603C43",
+     "pct": 16
+    },
+    {
+     "hex": "#F8F7F8",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "261216_KR_공식몰_12월 NCT WISH 홀리데이 마켓 배너(수정3)_프로모션 메인배너(MO)_ver1",
+  "link_url": "https://www.numbuzin.com/board/event/read.html?no=23516&board_no=5",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "65f3d4687f8f",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e45a5eca1f5ee6c0e34ab52383846eeb.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "03f9e19e78713d3d",
+  "image": "images/65f3d4687f8f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "홀리데이 마켓 사은품 프로모션 (4번 세럼 소용량 10ea, 0번 스팟 크림, 3번 로션 시딩키트 등)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "한정·마감",
+     "모델·셀럽"
+    ]
+   },
+   "copy": {
+    "main": "넘버즈인 홀리데이 마켓 오픈!",
+    "sub": "역대급 풍성한 마켓 혜택 / 구매 고객 전원 4번 세럼 소용량 10ea (20,000원 상당) / NCT WISH 콘서트 응모권 35,000원↑ (20명) / 0번 스팟 크림 100% 증정 50,000원↑ / 3번 로션 시딩키트 70,000원↑ (10명) / 12/21(월) 10:00 ~ 12/27(일) 23:59",
+    "cta": "마켓 입장하기"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 큰 헤드라인 타이틀을 배치하고, 중단에 사은품 4개를 카드 형태로 가로 나열해 각 혜택의 금액과 제품컷을 보여주며, 하단에 기간과 CTA 버튼을 배치한 구조다.</layout>\n<parameter name=\"tone\">[\"홀리데이 축제\", \"프로모션 한정감\", \"빈티지 크리스마스\"]",
+   "target": "연말 쇼핑 시즌에 사은품과 한정 혜택을 중시하는 넘버즈인 공식몰 기존·잠재 고객, 특히 K-팝 팬덤(NCT WISH) 관심층",
+   "why_it_hooks": "대형 금액 표기(50,000원↑, 70,000원↑)와 '전원 증정', '10명·20명' 등 수량 제한 문구가 혜택의 크기와 희소성을 한눈에 전달합니다. 버건디·화이트 컬러의 크리스마스 무드와 콘서트 티켓 비주얼이 시선을 끕니다.</why_it_hooks>\n",
+   "palette": [
+    {
+     "hex": "#420309",
+     "pct": 34
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 25
+    },
+    {
+     "hex": "#EBE1DA",
+     "pct": 18
+    },
+    {
+     "hex": "#875559",
+     "pct": 12
+    },
+    {
+     "hex": "#FFFBF6",
+     "pct": 12
+    }
+   ]
+  },
+  "alt": "261216_KR_공식몰_12월 NCT WISH 홀리데이 마켓 배너(수정3)_프로모션 메인배너(MO)_ver2",
+  "link_url": "https://www.numbuzin.com/board/event/read.html?no=23516&board_no=5",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "153f4464fad6",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/52d68cf20678e466c9dc46ca1265c1a1.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "f698f4b4c8dcf071",
+  "image": "images/153f4464fad6.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "새해 스킨케어템 (미리 쟁이기 이벤트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "한정·마감",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "새해 스킨케어템 미리 쟁이고 NCT WISH 콘서트 가자!",
+    "sub": "Holiday Market 12/21(월) 10:00 ~ 12/27(일) 23:59",
+    "cta": "이벤트 보러가기"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "모델",
+   "layout": "상단에 NCT WISH 멤버 7명 단체컷을 크게 배치하고, 하단에 'Holiday Market' 필기체 타이틀과 기간, 메인 카피, 검은색 CTA 버튼을 순서대로 배치했다.",
+   "tone": [
+    "발랄함",
+    "겨울 시즌감",
+    "팝 감성"
+   ],
+   "target": "NCT WISH 팬덤을 포함해 연말·새해에 스킨케어를 미리 구매하려는 10~20대 소비자",
+   "why_it_hooks": "아이돌 멤버들의 밝은 단체 이미지가 한눈에 들어오고, 콘서트 응모라는 혜택과 기간 한정 문구가 구매 욕구를 함께 자극한다.",
+   "palette": [
+    {
+     "hex": "#F1F1F1",
+     "pct": 34
+    },
+    {
+     "hex": "#E0E0E4",
+     "pct": 20
+    },
+    {
+     "hex": "#F7F7F8",
+     "pct": 19
+    },
+    {
+     "hex": "#735F61",
+     "pct": 18
+    },
+    {
+     "hex": "#EEF2F5",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "261216_KR_공식몰_12월 NCT WISH 홀리데이 마켓 배너(수정3)_4. 하단 서브 배너(MO)",
+  "link_url": "https://www.numbuzin.com/board/event/read.html?no=23516&board_no=5",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "9c36d7e12bf1",
+  "brand": "넘버즈인",
+  "channel": "공식몰",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/",
+  "image_src": "https://ecimg.cafe24img.com/pg1613b12558170092/numbuzin0828/web/upload/appfiles/ZaReJam3QiELznoZeGGkMG/e9815078d9e8161e040ae737d2ee8ce5.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "498e2f69795169f6",
+  "image": "images/9c36d7e12bf1.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "홀리데이 마켓 배송 일정 안내 (제품 없음)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "2026 홀리데이 마켓 배송 일정 안내",
+    "sub": "홀리데이 마켓 기간 중 주문량 급증과 연휴 기간 택배사 물량 증가로 인해 평소보다 배송이 다소 지연될 수 있습니다. 고객님의 너그러운 양해 부탁드립니다. 보내주신 마음에 보답할 수 있도록 최대한 빠르게 출고하겠습니다.",
+    "cta": "주문해 주셔서 진심으로 감사드립니다."
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "텍스트",
+   "layout": "상단에 배송 트럭 아이콘을 두고, 중앙에 '배송 일정 안내' 제목을 가장 크게 배치한 뒤 하단 크림색 박스에 안내 문구를 정리한 구조. 핵심 키워드(주문량 급증, 택배사 물량 증가, 배송이 다소 지연될 수 있습니다)는 굵은 글씨와 노란 형광 하이라이트로 강조.",
+   "tone": [
+    "차분함",
+    "정중함",
+    "홀리데이 축제감(와인 레드·별 장식)"
+   ],
+   "target": "홀리데이 시즌에 넘버즈인 공식몰에서 주문을 완료했거나 주문을 고민 중인 고객",
+   "why_it_hooks": "짙은 와인 레드 배경과 큰 트럭 아이콘이 시선을 먼저 끌고, 배송 지연 가능성이라는 정보를 굵은 글씨와 하이라이트로 강조해 고객이 놓치지 않고 읽게 만듭니다. 제품 광고가 아닌 공지형 이미지지만 시즌 분위기로 주문 고객의 관심을 붙잡습니다.",
+   "palette": [
+    {
+     "hex": "#430208",
+     "pct": 36
+    },
+    {
+     "hex": "#F9ECE0",
+     "pct": 33
+    },
+    {
+     "hex": "#540B12",
+     "pct": 11
+    },
+    {
+     "hex": "#410106",
+     "pct": 11
+    },
+    {
+     "hex": "#A67B76",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "261222_배송안내배너_팝업",
+  "link_url": "https://numbuzin.com/#none",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6344d511983d",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.cafe24.com/web/upload/NNEditor/20261221/b96475a881e874c9753165b14e593caf.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "02acac9858983e5e",
+  "image": "images/6344d511983d.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 앰플 세럼 (제품명 판독 불가)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "모델",
+   "layout": "모델이 화면 오른쪽 중앙에서 제품을 들고 있고, 왼쪽에는 찢어진 종이 형태의 빈 여백이 넓게 배치되어 있으며, 선물상자와 별 오브젝트가 주변을 장식함.",
+   "tone": [
+    "청초",
+    "산뜻함",
+    "귀여운 감성"
+   ],
+   "target": "투명하고 맑은 피부 표현에 관심이 많은 20~30대 여성 소비자",
+   "why_it_hooks": "모델의 정면 시선과 맑은 피부 표현이 먼저 눈에 들어오고, 손에 든 제품을 보여주는 구도가 신뢰감과 제품 인지를 동시에 줍니다. 파스텔 그리드 배경과 홀로그램 선물상자·별 오브젝트가 가볍고 발랄한 분위기를 더해 시선을 머물게 합니다.",
+   "palette": [
+    {
+     "hex": "#F0F7F9",
+     "pct": 25
+    },
+    {
+     "hex": "#867472",
+     "pct": 20
+    },
+    {
+     "hex": "#F7F7F6",
+     "pct": 19
+    },
+    {
+     "hex": "#FAFBFA",
+     "pct": 19
+    },
+    {
+     "hex": "#EDEAEB",
+     "pct": 17
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=819",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "25dec2e158cb",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.cafe24.com/web/upload/NNEditor/20261217/363c06ddb2131ff9fdcf1cec9a324ed7.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "00c080028084269a",
+  "image": "images/25dec2e158cb.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 리얼 딥 마스크 시즌 연말 제품군 (히알루론산 세라마이드 / 바이오 콜라겐 딥 마스크, 수분 앰플, 크림 등)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "겨울 설원 배경 위에 제품들이 크리스마스 오너먼트처럼 줄에 매달려 공중에 떠 있고, 골드 볼이 하단에 배치되어 있으며, 글자 카피는 없고 제품 로고와 라벨만 보임",
+   "tone": [
+    "크리스마스·연말 감성",
+    "청량한 겨울",
+    "파스텔 프리미엄"
+   ],
+   "target": "연말 선물이나 겨울철 보습 케어를 찾는 20~40대 여성 소비자",
+   "why_it_hooks": "제품 용기를 크리스마스 오너먼트 형태로 매달아 연출해 기존 화장품 광고와 달리 선물 아이템처럼 보이게 합니다. 파란 설원과 파스텔 블루·핑크 톤이 대비를 이루며 시선을 자연스럽게 끌어당깁니다.",
+   "palette": [
+    {
+     "hex": "#32587B",
+     "pct": 28
+    },
+    {
+     "hex": "#8A9BB7",
+     "pct": 24
+    },
+    {
+     "hex": "#4E7395",
+     "pct": 22
+    },
+    {
+     "hex": "#D0DCEB",
+     "pct": 13
+    },
+    {
+     "hex": "#A3BED6",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/list.html?cate_no=220",
+  "slot": "메인 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "1e9697c1d461",
+  "brand": "바이오던스",
+  "channel": "공식몰",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/",
+  "image_src": "https://biodance.co.kr/web/product/tiny/202612/41ad51112df17d831561c8aaabbcb93d.jpg",
+  "collected_at": "2026-12-22",
+  "hash": "1296bd28b8b8ed70",
+  "image": "images/1e9697c1d461.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "포어 퍼펙팅 콜라겐 펩타이드 세럼 (리필 증정 세트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정·마감",
+    "secondary": [
+     "사은품",
+     "할인율 강조"
+    ]
+   },
+   "copy": {
+    "main": "X2 리필증정",
+    "sub": "금, 토, 일 주말에만!",
+    "cta": "Weekend Deal"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "제품 본품과 리필 파우치를 좌우 대각선으로 배치하고, 우상단 원형 'X2 리필증정' 배지를 최대 크기로 강조했으며, 하단에 '금, 토, 일 주말에만!' 카피와 'Weekend Deal' 타이틀을 크게 배치했다.",
+   "tone": [
+    "상큼·발랄",
+    "청량감",
+    "핑크 팝"
+   ],
+   "target": "주말에 맞춰 쇼핑하는 모공·탄력 관리에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "'X2 리필증정'이라는 큰 숫자 배지와 '주말에만'이라는 기간 한정 문구가 결합되어 즉각적인 혜택과 구매 긴박감을 전달합니다. 핑크·하늘색 그라데이션과 물방울 연출이 시선을 끌고, 사은품 박스와 물음표 선물 상자가 추가 혜택에 대한 호기심을 자극합니다.",
+   "palette": [
+    {
+     "hex": "#F0C0CC",
+     "pct": 26
+    },
+    {
+     "hex": "#FAF6F6",
+     "pct": 22
+    },
+    {
+     "hex": "#E68495",
+     "pct": 20
+    },
+    {
+     "hex": "#FCDEE5",
+     "pct": 18
+    },
+    {
+     "hex": "#CDE4F6",
+     "pct": 13
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=822",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5ca4bdcb94ce",
+  "brand": "아이소이",
+  "channel": "공식몰",
+  "source_name": "아이소이 국내 공식몰",
+  "page_url": "https://isoi.co.kr/",
+  "image_src": "https://cfront.isoi.co.kr/renewal_2026/main/popup/main_popup_20261221192703_2700.png?_=202612221405",
+  "collected_at": "2026-12-22",
+  "hash": "c1367f64242c8484",
+  "image": "images/5ca4bdcb94ce.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아이소이",
+   "product": "브라이트닝 세럼, 모이스처 Dr. 크림, 시카 올레아 세럼 (베스트 제품 3종 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사은품",
+    "secondary": [
+     "한정·마감",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "베스트 제품 1종 100% 포함!",
+    "sub": "49,000원 럭키백 추가 오픈",
+    "cta": "연말 행운 확인하기 >"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "좌측 상단에 굵은 헤드카피와 가격을 배치하고, 우측에 제품 3종을 나란히 세우며 중앙 하단의 물음표 선물상자가 럭키백 콘셉트를 시각화하는 구성",
+   "tone": [
+    "연말 축제",
+    "행운·설렘",
+    "그린 클로버 장식"
+   ],
+   "target": "연말 선물이나 자가 사용을 위해 가성비 좋은 세트를 찾는 20~40대 스킨케어 소비자",
+   "why_it_hooks": "\"49,000원\"이라는 명확한 가격과 \"베스트 제품 100% 포함\"이라는 보장 문구가 가치를 즉시 전달합니다. 물음표 선물상자와 빛나는 별, 클로버 장식이 무엇이 들었는지 궁금하게 만들어 클릭을 유도합니다.",
+   "palette": [
+    {
+     "hex": "#405544",
+     "pct": 59
+    },
+    {
+     "hex": "#95A18E",
+     "pct": 18
+    },
+    {
+     "hex": "#383C36",
+     "pct": 8
+    },
+    {
+     "hex": "#425544",
+     "pct": 8
+    },
+    {
+     "hex": "#3E5544",
+     "pct": 7
+    }
+   ]
+  },
+  "alt": "49,000원 럭키백 추가 오픈",
+  "link_url": "https://www.isoi.co.kr/event/202612/luckybag_event?tab=bag49",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "75a8a076f21d",
   "brand": "이니스프리",
   "channel": "공식몰",
@@ -585,7 +3743,56 @@
   "collected_at": "2026-12-20",
   "hash": "0698969696969696",
   "image": "images/7d2932ee2c07.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "바이오던스",
+   "product": "퍼스트 시너지 토너, 하이드로 세라놀 세럼 (2종 세트 컷)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 자체의 깔끔한 패키지 비주얼",
+    "secondary": [
+     "보습·진정 효능 키워드(Hydrating, Balancing, Calming, Soothing)",
+     "2종 세트 구성"
+    ]
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "검은 배경 위에 토너(좌)와 세럼(우)을 나란히 배치하고, 세럼을 토너보다 약간 낮게 두어 2종 세트를 한눈에 보이도록 구성함",
+   "tone": [
+    "미니멀",
+    "클린",
+    "청량한 블루"
+   ],
+   "target": "민감하거나 건조한 피부를 위해 보습과 진정 루틴을 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "검은 배경에 흰색과 블루 패키지가 대비되어 제품이 선명하게 드러나며, 화이트·블루 톤이 수분감과 진정 이미지를 직관적으로 전달합니다. 글자가 적은 깔끔한 레이아웃이 신뢰감 있는 프리미엄 스킨케어 느낌을 줍니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 74
+    },
+    {
+     "hex": "#EAEDEF",
+     "pct": 19
+    },
+    {
+     "hex": "#B0B9C0",
+     "pct": 5
+    },
+    {
+     "hex": "#000001",
+     "pct": 2
+    },
+    {
+     "hex": "#010000",
+     "pct": 0
+    }
+   ]
+  },
   "alt": "",
   "link_url": "https://biodance.co.kr/product/detail.html?product_no=353",
   "slot": "중간 배너",
@@ -2368,7 +5575,53 @@
   "collected_at": "2026-12-19",
   "hash": "01048a888c800000",
   "image": "images/f4dc1adb0d3e.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "바이오던스",
+   "product": "콜라겐 펩타이드 젤리 세럼 미스트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "분홍빛 제품을 화면 중앙에 두고 둥근 펌프 헤드가 오른쪽에 크게 놓인 단순 구성으로, 홍보 카피 없이 병 라벨 글자만 보입니다.",
+   "tone": [
+    "미니멀",
+    "핑크 컬러감",
+    "투명 질감"
+   ],
+   "target": "콜라겐 보습 세럼 미스트를 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "이미지에 판촉 문구는 없고 제품 사진만 있어 광고라기보다 제품 촬영 컷에 가깝습니다. 채destroy 핑크 색감과 둥근 펌프 헤드가 시선을 끌지만, 후킹 요소는 색감과 형태에 한정됩니다.",
+   "palette": [
+    {
+     "hex": "#8D6D65",
+     "pct": 28
+    },
+    {
+     "hex": "#742C32",
+     "pct": 23
+    },
+    {
+     "hex": "#978C7E",
+     "pct": 22
+    },
+    {
+     "hex": "#B5B1A7",
+     "pct": 15
+    },
+    {
+     "hex": "#E1E4E3",
+     "pct": 12
+    }
+   ]
+  },
   "alt": "",
   "link_url": "https://biodance.co.kr/board/product/read.html?no=53104&board_no=4",
   "slot": "중간 배너",
