@@ -1,5 +1,1064 @@
 [
  {
+  "id": "9d04d4ecd82c",
+  "brand": "클리오",
+  "channel": "공식몰",
+  "source_name": "클럽클리오 국내 공식몰",
+  "page_url": "https://clubclio.co.kr/",
+  "image_src": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/958777773_18483938842184669_6529249800410468964_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qSQUrfEsvpQQ7kNvwFpcbxJ&_nc_oc=Adr8NgAu_MXYTRfxsNqxxBGZ7C-JAZsFVlCUoPwnKbpbrgtRVjBjlzr7_SyQMb0RaqY&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Oeh66kRyT4ha7vYZcG7w1g&_nc_tpa=Q5bMBQJKyOqEcdlDS_ckCxDoOH8E-hWNPbMWeMuYiP7T0hWEx3kcQhbtHvDJj6pSdzJbnEjC2Y2E9OOfng&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQVysRXs1B50Wc6hDUNEIk4OEWrB6-utEdTZgx2pQzosRA&oe=6B33FAC2",
+  "collected_at": "2026-12-26",
+  "hash": "373a0d8f2b2b2d50",
+  "image": "images/9d04d4ecd82c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "클리오",
+   "product": "클리오 크리스마스 한정 하이라이터·프레스드 파우더·쿠션 퍼프 라인업 (Merry Christmas 에디션)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "Merry Christmas",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "잔디 배경 위에 퍼프, 쿠션형 파우더, 하이라이터 제품을 크리스마스트리 모양으로 배열하고 맨 위에 노란 별을 얹었으며, 상단 중앙에 빨간 'Merry Christmas' 문구를 배치함",
+   "tone": [
+    "크리스마스 시즌감",
+    "파스텔·펄 감성",
+    "유쾌한 연말 무드"
+   ],
+   "target": "연말 파티·홀리데이 메이크업에 관심 있는 20~30대 여성 소비자",
+   "why_it_hooks": "초록 잔디 위에 제품을 트리 형태로 배열한 발상이 한눈에 크리스마스를 떠올리게 해 시선을 붙잡습니다. 파스텔 톤 제품들이 한 화면에 모여 있어 시즌 한정 컬렉션이라는 인상도 줍니다.",
+   "palette": [
+    {
+     "hex": "#8BA36E",
+     "pct": 31
+    },
+    {
+     "hex": "#A9BA87",
+     "pct": 23
+    },
+    {
+     "hex": "#6F794C",
+     "pct": 21
+    },
+    {
+     "hex": "#F2ECE7",
+     "pct": 16
+    },
+    {
+     "hex": "#D2D3B2",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.instagram.com/reel/DhW-h3bBtee/",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "79c32aa2ff1f",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 미국 공식몰",
+  "page_url": "https://medicube.us/products/pdrn-pink-peptide-cream",
+  "image_src": "https://medicube.us/products/pdrn-pink-peptide-cream",
+  "collected_at": "2026-12-26",
+  "hash": "032ace9d2e4d1d1c",
+  "image": "images/79c32aa2ff1f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "PDRN 핑크 히알루로닉 모이스처라이징 크림 (PDRN Pink Hyaluronic Moisturizing Cream)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "리뷰·랭킹",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "PDRN Pink Hyaluronic Moisturizing Cream",
+    "sub": "PDRN(Sodium DNA) Soothing and glowing / Hyaluronic Acid Moisturizing all over the skin",
+    "cta": "Dedicated to real results"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "제품",
+   "layout": "핑크 튜브 제품을 손에 들거나 화면 중앙에 배치하고, 박스와 라벨의 성분명(PDRN, Hyaluronic Acid)을 작은 텍스트로 함께 노출하는 구성. 상단에 메디큐브 로고와 제품명을 배치.",
+   "tone": [
+    "청초함",
+    "사실적 후기",
+    "핑크 감성"
+   ],
+   "target": "촉촉하고 맑은 피부 광채를 원하며, 성분과 실사용 후기를 함께 확인하는 20~40대 여성 소비자",
+   "why_it_hooks": "채도 낮은 실사용 사진 속 연핑크 튜브가 일상 맥락에서 자연스럽게 보여 광고 같지 않은 신뢰감을 줍니다. 'PDRN(Sodium DNA)'이라는 성분명이 라벨에 명확히 노출되어 궁금증을 유발합니다.",
+   "pdp": {
+    "first_screen_hook": "핑크 튜브 크림을 손에 든 실사용 컷과 'PDRN Pink Hyaluronic Moisturizing Cream' 제품명으로 성분 기반 기대감을 먼저 전달합니다.",
+    "sections": [
+     {
+      "name": "첫 화면 제품 소개",
+      "role": "공감 후킹",
+      "copy": "medicube PDRN Pink Peptide Cream / PDRN(Sodium DNA) Soothing and glowing / 5 Types Peptide Complex",
+      "share": 12
+     },
+     {
+      "name": "제품 다각도 컷",
+      "role": "제품 신뢰 형성",
+      "copy": "Dedicated to real results / 50ml / 1.69 fl. oz.",
+      "share": 18
+     },
+     {
+      "name": "성분 설명 - 박스 라벨",
+      "role": "근거 제시",
+      "copy": "PDRN(Sodium DNA) Soothing and glowing / Hyaluronic Acid Moisturizing all over the skin",
+      "share": 20
+     },
+     {
+      "name": "제품 박스 실사용 컷",
+      "role": "사회적 증거",
+      "copy": "medicube / PDRN PINK HYALURONIC MOISTURIZING CREAM",
+      "share": 22
+     },
+     {
+      "name": "박스 측면 정보",
+      "role": "구매 결정",
+      "copy": "50 ml / 1.69 fl. oz. / Dedicated to real results",
+      "share": 18
+     },
+     {
+      "name": "클로징 제품 컷",
+      "role": "행동 유도",
+      "copy": "medicube PDRN Pink Hyaluronic Moisturizing Cream",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#C0BAB3",
+     "pct": 29
+    },
+    {
+     "hex": "#AE9FAB",
+     "pct": 22
+    },
+    {
+     "hex": "#3D3530",
+     "pct": 21
+    },
+    {
+     "hex": "#776B7E",
+     "pct": 16
+    },
+    {
+     "hex": "#B57C7F",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "medicube PDRN Hyaluronic Moisturizing Cream | Uneven Skin Tone & Pores",
+  "height_px": 9137,
+  "link_url": "https://medicube.us/products/pdrn-pink-peptide-cream",
+  "region": "미국",
+  "category": "화장품"
+ },
+ {
+  "id": "873fda987180",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=599&cate_no=83&display_group=1",
+  "image_src": "https://anua.kr/product/detail.html?product_no=599&cate_no=83&display_group=1",
+  "collected_at": "2026-12-26",
+  "hash": "1f2f150f25191941",
+  "image": "images/873fda987180.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "레티놀 0.3 나이아신 리뉴잉 세럼 (레티놀 라인 구성 상품)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "한정수량 특가",
+    "secondary": [
+     "55% 할인",
+     "재고 소진 시 품절",
+     "레티놀 #모공 #탄력"
+    ]
+   },
+   "copy": {
+    "main": "한정수량 특가",
+    "sub": "# 레티놀 #모공탄력 / 재고 소진 시 품절 / 해당 특가는 유통기한임박 상품으로, 유통기한으로 인한 교환 및 환불이 불가합니다. 상품별 유통기한을 확인 후 신중히 구매해 주세요",
+    "cta": "특가 가격 확인 (17,500원 / 19,800원 / 15,900원)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 대형 '한정수량 특가' 타이포와 제품 3종 중앙 배치, 우하단 55% 원형 뱃지로 할인율 강조. 하단 상품 리스트는 2열 카드 구조로 할인율 화살표·정상가·특가를 계층화",
+   "tone": [
+    "긴급함",
+    "프리미엄 다크",
+    "임팩트"
+   ],
+   "target": "모공·탄력 고민이 있어 레티놀 입문 또는 재구매를 고려하면서 가격 혜택에 민감한 20~40대 여성",
+   "why_it_hooks": "어두운 퍼플 배경 위에 빛나는 대형 타이포와 형광 옐로 55% 뱃지가 대비를 이뤄 즉시 시선을 끕니다. '한정수량'과 '재고 소진 시 품절' 문구가 구매 긴급성을 자극합니다.",
+   "pdp": {
+    "first_screen_hook": "어두운 퍼플 배경 위 빛나는 '한정수량 특가' 대형 타이포와 형광 옐로 55% 뱃지가 즉시 시선을 잡습니다.",
+    "sections": [
+     {
+      "name": "메인 배너 (한정 특가)",
+      "role": "공감 후킹",
+      "copy": "# 레티놀 #모공탄력 / 한정수량 특가 / 55%",
+      "share": 30
+     },
+     {
+      "name": "특가 안내 헤더 및 카테고리 탭",
+      "role": "긴급성 강조",
+      "copy": "재고 소진 시 품절 / 레티놀 · #모공 #탄력 #집중 케어",
+      "share": 10
+     },
+     {
+      "name": "유통기한 고지",
+      "role": "조건 고지",
+      "copy": "유통기한임박 상품, 교환·환불 불가, 유통기한 확인 후 구매",
+      "share": 8
+     },
+     {
+      "name": "상품별 특가 카드",
+      "role": "구매 결정",
+      "copy": "레티놀 세럼 55% 17,500원 / 레티놀 나이트 크림 53% 19,800원 / 레티놀 카페인 아이크림 53% 15,900원",
+      "share": 52
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#040106",
+     "pct": 29
+    },
+    {
+     "hex": "#672986",
+     "pct": 22
+    },
+    {
+     "hex": "#28053B",
+     "pct": 21
+    },
+    {
+     "hex": "#EDF0D7",
+     "pct": 15
+    },
+    {
+     "hex": "#CCB7CA",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "ANUA | 레티놀 0.3 나이아신 리뉴잉 세럼",
+  "height_px": 3862,
+  "link_url": "https://anua.kr/product/detail.html?product_no=599&cate_no=83&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b68a2ce8e515",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2279",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2279",
+  "collected_at": "2026-12-26",
+  "hash": "2d55e4a192fccc08",
+  "image": "images/b68a2ce8e515.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 세럼 (리뉴얼)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "랭킹·수상",
+    "secondary": [
+     "리뷰·랭킹",
+     "성분·효능",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "3천만 병으로 쌓아 올린 수분 세럼의 기준 1등 토리든 다이브인 세럼",
+    "sub": "모두가 말하는 속보습, 피부는 정말 느끼고 있을까요? / 더 깊이, 더 오래 유지되는 수분감! / 누적 생산량 0개 돌파!",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 리뉴얼 안내와 패키지 비교를 두고, 중단에 '1등' 헤드카피와 수상 목록, 하단에 대형 제품병과 '1' 오브제를 배치한 세로 긴 구성",
+   "tone": [
+    "청량",
+    "신뢰감",
+    "기술적"
+   ],
+   "target": "수분 부족과 건조함에 민감하며 검증된 인기 수분 세럼을 찾는 20~30대 여성",
+   "why_it_hooks": "파란 수분 비주얼과 대형 '1' 오브제가 즉시 청량한 수분감과 1등 이미지를 전달합니다. 노란 하이라이트 박스의 '3천만 병', '0개 돌파' 숫자가 신뢰도 높은 사회적 증거로 시선을 붙잡습니다.",
+   "pdp": "{\"first_screen_hook\": \"리뉴얼 안내 아래 '3천만 병'과 '1등 토리든 다이브인 세럼' 대형 헤드카피, 파란 '1' 오브제와 제품병이 한 화면에 들어와 1등 수분 세럼 이미지를 즉시 전달합니다.\", \"sections\": [{\"name\": \"리뉴얼 안내\", \"role\": \"신뢰 확보\", \"copy\": \"다이브인 세럼 패키지 디자인과 성분이 업그레이드되었습니다. 리뉴얼된 정품으로 발송됩니다.\", \"share\": 6}, {\"name\": \"메인 헤드라인·랭킹\", \"role\": \"사회적 증거\", \"copy\": \"3천만 병으로 쌓아 올린 수분 세럼의 기준 1등 토리든 다이브인 세럼 / 2026~2023 올리브영 어워즈 수상 / 누적 생산량 0개 돌파!\", \"share\": 20}, {\"name\": \"공감 후킹\", \"role\": \"공감 후킹\", \"copy\": \"모두가 말하는 속보습, 피부는 정말 느끼고 있을까요?\", \"share\": 10}, {\"name\": \"차별점 설명\", \"role\": \"해결책 제시\", \"copy\": \"속보습이 채워진 순간을 피부가 먼저 인식할 수 있도록 속보습 시그널까지 설계했습니다.\", \"share\": 14}, {\"name\": \"기술 비교 이미지\", \"role\": \"근거\", \"copy\": \"속보습 '전달'에만 집중 vs 속보습 '시그널'까지 설계\", \"share\": 10}, {\"name\": \"업그레이드 성분 소개\", \"role\": \"성분 근거\", \"copy\": \"토리든만의 업그레이드된 독자 설계 성분을 담아 더 깊이, 더 오래 유지되는 수분감!\", \"share\": 6}, {\"name\": \"기능 스펙\", \"role\": \"근거\", \"copy\": \"NEW 다이브인 세럼: 5D HA 저분자 히알루론산 2배 강화, 독자 설계 성분 T-Percent 5D H.A. Complex, 속수분 충전 42.79% 강화, 수분 불균형 개선, 3중 피부 부스팅(수분밀도·모공·광채 개선)\", \"share\": 26}, {\"name\": \"마무리 제품 컷\", \"role\": \"브랜드 각인\", \"copy\": \"제품 디테일 이미지(텍스트 없음)\", \"share\": 8}]",
+   "palette": [
+    {
+     "hex": "#8DC7EC",
+     "pct": 27
+    },
+    {
+     "hex": "#C8E8F9",
+     "pct": 26
+    },
+    {
+     "hex": "#4D90CF",
+     "pct": 22
+    },
+    {
+     "hex": "#FFFFFA",
+     "pct": 19
+    },
+    {
+     "hex": "#F2F4ED",
+     "pct": 6
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 6925,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2279",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5918bed8baf6",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=367",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=367",
+  "collected_at": "2026-12-26",
+  "hash": "4cc4c0c09cbce0e8",
+  "image": "images/5918bed8baf6.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 밸런스풀 시카 컨트롤 마스크",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "트러블 진정",
+    "secondary": [
+     "성분·효능",
+     "인증·임상"
+    ]
+   },
+   "copy": {
+    "main": "10분 진정 밀착 케어! 밸런스풀 시카 컨트롤 마스크",
+    "sub": "트러블을 잠재우는 진정 한 장! #트러블 차단마스크",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 말풍선형 고민 공감 문구를 배치하고, 중간에 '10분 진정 밀착 케어' 헤드카피와 제품명을 크게 올린 뒤, 하단으로 갈수록 제품 파우치와 시카 성분 이미지를 크게 보여주는 세로 스크롤 구조.",
+   "tone": [
+    "청량·진정",
+    "신뢰·임상 기반",
+    "깔끔·미니멀"
+   ],
+   "target": "트러블과 피지로 인해 피부가 예민해지고 빠른 진정과 재발 방지를 원하는 10~30대 트러블성 피부 사용자",
+   "why_it_hooks": "상단 말풍선이 '트러블 진정', '재발 방지' 같은 고민을 그대로 말해 자기 얘기처럼 느끼게 하고, 초록 그라데이션과 큰 제품명 타이포가 한 화면에서 해결책을 즉시 보여줍니다.",
+   "pdp": {
+    "first_screen_hook": "'피부를 빠르게 진정시키고 싶어요' 말풍선 고민 공감으로 시작해 '10분 진정 밀착 케어' 헤드카피로 해결책을 제시한다.",
+    "sections": [
+     {
+      "name": "고민 공감 말풍선",
+      "role": "공감 후킹",
+      "copy": "피부를 빠르게 진정시키고 싶어요 / 트러블 원인인 피지 조절을 도와주는 제품이 필요해요 / 트러블이 반복되지 않게 도와줄 수 있는 제품 없을까요?",
+      "share": 12
+     },
+     {
+      "name": "헤드카피·제품 소개",
+      "role": "해결책 제시",
+      "copy": "갑자기 생긴 피부 위 트러블을 빠르게 진정하고 싶을 땐? 10분 진정 밀착 케어! 밸런스풀 시카 컨트롤 마스크",
+      "share": 12
+     },
+     {
+      "name": "핵심 특징 요약",
+      "role": "근거",
+      "copy": "5D 복합 시카+나이아신아마이드 / 여드름성 피부 사용 적합 / 트러블 진정",
+      "share": 8
+     },
+     {
+      "name": "임상 표기 및 고지",
+      "role": "근거",
+      "copy": "여드름성 피부 사용 적합(논코메도제네) 인체적용시험 완료, 트러블 부위 피부 진정 인체적용시험 완료, 프로랩 피부임상연구센터, 20명",
+      "share": 6
+     },
+     {
+      "name": "체크포인트",
+      "role": "공감 후킹",
+      "copy": "트러블을 빠르게 진정시키고 싶을 때 / 피부 트러블을 케어하고 싶을 때 / 트러블의 원인, 피지를 케어하고 싶을 때 / 트러블로 인해 피부가 예민하고 민감해졌을 때",
+      "share": 10
+     },
+     {
+      "name": "브랜드 무드 & 제품 클로즈업",
+      "role": "브랜드 신뢰",
+      "copy": "YOUR SKIN IS OUR PLANET / Torriden BALANCEFUL Control Mask / 트러블 진정",
+      "share": 14
+     },
+     {
+      "name": "문제 해결 메시지",
+      "role": "해결책 제시",
+      "copy": "피부 위 민감 트러블 고민! 예민해지기 전에 빠르게 방어! #트러블차단마스크 #진정보호막 / 5D 복합 시카와 나이아신아마이드로 과잉 피지 케어와 피부 진정에 도움",
+      "share": 12
+     },
+     {
+      "name": "성분 설명",
+      "role": "근거",
+      "copy": "토리든만의 2배 진정 5D 복합 시카 콤플렉스 / 티퍼센트 카밍 콤플렉스: 아시아틱애씨드, 마데카소사이드, 마데카식애씨드, 아시아티코사이드",
+      "share": 14
+     },
+     {
+      "name": "제품 스펙·CTA",
+      "role": "행동 유도",
+      "copy": "<UNKNOWN>",
+      "share": 10
+     }
+    ]
+   },
+   "proofs": {
+    "임상 시험": true,
+    "성분 설명": true,
+    "비포애프터": false,
+    "리뷰 캡처": false,
+    "수상·랭킹": false,
+    "전문가 추천": false,
+    "인증 마크": false,
+    "모델·셀럽": false
+   },
+   "palette": [
+    {
+     "hex": "#E0F0D8",
+     "pct": 24
+    },
+    {
+     "hex": "#AEDAB1",
+     "pct": 23
+    },
+    {
+     "hex": "#6FAF7B",
+     "pct": 23
+    },
+    {
+     "hex": "#F1F6E9",
+     "pct": 17
+    },
+    {
+     "hex": "#FAFCF7",
+     "pct": 14
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 10082,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=367",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "779712e41ecc",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=416",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=416",
+  "collected_at": "2026-12-26",
+  "hash": "4d8ddf7ff090ca8f",
+  "image": "images/779712e41ecc.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 글로우 미스트",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "사용 전후 비교와 '촉촉하게 빛나는 물빛 광채' 콘셉트",
+    "secondary": [
+     "공감형 말풍선 고민 제시",
+     "임상 시험 표기",
+     "쿨링 진정 효과",
+     "저분자 히알루론산"
+    ]
+   },
+   "copy": {
+    "main": "뿌릴수록 촉촉하게 빛나는 수분 광채",
+    "sub": "속부터 촉촉하게 차오르는 물 머금은 듯 영롱한 수분 광채 케어!",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 건조 고민을 말풍선으로 나열한 뒤, 중단에 제품명과 임상 표기, 하단에 물방울 연출과 제품컷을 세로로 배치하며 파란 물결 톤을 일관되게 유지함",
+   "tone": [
+    "청량",
+    "촉촉",
+    "투명감"
+   ],
+   "target": "건조하고 푸석한 피부로 수분 광채를 원하는 20~30대 여성",
+   "why_it_hooks": "말풍선으로 건조 고민을 먼저 공감하게 만든 뒤 물방울과 물빛 광채 연출을 이어 보여줘 시선을 끕니다. 파란 색감이 전 섹션에서 유지되어 청량한 인상을 강하게 남깁니다.",
+   "pdp": {
+    "first_screen_hook": "푸석하고 건조한 피부를 말풍선 고민으로 제시해 공감을 유도하는 첫 화면",
+    "sections": [
+     {
+      "name": "건조 고민 공감",
+      "role": "공감 후킹",
+      "copy": "피부 수분이 금방 날아가서 건조하고 푸석해요 / 번들거리는 유분광이 아닌 촉촉하게 표현되는 광채가 필요해요! / 열감이 느껴져 피부가 건조하고 들떠요 / 건조할 때마다 속수분을 채워주고 싶어요!",
+      "share": 12
+     },
+     {
+      "name": "문제 재정의와 제품 소개",
+      "role": "해결책 제시",
+      "copy": "푸석하고 건조한 피부에 수분 충전이 필요하다면? / 속부터 촉촉하게 차오르는 물 머금은 듯 영롱한 수분 광채 케어! / 다이브인 글로우 미스트",
+      "share": 8
+     },
+     {
+      "name": "임상 근거 표기",
+      "role": "근거",
+      "copy": "1) 민감성 피부 자극 인체적용시험 완료 (30명) / 2) 즉각적 피부 감/속 수분 개선 인체적용시험 완료 (20명) / 3) 즉각적 피부 온도 감소(쿨링) 인체적용시험 완료 (20명)",
+      "share": 5
+     },
+     {
+      "name": "핵심 효능 요약",
+      "role": "해결책 제시",
+      "copy": "#물빛광채미스트 / 뿌릴수록 촉촉하게 빛나는 수분 광채 / 겉+속 수분 충전 · 산뜻촉촉 수분 광채 · 쿨링 진정",
+      "share": 10
+     },
+     {
+      "name": "제형 차별점",
+      "role": "차별화 설명",
+      "copy": "무겁고 번들거리는 오일 광? 촉촉함만 쌓이는 산뜻한 수분 광채",
+      "share": 6
+     },
+     {
+      "name": "성분 설명",
+      "role": "근거",
+      "copy": "피부 보습과 장벽에 도움을 주는 세라마이드를 수분 에센스에 균일하게 분산시켜 속부터 채운 수분이 날아가지 않게 잡아줘요",
+      "share": 8
+     },
+     {
+      "name": "비포애프터",
+      "role": "사회적 증거",
+      "copy": "사용 전 / 글로우 미스트 사용 후 (이해를 돕기 위한 이미지, 원료적 특성에 한함, 개인차 있음)",
+      "share": 10
+     },
+     {
+      "name": "브랜드 철학",
+      "role": "브랜드 신뢰",
+      "copy": "YOUR SKIN IS OUR PLANET / Torriden DIVE IN Glow Mist",
+      "share": 11
+     },
+     {
+      "name": "제품 클로즈업",
+      "role": "행동 유도",
+      "copy": "Torriden DIVE IN Glow Mist / Low Molecular Hyaluronic Acid",
+      "share": 20
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#88CAF4",
+     "pct": 32
+    },
+    {
+     "hex": "#AADAF9",
+     "pct": 25
+    },
+    {
+     "hex": "#65ABD6",
+     "pct": 16
+    },
+    {
+     "hex": "#F9FCFE",
+     "pct": 15
+    },
+    {
+     "hex": "#DDEEFA",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 7182,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=416",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "df51856c9cd6",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=45",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=45",
+  "collected_at": "2026-12-26",
+  "hash": "dc276f31110b3bf0",
+  "image": "images/df51856c9cd6.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "노니 리페어 크림 50ml (더 리얼 노니 에너지 리페어 크림)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "노니에너지 독자성분 + 비자극성 임상 결과",
+    "secondary": [
+     "첫 구매 사은품(노니 앰플 마스크 시트)",
+     "비포애프터 보습 효과",
+     "피부 고민 공감(물리적·화학적 자극, 민감 피부, 수분 손실)",
+     "실사용 후기 및 후기 적립금 안내"
+    ]
+   },
+   "copy": {
+    "main": "노니에너지®",
+    "sub": "노니 열매 추출물 + 노니씨 오일로 구성된 셀리맥스의 독자성분",
+    "cta": "후기 적립금 안내 (텍스트후기 ₩500, 포토후기 ₩1,000 / ₩2,000)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 사은품 구성 제품컷 후 피부 고민 공감 텍스트와 비포애프터, 성분·임상 근거를 세로로 이어 배치하고 후기 안내로 마무리",
+   "tone": [
+    "클린",
+    "신뢰·과학적",
+    "자연 친화(노니·로즈마리)"
+   ],
+   "target": "건조하거나 자극에 민감해 저자극 보습 크림을 찾는 20~40대 여성 피부 고민층",
+   "why_it_hooks": "흰색 튜브와 연두빛 제스처 컷이 깔끔하게 시선을 끌고, 사은품 구성을 첫 화면에 내세워 구매 혜택을 즉시 인지시킵니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 위 노니 크림 튜브와 '사은품' 마스크 시트를 나란히 보여주어 첫 구매 혜택을 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "첫 화면 사은품 구성",
+      "role": "구매 유도",
+      "copy": "GIFT / 노니 앰플 마스크 사은품",
+      "share": 8
+     },
+     {
+      "name": "제품 연출 컷",
+      "role": "제품 인지",
+      "copy": "celimax 튜브에서 흘러나오는 크림 질감",
+      "share": 5
+     },
+     {
+      "name": "피부 고민 공감",
+      "role": "공감 후킹",
+      "copy": "일상에서 겪는 물리적 자극 / 관리 후 걱정되는 화학적 자극 / 뭘 써도 불안한 민감 피부 / 영양부족으로 흐트러진 피부 / 피부 노화를 부르는 수분 손실",
+      "share": 10
+     },
+     {
+      "name": "비포애프터",
+      "role": "효과 증명",
+      "copy": "before / after 보습 시연",
+      "share": 8
+     },
+     {
+      "name": "핵심 성분 소개",
+      "role": "해결책 제시",
+      "copy": "노니에너지® 노니 열매 추출물 + 노니씨 오일로 구성된 셀리맥스의 독자성분",
+      "share": 10
+     },
+     {
+      "name": "제형·사용감 연출",
+      "role": "감성 어필",
+      "copy": "촉촉하게 펴 바르는 크림 연출 컷",
+      "share": 12
+     },
+     {
+      "name": "임상·인증 근거",
+      "role": "신뢰 근거",
+      "copy": "기능성화장품 심사 제외 품목 보고서 / 인체적용시험 결과: 일차자극 측면 비자극성 제품으로 판단",
+      "share": 14
+     },
+     {
+      "name": "제품 패키지",
+      "role": "제품 확인",
+      "copy": "The Real Noni Energy Repair Cream 50ml",
+      "share": 6
+     },
+     {
+      "name": "보태니컬 무드 컷",
+      "role": "브랜드 무드",
+      "copy": "로즈마리 등 식물 이미지",
+      "share": 4
+     },
+     {
+      "name": "리뷰 및 후기 혜택",
+      "role": "사회적 증거·행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 ₩500 / 포토후기 ₩1,000 / 포토후기(200자+사진) ₩2,000",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#E1E4E4",
+     "pct": 40
+    },
+    {
+     "hex": "#F9FAFC",
+     "pct": 30
+    },
+    {
+     "hex": "#EAECEB",
+     "pct": 13
+    },
+    {
+     "hex": "#97A494",
+     "pct": 11
+    },
+    {
+     "hex": "#F8FAFB",
+     "pct": 6
+    }
+   ]
+  },
+  "page_title": "노니 리페어 크림 50ml",
+  "height_px": 12309,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=45",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "d4d80502c381",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=58",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=58",
+  "collected_at": "2026-12-26",
+  "hash": "cc9696e023238bf7",
+  "image": "images/d4d80502c381.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "듀얼배리어 스킨웨어러블 크림 50ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상·인체적용시험 근거",
+    "secondary": [
+     "성분·효능",
+     "모델·셀럽",
+     "리뷰·랭킹",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "듀얼배리어 스킨웨어러블 크림",
+    "sub": "FOR SENSITIVE / DRY SKIN",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다."
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 단독 컷을 크게 배치하고, 이어서 모델컷·세라마이드 성분 도식·임상시험 결과 문서를 세로로 나열해 근거를 쌓는 구조",
+   "tone": [
+    "클린",
+    "미니멀",
+    "신뢰감"
+   ],
+   "target": "건조하고 예민한 피부를 가진 20~40대 여성 소비자로, 자극 없는 보습 크림을 찾는 사람",
+   "why_it_hooks": "흰색·회색 무채색 톤의 미니멀한 제품 컷이 피부 자극 고민 가진 소비자의 시선을 끌고, 임상시험 결과 수치와 문서 이미지가 신뢰 근거를 제공합니다.",
+   "pdp": {
+    "first_screen_hook": "회색 튜브 제품을 흰 배경 중앙에 단독으로 배치해 '민감·건조 피부용' 제품이라는 점을 바로 인지시킵니다.",
+    "sections": [
+     {
+      "name": "제품 첫 컷·사용 연출",
+      "role": "제품 소개",
+      "copy": "DUAL BARRIER SKIN WEARABLE CREAM 50ml FOR SENSITIVE / DRY SKIN",
+      "share": 8
+     },
+     {
+      "name": "토너 세트 연출",
+      "role": "라인업 제안",
+      "copy": "DUAL BARRIER CREAMY TONER",
+      "share": 5
+     },
+     {
+      "name": "모델 공감 컷",
+      "role": "공감 후킹",
+      "copy": "(카피 없음, 모델 사진)",
+      "share": 6
+     },
+     {
+      "name": "고민 공감",
+      "role": "공감 후킹",
+      "copy": "피부 고민 아이콘(자극·건조 표현)",
+      "share": 6
+     },
+     {
+      "name": "성분 설명",
+      "role": "해결책 제시",
+      "copy": "세라마이드·아쿠아타이드 피부 장벽 도식",
+      "share": 8
+     },
+     {
+      "name": "성분 작동 원리",
+      "role": "근거",
+      "copy": "Ceramide 5-AP 수분 전달",
+      "share": 5
+     },
+     {
+      "name": "임상시험 결과",
+      "role": "근거",
+      "copy": "4주 사용 후 피부 진정 효과 있음, 24시간 첩포 결과 무자극",
+      "share": 12
+     },
+     {
+      "name": "비자극 인체적용시험",
+      "role": "근거",
+      "copy": "결론: 인체 피부 일차자극 측면에서 비자극성 제품으로 판단",
+      "share": 10
+     },
+     {
+      "name": "사용 전후 수치 그래프",
+      "role": "비포애프터",
+      "copy": "사용 전 / 1회 사용 직후 / 사용 72시간 후",
+      "share": 6
+     },
+     {
+      "name": "임상 결과 요약 문서",
+      "role": "근거",
+      "copy": "4주 사용 후 경표피수분손실량, 피부 수분 장벽, 피부 거칠기, 모공, 붉은기 환화 효과 있음",
+      "share": 7
+     },
+     {
+      "name": "제품 패키지",
+      "role": "구매 결정",
+      "copy": "DUAL BARRIER SKIN WEARABLE CREAM 50ml FOR SENSITIVE / DRY SKIN",
+      "share": 5
+     },
+     {
+      "name": "사용감 연출",
+      "role": "구매 결정",
+      "copy": "(카피 없음, 크림 도포 연출)",
+      "share": 6
+     },
+     {
+      "name": "무드 컷 및 키워드",
+      "role": "브랜드 무드",
+      "copy": "sensitive / dry skin / dual barrier",
+      "share": 6
+     },
+     {
+      "name": "후기 리워드 안내",
+      "role": "사회적 증거·행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 ₩500 / 포토후기 ₩1,000 / ₩2,000",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F9FAFF",
+     "pct": 42
+    },
+    {
+     "hex": "#C2C4CB",
+     "pct": 39
+    },
+    {
+     "hex": "#937A6F",
+     "pct": 16
+    },
+    {
+     "hex": "#CED0D6",
+     "pct": 2
+    },
+    {
+     "hex": "#FAFBFF",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "듀얼배리어 스킨웨어러블 크림 50ml",
+  "height_px": 17801,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=58",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3a56f5aad30a",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=567",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=567",
+  "collected_at": "2026-12-26",
+  "hash": "c0c4e4614982070d",
+  "image": "images/3a56f5aad30a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 리얼 딥 마스크 시트 (40매 구성, 4종 이상 라인업)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "사은품",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "비밀특가 곧 종료!",
+    "sub": "-65,500원 할인",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 여러 종의 제품 박스를 계단식으로 배치하고, 하단 중앙에 '비밀특가 곧 종료!' 경고 문구와 '-65,500원 할인' 알약형 뱃지를 가장 크게 배치함. 우측 상단에 콜라겐 젤 토너 패드 사은품을 별도 카드로 병치함.",
+   "tone": [
+    "파스텔",
+    "미니멀",
+    "긴박감"
+   ],
+   "target": "시트마스크를 꾸준히 구매하며 특가·구성 혜택에 민감한 20~40대 여성 소비자",
+   "why_it_hooks": "경고 아이콘과 '곧 종료'라는 마감 문구가 즉시 구매를 재촉하고, 검정 알약 뱃지 안의 핑크 할인 금액이 대비를 이뤄 첫눈에 혜택이 읽힙니다. 파스텔 톤 제품 박스 라인업은 배경의 핑크 그라데이션과 어우러져 브랜드 이미지를 부드럽게 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "경고 아이콘과 '비밀특가 곧 종료!' 문구, 그리고 '-65,500원 할인' 뱃지가 제품 박스 라인업 위에서 가장 크게 보여 즉시 혜택과 마감 긴박감을 전달합니다.",
+    "sections": [
+     {
+      "name": "특가 오퍼 헤더",
+      "role": "구매 결정",
+      "copy": "비밀특가 곧 종료! -65,500원 할인",
+      "share": 15
+     },
+     {
+      "name": "제품 라인업 소개",
+      "role": "해결책 제시",
+      "copy": "REFRESHING SEA KELP / HYDRO-CERAMIDE / RADIANT VITA NIACINAMIDE / BIO COLLAGEN / REJUVENATING CAVIAR PDRN REAL DEEP MASK",
+      "share": 15
+     },
+     {
+      "name": "사은품 안내",
+      "role": "구매 결정",
+      "copy": "COLLAGEN GEL TONER PADS 사은품 (5종 컬러 패드)",
+      "share": 5
+     },
+     {
+      "name": "제품 박스 디자인 컷",
+      "role": "브랜드 신뢰",
+      "copy": "Biodance 로고 및 제품별 컬러 박스 (4 SHEETS x 1.19 oz (34 g), NET WT. 4.79 oz (136 g))",
+      "share": 15
+     },
+     {
+      "name": "제품 단면 컷",
+      "role": "해결책 제시",
+      "copy": "패키지 시트 단독 컷 (투명 딥 마스크 형태)",
+      "share": 10
+     },
+     {
+      "name": "개별 시트 파우치 컷",
+      "role": "근거",
+      "copy": "REJUVENATING CAVIAR PDRN REAL DEEP MASK / Rejuvenating, Revitalizing, Vitalizing / NET WT. 1.19 oz (34 g)",
+      "share": 15
+     },
+     {
+      "name": "구성 수량 강조",
+      "role": "구매 결정",
+      "copy": "40매",
+      "share": 10
+     },
+     {
+      "name": "제품 세부 정보 및 원료",
+      "role": "근거",
+      "copy": "성분 키워드(히알루론산, 세라마이드, 니아신아마이드, 콜라겐, 캐비어 PDRN 등)가 박스 측면에 표기됨",
+      "share": 15
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#EDE0E2",
+     "pct": 33
+    },
+    {
+     "hex": "#F6F5F3",
+     "pct": 21
+    },
+    {
+     "hex": "#F6EFEE",
+     "pct": 18
+    },
+    {
+     "hex": "#FEFBFD",
+     "pct": 16
+    },
+    {
+     "hex": "#A0919C",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 6020,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=567",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "0a81ea803cd3",
   "brand": "이니스프리",
   "channel": "공식몰",
@@ -20207,7 +21266,53 @@
   "collected_at": "2026-12-16",
   "hash": "7d344d4d4d4f8783",
   "image": "images/835dac7d41b4.jpg",
-  "analysis": null,
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "이니스프리",
+   "product": "빅세일 결제 혜택 (네이버페이·신한카드·삼성카드·롯데카드·하나카드)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "결제 수단별 혜택 안내 (빅세일 결제 연동)",
+    "secondary": []
+   },
+   "copy": {
+    "main": "빅세일",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "배너형",
+   "visual_focus": "텍스트",
+   "layout": "어두운 우주 배경 위에 결제사 5개 카드를 가로 일렬로 배치하고, 각 카드에 로고와 결제사명을 넣은 구조",
+   "tone": [
+    "이벤트 강조",
+    "우주·별빛 무드",
+    "깔끔한 정보 전달"
+   ],
+   "target": "빅세일 기간에 할인 혜택이 큰 결제 수단을 찾는 온라인 쇼핑 고객",
+   "why_it_hooks": "어두운 우주 배경과 반짝이는 별 장식이 '빅세일' 로고를 돋보이게 하고, 색이 뚜렷한 결제사 카드 5개가 한눈에 들어와 혜택 비교를 유도합니다. 다만 이 이미지는 제품 홍보가 아닌 결제 혜택 안내 배너이므로 이니스프리 제품 광고로 보기는 어렵습니다.",
+   "palette": [
+    {
+     "hex": "#07121E",
+     "pct": 27
+    },
+    {
+     "hex": "#398F9A",
+     "pct": 24
+    },
+    {
+     "hex": "#030B13",
+     "pct": 20
+    },
+    {
+     "hex": "#05101B",
+     "pct": 15
+    },
+    {
+     "hex": "#071B36",
+     "pct": 13
+    }
+   ]
+  },
   "alt": "1215~1222 제휴",
   "link_url": "https://www.innisfree.com/kr/ko/ca/event/106919",
   "slot": "메인 배너",
