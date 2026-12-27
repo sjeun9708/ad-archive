@@ -1,5 +1,720 @@
 [
  {
+  "id": "d0bf3386a450",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 미국 공식몰",
+  "page_url": "https://medicube.us/products/no-cast-just-glow-collagen-sunscreen",
+  "image_src": "https://medicube.us/products/no-cast-just-glow-collagen-sunscreen",
+  "collected_at": "2026-12-27",
+  "hash": "ccf5f01c2b3b173b",
+  "image": "images/d0bf3386a450.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 No Cast Just Glow 콜라겐 글로우 선스크린 (SPF 50)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "백탁 없는 자연스러운 광채 선크림 (No cast, just glow)",
+    "secondary": [
+     "SPF 50 자외선 차단",
+     "비포애프터 피부 톤 개선",
+     "실사용 리뷰·루틴 연출",
+     "콜라겐 글로우 성분"
+    ]
+   },
+   "copy": {
+    "main": "No cast Just glow",
+    "sub": "Collagen Glow Sunscreen Broad Spectrum SPF 50",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 실사용 제품 컷과 큰 헤드카피 'No cast Just glow'를 배치하고, 이후 사용 장면·비포애프터·성분표 순으로 세로 나열하는 구성. 제품 패키지 핑크 톤이 전 구간을 관통한다.",
+   "tone": [
+    "청초한",
+    "글로우",
+    "실사용 신뢰감"
+   ],
+   "target": "백탁과 번들거림 없이 자연스러운 광채 피부를 원하는 20~40대 여성, 데일리 선크림을 찾는 사용자",
+   "why_it_hooks": "'백탁 없이 빛나는 피부'라는 명확한 니즈를 헤드카피로 짧게 던지고, 실제 사용자가 찍은 생생한 사진과 비포애프터로 그 약속을 증명해 신뢰를 준다. 핑크 패키지와 세리프 타이포가 시각적으로 눈에 띈다.",
+   "pdp": "{\"first_screen_hook\": \"손등 위에 발린 제형과 'No cast Just glow' 헤드카피로 백탁 없는 광채 선크림이라는 핵심 약속을 즉시 전달한다.\", \"sections\": [{\"name\": \"첫 화면 제품 헤드\", \"role\": \"공감 후킹\", \"copy\": \"No cast Just glow / Collagen Glow Sunscreen SPF 50\", \"share\": 12}, {\"name\": \"실사용 장면\", \"role\": \"사회적 증거\", \"copy\": \"얼굴 사용 후기 사진(보습 광채 피부 연출)\", \"share\": 15}, {\"name\": \"제품 디테일 및 루틴 연출\", \"role\": \"해결책 제시\", \"copy\": \"메디큐브 스킨케어 라인과 함께 배치된 루틴 컷\", \"share\": 13}, {\"name\": \"제형 발색 테스트\", \"role\": \"근거\", \"copy\": \"손등 제형 테스트 컷\", \"share\": 8}, {\"name\": \"비포애프터\", \"role\": \"근거\", \"copy\": \"사용 전후 피부 톤·결 비교 사진\", \"share\": 17}, {\"name\": \"패키지 및 구성 확인\", \"role\": \"구매 결정\", \"copy\": \"제품 박스 및 튜브 전면 사진, NET 50ml / 1.69 fl.oz\", \"share\": 12}, {\"name\": \"성분·Drug Facts 표기\", \"role\": \"근거\", \"copy\": \"Drug Facts 및 Active Ingredients 표기\", \"share\": 15}, {\"name\": \"마무리 제품 컷\", \"role\": \"행동 유도\", \"copy\": \"No cast Just glow SPF 50 제품 클로즈업\", \"share\": 8}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": true, \"비포애프터\": true, \"리뷰 캡처\": true, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": false}}}",
+   "palette": [
+    {
+     "hex": "#5A3E39",
+     "pct": 27
+    },
+    {
+     "hex": "#1A1B1E",
+     "pct": 23
+    },
+    {
+     "hex": "#836258",
+     "pct": 22
+    },
+    {
+     "hex": "#9D816F",
+     "pct": 16
+    },
+    {
+     "hex": "#BEAA9C",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "medicube No Cast Just Glow Collagen Sunscreen | Lightweight SPF 50",
+  "height_px": 11370,
+  "link_url": "https://medicube.us/products/no-cast-just-glow-collagen-sunscreen",
+  "region": "미국",
+  "category": "화장품"
+ },
+ {
+  "id": "0f2bb546ff1b",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2583&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2583&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "collected_at": "2026-12-27",
+  "hash": "d0d8e8e8e879f0e8",
+  "image": "images/0f2bb546ff1b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 클렌징 오일 (DIVE IN Cleansing Oil)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "임상·인체적용시험",
+     "비포애프터",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "모공 속 노폐물을 녹여주고 촉촉한 수분감만 남기는 모공 속촉 말끔 세정!",
+    "sub": "깊은 모공 속 피지는 쏙쏙! 촉촉한 수분감만 남기는 약산성 수분 클렌징",
+    "cta": "프로모션 보러가기"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 히어로에 홀리데이 제품 컷과 CTA를 배치하고, 이후 말풍선형 고민 카피로 공감을 만든 뒤 제품 병과 수치 그래프를 교차 배치해 근거를 쌓는 긴 세로형 구성",
+   "tone": [
+    "청량",
+    "촉촉",
+    "임상 신뢰감"
+   ],
+   "target": "모공 속 피지와 노폐물이 신경 쓰이지만 자극 없이 촉촉함을 유지하고 싶은 지성·복합성 피부 사용자",
+   "why_it_hooks": "파란 물방울 톤과 '모공 속촉 말끔 세정'이라는 대비되는 약속이 한눈에 들어오며, 말풍선 고민 카피가 자기 얘기처럼 느껴지게 만듭니다. 또한 99% 세정, 29.25% 개선 같은 큰 숫자가 신뢰를 줍니다.</name>\n<parameter name=\"pdp\">{\"first_screen_hook\": \"홀리데이 프로모션 배너 속 제품 3종과 '프로모션 보러가기' 버튼이 상단에서 바로 시선을 끌고, 이어지는 말풍선 고민 카피가 공감을 유도합니다.\", \"sections\": [{\"name\": \"홀리데이 프로모션 히어로\", \"role\": \"공감 후킹\", \"copy\": \"HOLIDAY FESTA / 프로모션 보러가기\", \"share\": 6}, {\"name\": \"고민 말풍선 공감\", \"role\": \"공감 후킹\", \"copy\": \"무겁고 미끈거리는 잔여감이 부담스러워요! / 꽉 찬 모공 속 피지를 깔끔 촉촉하게 녹이고 싶어요 / 세정력이 강한 제품은 자극적이에요! / 가볍지만 모공 속까지 강력한 세정을 원한다면?\", \"share\": 12}, {\"name\": \"제품 메인 소개\", \"role\": \"해결책 제시\", \"copy\": \"모공 속 피지 쏙쏙! 수분 딥 클렌징 #모공속촉촉 클렌징 오일 / 깊은 모공 속 피지는 쏙쏙! 촉촉한 수분감만 남기는 모공 속촉 말끔 세정!\", \"share\": 10}, {\"name\": \"핵심 성분·기술 요약\", \"role\": \"근거\", \"copy\": \"8D 복합 히알루론산 / 썬+메이크업+모공 3중 딥 클렌징 / 모공 속 피지 케어 (인체적용시험 각주)\", \"share\": 5}, {\"name\": \"문제 제기\", \"role\": \"공감 후킹\", \"copy\": \"오돌토돌 쌓이는 피지에 무겁고 기름진 오일? 가볍고 촉촉한 모공 딥 클렌징이 필요할 때!\", \"share\": 6}, {\"name\": \"제품 디테일 및 저분자 오일 원리\", \"role\": \"근거\", \"copy\": \"모공 속 노폐물을 녹여주고 말끔한 수분감만 남겨주는 / 8D 복합 히알루론산과 저분자 오일 / 더 작아진 저분자 오일이 사이사이 녹아 들어 모공 속까지 깨끗하게\", \"share\": 12}, {\"name\": \"임상 결과 (세정력)\", \"role\": \"사회적 증거\", \"copy\": \"선크림+워터프루프 메이크업 세정 99% / 모공 속 노폐물 세정 99% (개인차 있음)\", \"share\": 10}, {\"name\": \"모공 면적 개선 수치\", \"role\": \"근거\", \"copy\": \"모공 속까지 피지를 쏙쏙 녹여주니까! 모공 면적 개선 29.25% (27.79 → 19.66)\", \"share\": 8}, {\"name\": \"수분 충전 수치\", \"role\": \"근거\", \"copy\": \"딥 클렌징 후에도 건조함 없이 수분만 남기는 촉촉한 클렌징 +92.60% (6.63 → 12.77)\", \"share\": 8}, {\"name\": \"사용감·텍스처\", \"role\": \"해결책 제시\", \"copy\": \"피지·노폐물 순식간에 녹이는 가볍고 빠른 급속유화! / TEXTURE 부드럽고 촉촉한 롤링감 / 잔여감 없이 마무리되는 촉촉한 클렌징 오일\", \"share\": 7}, {\"name\": \"사용법 제안\", \"role\": \"루틴 제안\", \"copy\": \"Daily 촉촉 밀착 클렌징 / Special 과잉 피지 멜팅 클렌징\", \"share\": 5}, {\"name\": \"브랜드 철학·지속가능성\", \"role\": \"신뢰 구축\", \"copy\": \"YOUR SKIN IS OUR PLANET / FSC 승인 100% 재활용 지류, 물에 닿으면 분리되는 수분리 라벨\", \"share\": 4}, {\"name\": \"성분·주의사항·고객센터\", \"role\": \"구매 결정\", \"copy\": \"전성분, 제조국 한국, 사용 시 주의사항, 소비자상담실 1600-3584, 기능성화장품 해당사항 없음\", \"share\": 5}, {\"name\": \"하단 리마인드 CTA\", \"role\": \"행동 유도\", \"copy\": \"모공은 말끔하게 씻어내고 촉촉함만 남기는 약산성 수분 클렌징 #수분버블폼 #수분막클렌저\", \"share\": 3}]}",
+   "palette": [
+    {
+     "hex": "#EEF7FE",
+     "pct": 26
+    },
+    {
+     "hex": "#BEE2F6",
+     "pct": 25
+    },
+    {
+     "hex": "#E5F4FF",
+     "pct": 20
+    },
+    {
+     "hex": "#5E5B64",
+     "pct": 19
+    },
+    {
+     "hex": "#F8FCFE",
+     "pct": 10
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 40000,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2583&mtn=16%5E%7C%5E%23%ED%94%84%EB%A1%9C%EB%AA%A8%EC%85%98%ED%8A%B9%EA%B0%80%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "3fc370bed637",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=57",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=57",
+  "collected_at": "2026-12-27",
+  "hash": "cb0f1349523b07f4",
+  "image": "images/3fc370bed637.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "듀얼배리어 크리미 토너 150ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상·저자극 입증 (민감성 피부 일차자극 시험 저자극 판정)",
+    "secondary": [
+     "성분·특허 (세라마이드, 아쿠아티드 특허증)",
+     "공감 후킹 (민감·건조 피부 고민 아이콘)",
+     "리뷰·후기 포인트 적립 안내"
+    ]
+   },
+   "copy": {
+    "main": "듀얼배리어 크리미 토너",
+    "sub": "민감성 피부에 대한 인체 피부 일차자극 시험 결과 저(무)자극성으로 판정",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다 (텍스트후기 ₩500 / 포토후기 ₩1,000 / ₩2,000)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 단독컷을 크게 배치하고, 이후 제품 사용 장면·아이콘 후킹·특허/임상 문서·무드 컷을 세로로 이어 붙인 긴 상세페이지 구조. 검은 배경 섹션에서는 흰색 라인 아이콘으로 고민을 시각화.",
+   "tone": [
+    "미니멀",
+    "클린",
+    "차분한 신뢰감"
+   ],
+   "target": "자극에 예민하거나 건조·민감한 피부를 가진, 성분과 근거를 꼼꼼히 확인하는 20~40대 여성",
+   "why_it_hooks": "흰색·회색 위주의 절제된 색감과 제품 단독컷이 피부 자극 없는 순한 제품 이미지를 직관적으로 전달합니다. 특히 '저자극' 임상 결과를 크게 배치해 민감 피부 고객의 불안을 바로 해소합니다.",
+   "pdp": "{\"first_screen_hook\": \"흰 배경 위 제품 단독컷과 토너가 손바닥에 떨어지는 질감 컷으로 '순하고 부드러운 토너'라는 첫인상을 줍니다.\", \"sections\": [{\"name\": \"제품 첫인상 컷\", \"role\": \"제품 소개\", \"copy\": \"듀얼배리어 크리미 토너 (제품명 로고)\", \"share\": 8}, {\"name\": \"제품 사용 질감 컷\", \"role\": \"제형 어필\", \"copy\": \"(글자 없음, 토너를 손바닥에 따르는 컷)\", \"share\": 6}, {\"name\": \"민감 피부 고민 아이콘\", \"role\": \"공감 후킹\", \"copy\": \"(글자 없음, 번개 표시·얼굴 붉은 볼 일러스트)\", \"share\": 8}, {\"name\": \"성분·효능 일러스트\", \"role\": \"해결책 제시\", \"copy\": \"(글자 없음, 잎·곡선 라인 아이콘)\", \"share\": 6}, {\"name\": \"제형 흐름 컷\", \"role\": \"제형 어필\", \"copy\": \"(글자 없음, 토너가 페트리 접시에 흐르는 컷)\", \"share\": 5}, {\"name\": \"특허·인증 문서\", \"role\": \"근거\", \"copy\": \"세라마이드, 아쿠아티드 특허증\", \"share\": 10}, {\"name\": \"임상 시험 결과\", \"role\": \"근거\", \"copy\": \"연구 결과: 선별된 민감성 피부 대상 인체 피부 일차자극 시험 결과, (주)앰솔브랩 '셀리맥스 듀얼 배리어 크리미 토너'는 저(무)자극성으로 판정\", \"share\": 12}, {\"name\": \"사용 장면·제품 컷\", \"role\": \"사용 경험\", \"copy\": \"(글자 없음, 모델이 토너를 손에 덜어 사용)\", \"share\": 8}, {\"name\": \"무드 컷 및 키워드 콜라주\", \"role\": \"브랜드 무드\", \"copy\": \"dual barrier / sensitive / dry skin\", \"share\": 12}, {\"name\": \"제품 사용 흐름 컷\", \"role\": \"사용 경험\", \"copy\": \"(글자 없음, 손등에 토너 도포)\", \"share\": 7}, {\"name\": \"리뷰 참여 안내\", \"role\": \"행동 유도\", \"copy\": \"솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 ₩500 / 포토후기 ₩1,000 / 포토후기(200자 이상) ₩2,000\", \"share\": 8}], \"proofs\": {\"임상 시험\": true, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": false, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": false}}}",
+   "palette": [
+    {
+     "hex": "#F9FAFF",
+     "pct": 42
+    },
+    {
+     "hex": "#D3CCCE",
+     "pct": 35
+    },
+    {
+     "hex": "#A08278",
+     "pct": 17
+    },
+    {
+     "hex": "#E5E5EA",
+     "pct": 5
+    },
+    {
+     "hex": "#FBFBFE",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "듀얼배리어 크리미 토너 150ml",
+  "height_px": 13802,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=57",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "5c1e54ae9eff",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=51",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=51",
+  "collected_at": "2026-12-27",
+  "hash": "324c4fe2dcf27870",
+  "image": "images/5c1e54ae9eff.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "오일 컨트롤 라이트 선크림 (지성·복합성 피부용, SPF50+ PA++++)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "지성·복합성 피부를 위한 유분 컨트롤 선크림",
+    "secondary": [
+     "흡수·가벼운 텍스처를 보여주는 질감 클로즈업",
+     "혼합 자외선 차단제 원리 설명",
+     "후기 작성 시 포인트 제공 이벤트",
+     "셀리맥스 다른 제품(듀얼배리어 크림토너, 지우개 시리즈) 추가 구매 유도"
+    ]
+   },
+   "copy": {
+    "main": "OIL CONTROL LIGHT SUNSCREEN",
+    "sub": "FOR COMBINATION / OILY SKIN · SPF50+ PA++++ · Anti Sebum P · Niacinamide · 4-terpineol · 혼합 자외선 차단제 · 솔직한 후기는 다른 분들께 큰 도움이 됩니다.",
+    "cta": "후기 포인트 ₩500 / ₩1,000 / ₩2,000"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "상단 브랜드 로고 후 흰 배경 위 튜브 제품을 중앙에 크게 배치하고, 질감 클로즈업·원리 다이어그램·모델컷·후기 안내를 세로로 이어 붙인 구조. 제품 사진과 텍스처 이미지를 번갈아 배치해 리듬을 만듦.",
+   "tone": [
+    "미니멀",
+    "클린",
+    "담백함"
+   ],
+   "target": "지성·복합성 피부로 번들거림과 유분이 고민이면서 가볍고 산뜻한 선크림을 찾는 20~30대 여성",
+   "why_it_hooks": "흰색과 무채색 위주의 여백 많은 구성이 제품의 '산뜻함·가벼움'을 시각적으로 전달합니다. 크림 질감 클로즈업이 제형을 직관적으로 보여줘 구매 전 기대감을 높입니다.",
+   "pdp": {
+    "first_screen_hook": "상단 대형 셀리맥스 로고 아래 흰 배경에 제품 튜브가 등장해, 여백과 미니멀한 무드로 '지성·복합성용 오일 컨트롤'이라는 문구를 자연스럽게 노출합니다.",
+    "sections": [
+     {
+      "name": "브랜드·제품 인트로",
+      "role": "제품 노출",
+      "copy": "celimax / OIL CONTROL LIGHT SUNSCREEN / FOR COMBINATION / OILY SKIN / 50+ SPF/PA++++ / Anti Sebum P · Niacinamide · 4-terpineol",
+      "share": 12
+     },
+     {
+      "name": "제형 클로즈업",
+      "role": "제형 시연",
+      "copy": "(글자 없음) 크림이 펴지는 질감 클로즈업",
+      "share": 8
+     },
+     {
+      "name": "작동 원리",
+      "role": "해결책 제시 / 근거",
+      "copy": "혼합 자외선 차단제 — 자외선 반사 / 자외선 소멸 / 피부 보호",
+      "share": 10
+     },
+     {
+      "name": "제형·사용 장면",
+      "role": "모델 연출",
+      "copy": "(글자 없음) 모델이 튜브를 들고 얼굴에 제품을 바르는 컷",
+      "share": 10
+     },
+     {
+      "name": "제품 디테일",
+      "role": "제품 신뢰 강화",
+      "copy": "OIL CONTROL / COMBINATION / OILY SKIN / Anti Sebum P / Niacinamide / 4-terpineol",
+      "share": 10
+     },
+     {
+      "name": "무드 컷·컬러 연출",
+      "role": "감성 보강",
+      "copy": "oil control / sun cream / 9% 50+ 등 콜라주 무드 이미지",
+      "share": 8
+     },
+     {
+      "name": "후기 이벤트 안내",
+      "role": "사회적 증거 / 행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. ₩500 텍스트후기(100자 이상) / ₩1,000 포토후기(100자 이상+사진 1장) / ₩2,000 포토후기(200자 이상+사진 1장)",
+      "share": 14
+     },
+     {
+      "name": "추가 구매 유도(듀얼배리어 크림토너)",
+      "role": "교차 판매",
+      "copy": "DUAL BARRIER CREAM TONER / FOR SENSITIVE",
+      "share": 8
+     },
+     {
+      "name": "추가 구매 유도(지우개 시리즈)",
+      "role": "교차 판매",
+      "copy": "JI WOO GAE PHA 10 PEELING STICK / CICA COOL-CALMING GEL MASK / Cica Serum 등",
+      "share": 14
+     },
+     {
+      "name": "마무리 브랜드 노출",
+      "role": "브랜드 리마인드",
+      "copy": "celimax",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 59
+    },
+    {
+     "hex": "#F9FAFF",
+     "pct": 27
+    },
+    {
+     "hex": "#50504F",
+     "pct": 8
+    },
+    {
+     "hex": "#FAFBFD",
+     "pct": 5
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "오일 컨트롤 선크림 40ml",
+  "height_px": 15523,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=51",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "ca4ed1ac17bd",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=801",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=801",
+  "collected_at": "2026-12-27",
+  "hash": "961f453f7999b396",
+  "image": "images/ca4ed1ac17bd.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 캐비어 PDRN 듀얼 젤 토너 패드 (66매)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "보랏빛 제품 연출과 젤 패드를 얼굴에 붙이는 모델 컷으로 보는 즉시 '촉촉한 토너 패드'를 직관적으로 전달",
+    "secondary": [
+     "PDRN·캐비어 성분 키워드",
+     "젤 질감 클로즈업",
+     "투명 버블·유리구슬 오브제의 프리미엄 무드"
+    ]
+   },
+   "copy": {
+    "main": "Biodance Caviar PDRN Dual Gel Toner Pads",
+    "sub": "Tampons de toner gel double au PDRN et au caviar / 66 PADS / NET WT. 5.64 oz (160g)",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "상단 제품 누끼 컷 후 얼굴에 패드를 붙인 모델 컷을 크게 배치하고, 이어서 젤 질감 클로즈업과 제품 연출컷을 세로로 이어 붙여 보랏빛 톤을 통일한 구성",
+   "tone": [
+    "청초한",
+    "촉촉·투명",
+    "프리미엄 라벤더"
+   ],
+   "target": "촉촉한 수분감과 피부 결 케어를 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "라벤더 톤의 깨끗한 배경과 투명한 젤 패드가 얼굴에 붙는 장면이 시각적으로 신선하고 촉촉한 질감을 바로 떠올리게 합니다. 텍스트가 적어 제품 자체의 질감이 먼저 눈에 들어옵니다.",
+   "pdp": {
+    "first_screen_hook": "보랏빛 배경 위 투명한 젤 패드를 얼굴에 붙이는 모델 컷으로 촉촉한 사용감을 즉시 전달",
+    "sections": [
+     {
+      "name": "제품 헤더",
+      "role": "제품 소개",
+      "copy": "Biodance / CAVIAR PDRN DUAL GEL TONER PADS / 66 PADS",
+      "share": 8
+     },
+     {
+      "name": "모델 사용컷",
+      "role": "공감 후킹",
+      "copy": "<텍스트 없음 – 젤 패드를 얼굴에 붙이는 모델 연출>",
+      "share": 22
+     },
+     {
+      "name": "젤 질감 클로즈업",
+      "role": "해결책 제시",
+      "copy": "<텍스트 없음 – 패드 질감 확대>",
+      "share": 12
+     },
+     {
+      "name": "제품 연출컷 1",
+      "role": "제품 소개",
+      "copy": "<텍스트 없음 – 뚜껑 위 패드, 유리구슬 오브제>",
+      "share": 18
+     },
+     {
+      "name": "제품 연출컷 2",
+      "role": "제품 소개",
+      "copy": "<텍스트 없음 – 뚜껑 열린 제품과 패드>",
+      "share": 18
+     },
+     {
+      "name": "제품 누끼 컷",
+      "role": "구매 결정",
+      "copy": "Biodance / CAVIAR PDRN DUAL GEL TONER PADS / 66 PADS / NET WT. 5.64 oz (160g)",
+      "share": 22
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#CAB7D2",
+     "pct": 32
+    },
+    {
+     "hex": "#000000",
+     "pct": 30
+    },
+    {
+     "hex": "#E7DAE5",
+     "pct": 25
+    },
+    {
+     "hex": "#937478",
+     "pct": 11
+    },
+    {
+     "hex": "#000003",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 5160,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=801",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "a43bf8891586",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=10",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=10",
+  "collected_at": "2026-12-27",
+  "hash": "0c673cfce099fcf6",
+  "image": "images/a43bf8891586.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 스킨 글로우 에센스 크림",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "속건조 종결",
+    "secondary": [
+     "재구매율 1위",
+     "평점 4.9",
+     "연휴 배송 안내",
+     "피부 수분량 46% 개선",
+     "리뷰·후기"
+    ]
+   },
+   "copy": {
+    "main": "속건조 종결 물광 코팅 크림",
+    "sub": "건성용 크림과 지성용 크림 중 어떤 것을 사용해야 할까요? 수분은 부족하고 피지가 많다면? 속건조 개선용 크림을 사용하세요!",
+    "cta": "끈적임 없이 필요한 보습만 Lock-in"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 연휴 배송 안내 배너 후 제품 단독컷과 큰 헤드카피를 배치하고, 중단부에 건성/지성 비교 다이어그램과 리뷰 카드를 세로로 나열하며, 하단에 모델 사용컷과 수치 3종을 배치하는 세로 스크롤 구조.",
+   "tone": [
+    "청초한",
+    "촉촉한 물광",
+    "신뢰감 있는 데이터"
+   ],
+   "target": "속건조와 피지 과다가 동시에 고민인 복합성·수부지 피부 사용자, 특히 기존 보습제가 맞지 않아 고민하는 20~30대 여성",
+   "why_it_hooks": "'속건조'와 '지성/건성 중 무엇을 써야 할까'라는 질문형 공감 카피로 고민을 먼저 건드리고, 물광 제형의 시각적 광택 이미지와 재구매율·리뷰 수치가 신뢰를 더해 시선을 붙잡습니다.",
+   "pdp": {
+    "first_screen_hook": "'속건조 종결 물광 코팅 크림'이라는 굵은 헤드카피와 물결 질감 배경 위 제품 단독컷으로 즉시 제품 효능을 노출합니다.",
+    "sections": [
+     {
+      "name": "배송 안내",
+      "role": "구매 긴급성 전달",
+      "copy": "크리스마스 연휴 배송 안내, 일반배송 12/23(수) 오후 4시까지",
+      "share": 14
+     },
+     {
+      "name": "제품 히어로 + 헤드카피",
+      "role": "첫 화면 후킹",
+      "copy": "속건조 종결 물광 코팅 크림 / 바이오던스 스킨 글로우 에센스 크림 / 재구매율 1위, 평점 4.9",
+      "share": 6
+     },
+     {
+      "name": "고민 공감 질문",
+      "role": "공감 후킹",
+      "copy": "속건조 피부에는 건성용 크림과 지성용 크림 중 어떤 것을 사용해야 할까요?",
+      "share": 8
+     },
+     {
+      "name": "문제 재정의 및 해결책 제시",
+      "role": "해결책 제시",
+      "copy": "건성과 지성은 반대의 개념이 아니에요. 수분은 부족하고 피지가 많다면 속건조 개선용 크림을 사용하세요!",
+      "share": 6
+     },
+     {
+      "name": "실사용 후기",
+      "role": "사회적 증거",
+      "copy": "건성, 수부지 피부가 직접 써보고 추천해요! 실제 사용 후기로 보는 속건조 개선 효과",
+      "share": 14
+     },
+     {
+      "name": "모델 사용컷 + 수치",
+      "role": "근거 제시",
+      "copy": "피부 수분량 46% 개선 / 3종 유산균 Complex / 피부 장벽 25% 개선",
+      "share": 12
+     },
+     {
+      "name": "제형 포인트 소개",
+      "role": "제품 특장점",
+      "copy": "반복되는 예민 속건소 수분 장벽부터 탄탄하게 / Point 1",
+      "share": 8
+     },
+     {
+      "name": "마무리 CTA",
+      "role": "행동 유도",
+      "copy": "끈적임 없이 필요한 보습만 Lock-in",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#15372E",
+     "pct": 35
+    },
+    {
+     "hex": "#EDEBE4",
+     "pct": 21
+    },
+    {
+     "hex": "#DEDAD7",
+     "pct": 17
+    },
+    {
+     "hex": "#EEEFF5",
+     "pct": 16
+    },
+    {
+     "hex": "#516C6C",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "바이오던스 에센스 크림",
+  "height_px": 8799,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=10",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "51e305b2cb74",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=787",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=787",
+  "collected_at": "2026-12-27",
+  "hash": "f4ccf4cc008c6747",
+  "image": "images/51e305b2cb74.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 콜라겐 리얼 딥 마스크 및 포어 퍼펙팅 콜라겐 펩타이드 세럼 (콜라겐 라인)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "신제품",
+     "한정·마감",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "BIO COLLAGEN REAL DEEP MASK",
+    "sub": "Pore Perfecting Collagen Peptide Serum / Hydrating, Pore Perfecting, Firming",
+    "cta": "크리스마스 연휴 배송 안내 (일반배송 12/23(수) 오후 4시까지)"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "첫 화면은 모델이 세럼을 얼굴 옆에 들고 있고 시트 마스크 패키지를 겹쳐 배치한 구도이며, 이후 제품 라인업 컷, 연출 컷으로 이어지다 하단에 배송 캘린더 정보를 텍스트 중심으로 배치함",
+   "tone": [
+    "청초한",
+    "맑은 피부 연출",
+    "크리스마스 시즌감"
+   ],
+   "target": "촉촉하고 탄력 있는 피부결을 원하는 20~40대 여성 소비자, 특히 콜라겐 스킨케어와 연말 선물 구매를 고려하는 고객",
+   "why_it_hooks": "밝은 살구빛 배경과 맑은 피부의 모델이 제품을 얼굴 가까이 들고 있어 자연스럽게 사용 장면이 떠오르며, 마스크와 세럼을 한 화면에 묶은 구성이 루틴 구매 욕구를 자극합니다.",
+   "pdp": {
+    "first_screen_hook": "맑게 빛나는 피부의 모델이 세럼을 얼굴 옆에 들고 미소 짓는 장면이 제품 사용 이미지를 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "메인 비주얼",
+      "role": "공감 후킹",
+      "copy": "BIO COLLAGEN REAL DEEP MASK / Pore Perfecting Collagen Peptide Serum",
+      "share": 20
+     },
+     {
+      "name": "제품 라인업",
+      "role": "해결책 제시",
+      "copy": "Pore Perfecting Collagen Peptide Cream 등 콜라겐 라인 제품 나열",
+      "share": 12
+     },
+     {
+      "name": "제형·감성 연출 컷 1",
+      "role": "근거",
+      "copy": "제품 이미지 중심의 감성 비주얼(텍스트 없음)",
+      "share": 8
+     },
+     {
+      "name": "제형·감성 연출 컷 2",
+      "role": "근거",
+      "copy": "오렌지빛 제품 연출 이미지(텍스트 없음)",
+      "share": 8
+     },
+     {
+      "name": "비타민 라인 소개",
+      "role": "해결책 제시",
+      "copy": "Biodance 비타민 세럼·크림 이미지(텍스트 최소)",
+      "share": 10
+     },
+     {
+      "name": "연말 배송 안내",
+      "role": "행동 유도",
+      "copy": "크리스마스 연휴 배송 안내 / 일반배송 12/23(수) 오후 4시까지 / 결제완료 주문은 익일 발송, 12/28(월)부터 순차 배송",
+      "share": 42
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#D8B4B7",
+     "pct": 32
+    },
+    {
+     "hex": "#FDEEE7",
+     "pct": 20
+    },
+    {
+     "hex": "#ECE2E1",
+     "pct": 20
+    },
+    {
+     "hex": "#89696D",
+     "pct": 16
+    },
+    {
+     "hex": "#FDF4ED",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "바이오던스 콜라겐 마스크",
+  "height_px": 3655,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=787",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "9d04d4ecd82c",
   "brand": "클리오",
   "channel": "공식몰",
