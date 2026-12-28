@@ -1,5 +1,1369 @@
 [
  {
+  "id": "804c45e1af75",
+  "brand": "클럽클리오",
+  "channel": "공식몰",
+  "source_name": "클럽클리오 국내 공식몰",
+  "page_url": "https://clubclio.co.kr/",
+  "image_src": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/961616930_18483956905184669_7516758649876111955_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-t91KNecgmgQ7kNvwEjn38a&_nc_oc=Adp3ddF0tVA8rP4z9eexucRu9L7n4zdSCb6vKanQGNddZzh0KHGHIJKSl8aWxeNJW10&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=GB3VTtrFuUU-cGVkhVOCWw&_nc_tpa=Q5bMBQI_tJYTsupIEigvurPCSFDIXk4_3l5aqLLIFbghKC0V8MFl1W7-gOjFjNyPGUpr4Vfz1ulSsO_bOQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQaFIKwD_oLJzmZIMWAB49ZuN0gQly4EqSiuNHZoYkxsGA&oe=6B36BABB",
+  "collected_at": "2026-12-28",
+  "hash": "28a020148cd1d014",
+  "image": "images/804c45e1af75.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "클럽클리오",
+   "product": "클럽클리오 립 팔레트 07 꿀사과 (립 스틱/틴트 컬러 팔레트)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "신제품",
+    "secondary": [
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "07 꿀사과",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "투명 팔레트를 화면 중앙에 펼쳐 놓고 여러 컬러 발색 샘플을 한눈에 보여주며, 상단 중앙에 컬러명 '07 꿀사과'를 흰색 손글씨 느낌으로 배치하고 하단에는 스틱으로 제형을 집는 장면을 더해 사용 맥락을 보여준다.",
+   "tone": [
+    "청초한",
+    "따뜻한 누드톤",
+    "생기있는"
+   ],
+   "target": "웜톤 계열 누드·코랄 립 컬러를 선호하는 20~30대 여성 소비자",
+   "why_it_hooks": "여러 컬러가 펼쳐진 발색 샘플이 한눈에 들어와 원하는 톤을 바로 고를 수 있다는 기대감을 주고, 손가락 네일과 스틱이 더해져 실제 사용 장면이 떠올라 자연스럽게 시선을 끈다.",
+   "palette": [
+    {
+     "hex": "#D9CED8",
+     "pct": 25
+    },
+    {
+     "hex": "#E7DDE7",
+     "pct": 24
+    },
+    {
+     "hex": "#EAE1EC",
+     "pct": 19
+    },
+    {
+     "hex": "#B98D90",
+     "pct": 18
+    },
+    {
+     "hex": "#EBE3EE",
+     "pct": 15
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.instagram.com/reel/DhaMlTphUNQ/",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "a8f605c7ef4e",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=3146&cate_no=471&display_group=1",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=3146&cate_no=471&display_group=1",
+  "collected_at": "2026-12-28",
+  "hash": "65d41d5713174de8",
+  "image": "images/a8f605c7ef4e.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "부스터 프로 미니 플러스 (브라이트닝·진정 올인원 홈케어 디바이스)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "한정·마감",
+     "사은품",
+     "랭킹",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "최대 67% 마지막 세일 / 보상판매 10만원 or 5만원 즉시 할인 / 한정판 한교동 에디션 구매 시 헤어핀 2p 증정 / 연말결산 20% 특가 / 2026 메디큐브 결산 물광기기 1위",
+    "sub": "12.7 - 12.30 10AM / 부스터프로 X2 보상판매 / 제로 모공 패드 추가 할인 & 증정 / 부스터 프로 미니 플러스 단독 상품 페이지 / 마침내 탄생한 세상에 없던 케어",
+    "cta": "공식몰 구매 / 쿠폰 적용가 확인 / 상세 보기 (>)"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 배너에서 기간·최대 할인율을 크게 배치한 뒤, 한정판 에디션 제품 카드와 사은품을 세로로 나열하고, 하단에 가격 혜택 카드(쿠폰가·최대 혜택가)를 반복 배치하는 구조. 디바이스 제품 컷은 검정·크리스마스 배경의 연말 테마로 감싸져 있다.",
+   "tone": [
+    "연말 프로모션",
+    "프리미엄",
+    "핑크·설렘"
+   ],
+   "target": "연말 할인과 한정 에디션, 사은품을 노리는 20~30대 여성 스킨케어·홈 디바이스 구매 고려층",
+   "why_it_hooks": "'최대 67%'와 '20% 특가', '최대 혜택가'처럼 숫자로 된 할인 정보가 크게 보여 바로 이득을 계산하게 만든다. 한정판 캐릭터 에디션과 사은품이 더해져 '지금 사야 할 이유'가 강해진다.",
+   "pdp": "{\"first_screen_hook\": \"12.7~12.30 기간과 '최대 67% 마지막 세일' 문구를 대형 타이포로 배치해 연말 한정 할인을 즉시 인지시킨다.\", \"sections\": [{\"name\": \"연말 세일 배너\", \"role\": \"한정·마감 후킹\", \"copy\": \"12.7 - 12.30 10AM / 메디큐브 2026 연말결산 최대 67% 마지막 세일\", \"share\": 5}, {\"name\": \"보상판매 배너\", \"role\": \"혜택 제시\", \"copy\": \"부스터프로 X2 보상판매 10만원 or 5만원 즉시 할인\", \"share\": 5}, {\"name\": \"한정판 에디션 헤더\", \"role\": \"신제품·한정 후킹\", \"copy\": \"메디큐브 공식몰 단독 에디션 / 한정판 한교동 에디션 구매 시 헤어핀 2p 증정\", \"share\": 8}, {\"name\": \"한교동 PDRN 젤패드 구매 카드\", \"role\": \"구매 결정\", \"copy\": \"PDRN 콜라겐 젤 패드 비회원가 26,600원 → 회원특가 17,500원, 헤어핀 2개 증정\", \"share\": 12}, {\"name\": \"한교동 PVC 파우치 증정 안내\", \"role\": \"사은품 유도\", \"copy\": \"한교동 에디션으로 3만원 이상 구매 시 한교동 PVC 파우치 증정\", \"share\": 5}, {\"name\": \"에디션 제품 연출컷\", \"role\": \"감성·브랜드 무드\", \"copy\": \"(글자 없음) 해변 모래 위 한교동 에디션 제품 라인업\", \"share\": 6}, {\"name\": \"유통기한·리뉴얼 공지\", \"role\": \"신뢰·고지\", \"copy\": \"사은품 딥 비타C 앰플 2.0 유통기한 2026.11.14 / 제품 용기 리뉴얼 안내\", \"share\": 6}, {\"name\": \"제로모공패드 추가 할인·증정\", \"role\": \"가격 혜택\", \"copy\": \"공식몰 단독 특가 제로모공패드 1개 17,500원 / 2개 35,000원, 쿨링마스크 증정, 약국 입점 화장품·클리닉 입점 배지\", \"share\": 10}, {\"name\": \"연말 결산 1등템 특가\", \"role\": \"사회적 증거·랭킹\", \"copy\": \"PDRN 캡슐크림, EGF NAD 앰플, 소이시딜 탈모샴푸, 레드 바디워시 각 20% 특가, '26년 메디큐브 자사몰 기준 매출 1위'\", \"share\": 15}, {\"name\": \"디바이스 세트 혜택 카드\", \"role\": \"구매 결정·가격 앵커링\", \"copy\": \"VVIP 클리닉 6종 최대 혜택가 945,400원, 장원영 PICK 3종 763,000원, 부스터 글로우·부스터프로X2 등 세트별 쿠폰 적용 최대 혜택가\", \"share\": 15}, {\"name\": \"정품 인증·구매 주의\", \"role\": \"신뢰 확보\", \"copy\": \"메디큐브 공식 판매처 안내 / 정품 배지 / 비공식 판매처 AS 불이익 주의\", \"share\": 4}, {\"name\": \"부스터 프로 미니 플러스 제품 설명\", \"role\": \"제품 이해·차별점 설명\", \"copy\": \"부스터 프로 미니와의 차이, 제품 바닥면 확인 / 진동 클렌저 헤드는 부스터 프로 미니 플러스와 결합 시에만 사용 가능\", \"share\": 5}, {\"name\": \"제품 소개 시작\", \"role\": \"브랜드 스토리·문제 제기\", \"copy\": \"마침내 탄생한 세상에 없던 케어 / 클렌징·흡수케어·경락까지\", \"share\": 4}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": true, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": true, \"모델·셀럽\": true}}}",
+   "palette": [
+    {
+     "hex": "#5CA5E8",
+     "pct": 33
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 21
+    },
+    {
+     "hex": "#5E3541",
+     "pct": 20
+    },
+    {
+     "hex": "#FBF3F4",
+     "pct": 13
+    },
+    {
+     "hex": "#ADCAE7",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "[메디큐브 부스터 프로 미니 플러스] 브라이트닝·진정 올인원 홈케어 디바이스",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=3146&cate_no=471&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "09bfb72eca6b",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 국내 공식몰",
+  "page_url": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=471&display_group=1",
+  "image_src": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=471&display_group=1",
+  "collected_at": "2026-12-28",
+  "hash": "840f0f7365ece6ae",
+  "image": "images/09bfb72eca6b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 에이지알 부스터 프로 X2 (탄력 부스터X2 2종 세트)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "인증·임상",
+     "신제품",
+     "비포애프터",
+     "모델·셀럽",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "함께쓰면 더욱 강력한 효과 처진윤곽 탄력 시너지 루틴",
+    "sub": "하이 포커스 샷 플러스로 이중턱·팔자 끌어올린 뒤 부스터 프로 X2 사용하면 윤곽탄력 시너지 UP",
+    "cta": "실제 피부 클리닉 공식 입점 / 매일 원하는 시간에 내 공간에서 완성도 높은 피부 변화를 경험해 보세요"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 헤드카피 후 2단계 루틴 카드(사진+설명)를 세로로 배치하고, 중간 이후 제품 헤드 클로즈업과 수치 그래픽(1,332%, 2배 출력 등)을 크게 배치하는 긴 세로형 구성",
+   "tone": [
+    "프리미엄",
+    "과학적 신뢰",
+    "시너지 루틴"
+   ],
+   "target": "집에서 피부과 수준의 탄력·윤곽 케어를 꾸준히 하고 싶은 20~40대 여성",
+   "why_it_hooks": "'함께 쓰면 시너지'라는 루틴 제안과 1,332%·2배 같은 구체적 수치가 결합돼 단품 기기 광고와 달리 두 제품을 묶어 쓰게 만드는 기대감을 줍니다. 핑크 톤 제품 사진과 모델 컷이 뷰티 기기로서의 세련된 인상을 함께 줍니다.",
+   "pdp": {
+    "first_screen_hook": "'함께쓰면 더욱 강력한 효과 처진윤곽 탄력 시너지 루틴'이라는 굵은 헤드카피와 핑크 디바이스 사용 컷으로 2종 조합 사용을 바로 제안합니다.",
+    "sections": [
+     {
+      "name": "시너지 루틴 헤드",
+      "role": "해결책 제시",
+      "copy": "함께쓰면 더욱 강력한 효과 처진윤곽 탄력 시너지 루틴",
+      "share": 5
+     },
+     {
+      "name": "Step 01 하이포커스샷 플러스",
+      "role": "해결책 제시",
+      "copy": "이중턱·팔자 케어 주 1~2회 / 진피층과 근막층 동시 케어 / 이중턱부터 얼굴형 고민까지 한 번에 개선",
+      "share": 8
+     },
+     {
+      "name": "Step 02 부스터 프로 X2",
+      "role": "해결책 제시",
+      "copy": "모공·수분·탄력 올인원 케어 하루 1~2회 / 7가지 피부 고민 / 부스터 모드 피부 투과도 1,332%, EMS 중주파",
+      "share": 8
+     },
+     {
+      "name": "임상 입점 인증",
+      "role": "사회적 증거",
+      "copy": "실제 피부 클리닉 공식 입점 디바이스",
+      "share": 6
+     },
+     {
+      "name": "프로 대비 업그레이드",
+      "role": "구매 결정",
+      "copy": "Booster Pro X2 2배 강력해져 돌아온 부스터프로 / 2배 출력·2배 전극·2배 LED",
+      "share": 12
+     },
+     {
+      "name": "스펙 비교 및 헤드 소개",
+      "role": "근거",
+      "copy": "최초 도입 두 대를 담아낸 하나의 헤드 / 1.3배 더 커진 헤드 / 최대 흡수율 1332%, 최대 샷 수 7,920,000샷, 듀얼 헤드·AI 기술",
+      "share": 10
+     },
+     {
+      "name": "7가지 모드 및 모드별 원리",
+      "role": "근거",
+      "copy": "모든 피부 고민 케어 7가지 모드 / 듀얼 모드 / 마스크 모드 / MC X2 볼륨 케어 / 더마샷 X2 윤곽 경락 케어 / 에어샷 X2 모공·요철 케어",
+      "share": 12
+     },
+     {
+      "name": "듀얼 모드·앱 연동",
+      "role": "해결책 제시",
+      "copy": "원하는 2가지 모드를 동시에 출력 더 빠르게, 강력하게 / 에이지알 앱에서 두 가지 모드 조합",
+      "share": 8
+     },
+     {
+      "name": "임상 결과 (투과도·볼륨·윤곽)",
+      "role": "근거",
+      "copy": "투과도 1,332%로 촉촉하게 차오르는 탄력 광채 / 73.9% 피부 탄성 복원력 / 17.5% 처진 하안검 탄력 (2주 사용 후) 및 사용 전후 비교",
+      "share": 15
+     },
+     {
+      "name": "모델 컷 및 모드 소개",
+      "role": "사회적 증거",
+      "copy": "X2 모델 컷과 메디큐브 에이지알 브랜딩",
+      "share": 4
+     },
+     {
+      "name": "임상 각주 및 상세 고지",
+      "role": "근거",
+      "copy": "글로벌피부과학연구원 효력시험 보고서, 대조군 대비 1시간 후 투과도 등 조건 고지",
+      "share": 4
+     },
+     {
+      "name": "하단 구매 행동 유도",
+      "role": "행동 유도",
+      "copy": "실제 피부 클리닉 공식 입점 / 매일 원하는 시간에 내 공간에서 완성도 높은 피부 변화를 경험해 보세요",
+      "share": 3
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": false,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 29
+    },
+    {
+     "hex": "#F6F5F5",
+     "pct": 24
+    },
+    {
+     "hex": "#3F3433",
+     "pct": 22
+    },
+    {
+     "hex": "#D5C0BF",
+     "pct": 22
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "[메디큐브 탄력 부스터X2 2종 세트] 페이스 라인 탄력& 광채 부스팅 홈케어 디바이스 2종 세트",
+  "height_px": 40000,
+  "link_url": "https://themedicube.co.kr/product/detail.html?product_no=2708&cate_no=471&display_group=1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "944bc2e61c06",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 미국 공식몰",
+  "page_url": "https://medicube.us/products/zero-pore-pad-1",
+  "image_src": "https://medicube.us/products/zero-pore-pad-1",
+  "collected_at": "2026-12-28",
+  "hash": "d23fa7a4e40854d6",
+  "image": "images/944bc2e61c06.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "Zero Pore Pad (메디큐브 제로 포어 패드)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "매출·랭킹 증명",
+    "secondary": [
+     "성분·효능",
+     "비포애프터",
+     "리뷰·랭킹",
+     "사은품"
+    ]
+   },
+   "copy": {
+    "main": "#1 Global Best Seller / Over 10 Million Units Sold Worldwide",
+    "sub": "Just Swipe & Smooth! Dual-action toner pad for pores and skin texture",
+    "cta": "Free 사은품 (Red Centellaca Mask 증정)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 VOGUE·6M 판매·Amazon #1 뱃지를 제품 옆에 배치하고, 이후 섹션마다 제품 용기와 패드 클로즈업을 반복 노출하며 하단에 사은품과 구성 옵션을 나열하는 세로 스크롤 구조",
+   "tone": [
+    "신뢰감",
+    "청량함",
+    "임상적 깔끔함"
+   ],
+   "target": "모공·블랙헤드와 피부결 개선에 관심 있는 20~30대 여성 중 간편한 각질·모공 케어 토너패드를 찾는 소비자",
+   "why_it_hooks": "파란색 용기와 흰 배경의 강한 색 대비로 제품이 즉시 눈에 들어오고, \"10 Million Units\"와 \"#1 Global Best Seller\" 같은 큰 숫자·랭킹 문구가 구매 불안을 먼저 낮춥니다.",
+   "pdp": "{\"first_screen_hook\": \"VOGUE 추천, 6M 누적 판매, Amazon #1 뱃지를 제품 사진 옆에 붙여 첫 화면에서 검증된 인기 제품임을 드러냅니다.\", \"sections\": [{\"name\": \"첫 화면 제품·뱃지\", \"role\": \"사회적 증거\", \"copy\": \"VOGUE-APPROVED / Global Cumulative Sales 6M / amazon #1 / medicube ZERO PORE PAD 155g (70 pads)\", \"share\": 10}, {\"name\": \"글로벌 베스트셀러\", \"role\": \"사회적 증거\", \"copy\": \"#1 Global Best Seller / Zero Pore Pad / Over 10 Million Units Sold Worldwide / Nearly 5 units sold every minute\", \"share\": 12}, {\"name\": \"제품 소개 헤드\", \"role\": \"공감 후킹·제품 정의\", \"copy\": \"Just Swipe & Smooth! / Zero Pore Pad / Dual-action toner pad for pores and skin texture\", \"share\": 8}, {\"name\": \"제품 다각도 컷\", \"role\": \"제품 확인\", \"copy\": \"medicube ZERO PORE PAD 제품 이미지 (용기 2개 구성)\", \"share\": 5}, {\"name\": \"성분 설명\", \"role\": \"근거 제시\", \"copy\": \"Powerful Ingredients from Nature / Easy & Effective Pore Care / Fruit Complex (AHA) / 0.45% White Willow Bark (Natural BHA Source) / Cypress Tree Leaf / *The above information pertains only to the characters of the raw materials.\", \"share\": 14}, {\"name\": \"비포애프터 임상 결과\", \"role\": \"효과 증명\", \"copy\": \"Visible Results in 2 Weeks / Blackheads reduced by 44.93% / Excess Oil/Sebum reduced by 30.48% / Pore appearance reduced by 7.28% / Clinically Tested by P&K Skin Research Center\", \"share\": 15}, {\"name\": \"양면 패드 설명\", \"role\": \"차별점 제시\", \"copy\": \"Dual-sided pad for smoother, glowing skin / Soft Side: Hydrates and soothes / Textured Side: Exfoliates and removes dead skin cells\", \"share\": 12}, {\"name\": \"사용법\", \"role\": \"사용 방법 안내\", \"copy\": \"How to Use 1. Textured Side로 각질 케어 2. Smooth Side로 진정 3. 흡수 후 루틴 진행 / Tip. Pair with other Zero Pore products / AM & PM, Can be used everyday\", \"share\": 11}, {\"name\": \"사은품 안내\", \"role\": \"구매 유도\", \"copy\": \"Free / Red Centellaca Mask 증정\", \"share\": 5}, {\"name\": \"구성 옵션\", \"role\": \"행동 유도·구매 결정\", \"copy\": \"medicube ZERO PORE PAD 155g / 5.46 oz (70 pads) 단품 및 다수 구성 이미지\", \"share\": 8}], \"proofs\": {\"임상 시험\": true, \"성분 설명\": true, \"비포애프터\": true, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": false}}}",
+   "palette": [
+    {
+     "hex": "#1461D6",
+     "pct": 31
+    },
+    {
+     "hex": "#EBEEF1",
+     "pct": 24
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 17
+    },
+    {
+     "hex": "#FCFCFC",
+     "pct": 15
+    },
+    {
+     "hex": "#6EAEE1",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "medicube Zero Pore Pad | Dual-Textured Pad for Exfoliation and Pores",
+  "height_px": 7740,
+  "link_url": "https://medicube.us/products/zero-pore-pad-1",
+  "region": "미국",
+  "category": "화장품"
+ },
+ {
+  "id": "1a8918a5f99c",
+  "brand": "아누아",
+  "channel": "상세페이지",
+  "source_name": "아누아 국내 공식몰",
+  "page_url": "https://anua.kr/product/detail.html?product_no=533&cate_no=1&display_group=5",
+  "image_src": "https://anua.kr/product/detail.html?product_no=533&cate_no=1&display_group=5",
+  "collected_at": "2026-12-28",
+  "hash": "cee970cc79723238",
+  "image": "images/1a8918a5f99c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "아누아",
+   "product": "[SET] 트러블 더블케어 세트 (아누아 히알루론 77 흐름 세트: 어성초 레드 스팟 크림, 어성초 77 수딩 세럼, 어성초 크림 마스크 2매 사은품, 77 히알루론 수딩 토너)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "단독 특가",
+    "secondary": [
+     "사은품 증정",
+     "성분·효능",
+     "피부 진정"
+    ]
+   },
+   "copy": {
+    "main": "단독 특가 사은품 증정",
+    "sub": "어성초 크림 마스크 2매",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 좌측에 '단독 특가·사은품 증정' 배지를 두고, 중앙에 크림 튜브와 세럼 병을 나란히 배치했으며, 우측 원형 박스에 사은품 마스크 2매를 넣어 혜택을 보조 설명함. 하단 토너 컷은 우상단 '피부 진정' 원형 배지로 마무리.",
+   "tone": [
+    "청량",
+    "진정",
+    "신뢰감"
+   ],
+   "target": "트러블·진정 케어가 필요한 민감성·트러블성 피부를 가진 20~30대 소비자",
+   "why_it_hooks": "민트·그린 톤의 깨끗한 배경과 큼직한 제품 병·튜브가 먼저 눈에 들어오며, '단독 특가'와 '사은품 증정' 배지가 즉각적인 구매 이유를 제시합니다.",
+   "pdp": {
+    "first_screen_hook": "'단독 특가 사은품 증정' 배지와 함께 세럼·크림 제품 컷을 크게 보여주어 혜택과 제품을 동시에 전달",
+    "sections": [
+     {
+      "name": "첫 화면 혜택 배너",
+      "role": "구매 동기 제시",
+      "copy": "단독 특가 / 사은품 증정 / 어성초 크림 마스크 2매",
+      "share": 20
+     },
+     {
+      "name": "세트 제품 구성",
+      "role": "제품 소개",
+      "copy": "HEARTLEAF + CENTELLA 레드 스팟 크림, HEARTLEAF 77 B3ZINC 수딩 세럼",
+      "share": 25
+     },
+     {
+      "name": "토너 제품 소개",
+      "role": "추가 제품 소개",
+      "copy": "HEARTLEAF 77 HYALURON SOOTHING TONER, 피부 진정",
+      "share": 20
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#DDF6E7",
+     "pct": 26
+    },
+    {
+     "hex": "#D5E6DD",
+     "pct": 23
+    },
+    {
+     "hex": "#E7F9EE",
+     "pct": 20
+    },
+    {
+     "hex": "#94B9A6",
+     "pct": 20
+    },
+    {
+     "hex": "#F6FBF8",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "[SET] 트러블 더블케어 세트 - 아누아 Anua",
+  "height_px": 3147,
+  "link_url": "https://anua.kr/product/detail.html?product_no=533&cate_no=1&display_group=5",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "1a4dfafb869c",
+  "brand": "넘버즈인",
+  "channel": "상세페이지",
+  "source_name": "넘버즈인 국내 공식몰",
+  "page_url": "https://numbuzin.com/product/detail.html?product_no=173",
+  "image_src": "https://numbuzin.com/product/detail.html?product_no=173",
+  "collected_at": "2026-12-28",
+  "hash": "c888e4c58e1bc0f0",
+  "image": "images/1a4dfafb869c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "넘버즈인",
+   "product": "넘버즈인 마스크팩 6종 1+1 (총 10매) — 1번 클리어 수딩거즈팩, 2번 로즈 PDRN 콜라겐 플럼핑 마스크팩 등",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "1억장 누적 판매 및 마스크팩 1위 랭킹",
+    "secondary": [
+     "수분 폭탄 흡수 효과 (속수분 112%)",
+     "멸균 인증 시트",
+     "콜라겐 690,000,000ppb 압도적 폭탄",
+     "1+1 구성"
+    ]
+   },
+   "copy": {
+    "main": "1등 마스크팩의 압도적 판매량 / 누적 판매 1억장 돌파",
+    "sub": "피부 고민의 정답, 넘버즈인 / 역대급 수분폭탄! 클리어 수딩거즈팩 / 탄력, 생기 잃은 얼굴엔 급-속 콜라겐 충전 푸딩젤리 플럼핑팩",
+    "cta": "[1억장 판매] 마스크팩 6종 1+1 (총 10매)"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단에 로고와 고민별 라인업(수분·플럼핑·피부결 등 6개 라인)을 카드 목록으로 배치하고, 하단에 '1억장' 판매 수치를 대형 텍스트로 강조. 상세 구간에서는 제품 시트를 전면에 두고 큰 숫자(3, 2, 1)로 섹션을 나눔.",
+   "tone": [
+    "청량·산뜻",
+    "임상 근거 중심",
+    "역동적 팝"
+   ],
+   "target": "건조·트러블·탄력 저하 등 피부 고민을 가진 20~40대 여성 중 마스크팩을 자주 구매하는 소비자",
+   "why_it_hooks": "'1억장', '1등'처럼 검증된 판매 규모를 큰 숫자로 내세워 신뢰를 주고, 파랑·핑크 등 선명한 배경색과 굵은 타이포로 스크롤 중 즉시 눈에 띕니다.",
+   "pdp": {
+    "first_screen_hook": "'1등 마스크팩의 압도적 판매량, 누적 판매 1억장 돌파'라는 대형 숫자 카피를 파란 배경 위에 배치해 권위와 규모를 먼저 각인시킵니다.",
+    "sections": [
+     {
+      "name": "브랜드 라인업 소개",
+      "role": "공감 후킹",
+      "copy": "피부 고민의 정답, 넘버즈인 / 유분·트러블→1번, 탄력·생기→2번, 모공·요철→3번, 각질→4번, 잡티·흔적→5번, 주름·노화→9번",
+      "share": 10
+     },
+     {
+      "name": "판매량 후킹",
+      "role": "사회적 증거",
+      "copy": "1등 마스크팩의 압도적 판매량 / 누적 판매 1억장 돌파 (24.09.09 올리브영 판매랭킹 1위, 22~26년 누적 판매량)",
+      "share": 8
+     },
+     {
+      "name": "1번 클리어 수딩거즈팩 소개",
+      "role": "해결책 제시",
+      "copy": "역대급 수분폭탄! 클리어 수딩거즈팩 / 히알루로닉 판테놀 클리어 수딩거즈팩",
+      "share": 6
+     },
+     {
+      "name": "멸균 인증",
+      "role": "근거",
+      "copy": "멸균 인증서 — 깨끗하게 위생 과정을 거친 시트가 트러블성 피부 환경을 개선",
+      "share": 8
+     },
+     {
+      "name": "수분·트러블 임상 결과",
+      "role": "근거",
+      "copy": "속수분 개선 112% (사용 10분 후) / 트러블 개선 129.1% (사용 4주 후), 비포애프터 이미지",
+      "share": 12
+     },
+     {
+      "name": "2번 제품 소개 전환",
+      "role": "행동 유도",
+      "copy": "리턴 투 거즈, 겔링 팩! (수분폭탄 흡수 후 하얗게 돌아오는 시트 특징)",
+      "share": 5
+     },
+     {
+      "name": "플럼핑팩 소개",
+      "role": "해결책 제시",
+      "copy": "탄력, 생기 잃은 얼굴엔 급-속 콜라겐 충전 / 푸딩젤리 플럼핑팩 (로즈 PDRN 콜라겐)",
+      "share": 6
+     },
+     {
+      "name": "플럼핑 임상 결과",
+      "role": "근거",
+      "copy": "꺼진 볼 볼륨 개선 24% (사용 2주 후), 콜라겐수 65% 담아 차원이 다른 생기 플럼핑, 콜라겐 112.4%·엘라스틴 0.774% in-vitro 결과",
+      "share": 12
+     },
+     {
+      "name": "콜라겐 성분 강조",
+      "role": "성분 설명",
+      "copy": "붙이는 동안 쏟아지는 압도적 콜라겐 폭탄! 6억 9천 ppb 콜라겐 액기스, 200Da 초저분자 콜라겐의 깊고 빠른 흡수",
+      "share": 12
+     },
+     {
+      "name": "탄력 체감 및 제품 질감",
+      "role": "근거",
+      "copy": "속부터 차오르는 탱탱한 탄력 / 콜라겐 흠뻑 머금은 푸딩젤리 시트, 한 장으로 완성하는 리프팅 효과",
+      "share": 9
+     },
+     {
+      "name": "구매 결정 CTA",
+      "role": "행동 유도",
+      "copy": "[1억장 판매] 마스크팩 6종 1+1 (총 10매)",
+      "share": 4
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFE",
+     "pct": 29
+    },
+    {
+     "hex": "#417ABD",
+     "pct": 28
+    },
+    {
+     "hex": "#EBEDEA",
+     "pct": 23
+    },
+    {
+     "hex": "#90C4DF",
+     "pct": 11
+    },
+    {
+     "hex": "#FFF8D5",
+     "pct": 9
+    }
+   ]
+  },
+  "page_title": "[1억장 판매] 마스크팩 6종 1+1 (총 10매) - 넘버즈인",
+  "height_px": 40000,
+  "link_url": "https://numbuzin.com/product/detail.html?product_no=173",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "e76f39142ac9",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=47",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=47",
+  "collected_at": "2026-12-28",
+  "hash": "12ec0f2b5c919233",
+  "image": "images/e76f39142ac9.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "프레시 클렌징 오일 150ml (Derma Nature Fresh Blackhead Jojoba Cleansing Oil)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "인증·임상",
+    "secondary": [
+     "리뷰·랭킹",
+     "성분·효능",
+     "비포애프터"
+    ]
+   },
+   "copy": {
+    "main": "DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL",
+    "sub": "제품 만족도 97% (2019 NOVEMBER, 설문단 293인) / 모공 부피 임상 수치 및 before·after 이미지 / 호호바씨 오일 기반 블랙헤드 케어 (본문 소형 텍스트)",
+    "cta": "리뷰 작성 안내(텍스트 500원 / 포토 1,000원 / 포토 2,000원) 및 구매 유도 제품 노출"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 브랜드 로고 띠 아래 흰 여백 후 보라색 클렌징 오일 제품을 중앙에 배치하고, 투명 오일 질감 클로즈업과 수치형 임상 그래프, 리뷰 이벤트 순으로 세로 나열하는 구조.",
+   "tone": [
+    "클린",
+    "임상 신뢰",
+    "미니멀"
+   ],
+   "target": "블랙헤드·모공 고민이 있고 클렌징 오일 사용을 고려하는 20~30대 여성 소비자.",
+   "why_it_hooks": "보라색 제품 누끼와 투명 오일 클로즈업으로 깔끔한 이미지를 주고, '만족도 97%'와 모공 임상 수치를 전면에 배치해 효과 근거를 빠르게 제시합니다.",
+   "pdp": {
+    "first_screen_hook": "상단 대형 셀리맥스 로고 아래 보라색 클렌징 오일 제품 컷이 여백 속에서 단독으로 나타나 제품 자체를 강조합니다.",
+    "sections": [
+     {
+      "name": "브랜드 헤더",
+      "role": "공감 후킹",
+      "copy": "celimax (로고)",
+      "share": 5
+     },
+     {
+      "name": "제품 등장",
+      "role": "해결책 제시",
+      "copy": "DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL",
+      "share": 8
+     },
+     {
+      "name": "텍스처 클로즈업",
+      "role": "제품 감각 전달",
+      "copy": "(글자 없음, 투명 오일 흐름 이미지)",
+      "share": 7
+     },
+     {
+      "name": "제품 다각도 컷",
+      "role": "제품 확인",
+      "copy": "celimax / DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL",
+      "share": 8
+     },
+     {
+      "name": "쇼핑몰 정보 캡처",
+      "role": "구매 결정 근거",
+      "copy": "프레시 클렌징 오일 / 평점 4.08 (794) / 150ml 16,000원 / 클렌징 오일 15위 / 2020 화해 뷰티 어워드 / 성분 구성 및 피부타입별 성분 정보",
+      "share": 10
+     },
+     {
+      "name": "만족도 설문 결과",
+      "role": "사회적 증거",
+      "copy": "2019 NOVEMBER · 설문단 293인 · 제품 만족도 97% · 브랜드로부터 제품을 무료로 제공받아 2주간 사용 후 솔직하게 응답했습니다",
+      "share": 8
+     },
+     {
+      "name": "모공 부피 임상 그래프",
+      "role": "근거",
+      "copy": "평균 모공 부피 지표 (Mean pore volume, mm³): 시험 제품 사용 전 0.00147 / 4주 사용 후 0.00147 (그래프 수치 표기)",
+      "share": 8
+     },
+     {
+      "name": "모공 비포애프터 이미지",
+      "role": "비포애프터 근거",
+      "copy": "before / after",
+      "share": 8
+     },
+     {
+      "name": "피부 단면 개념도",
+      "role": "성분 작용 설명",
+      "copy": "(글자 없음, 피부 층 및 유효성분 침투 도식)",
+      "share": 6
+     },
+     {
+      "name": "사용 장면",
+      "role": "라이프스타일 공감",
+      "copy": "(글자 없음, 수건으로 얼굴을 닦는 모델 컷)",
+      "share": 7
+     },
+     {
+      "name": "리뷰 이벤트 안내",
+      "role": "행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트 후기 500원 / 포토 후기 1,000원 / 포토 후기 2,000원 (텍스트 100자 이상 조건 표기)",
+      "share": 9
+     },
+     {
+      "name": "제품 재노출 및 라인업",
+      "role": "구매 결정 / 추가 구매 유도",
+      "copy": "DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL / OIL CONTROL MOISTURIZING CREAM (Combination/Oily Skin) / OIL CONTROL MATTIFYING SUN STICK SPF50+ PA++++",
+      "share": 12
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 59
+    },
+    {
+     "hex": "#F9FAFF",
+     "pct": 30
+    },
+    {
+     "hex": "#464349",
+     "pct": 9
+    },
+    {
+     "hex": "#FAFBFD",
+     "pct": 2
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 1
+    }
+   ]
+  },
+  "page_title": "프레시 클렌징 오일 150ml",
+  "height_px": 14192,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=47",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b1ed5835ed80",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=48",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=48",
+  "collected_at": "2026-12-28",
+  "hash": "720cccd262b23132",
+  "image": "images/b1ed5835ed80.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "셀리맥스 더마 네이처 릴리프 마데시카 pH 밸런싱 폼 클렌징 150ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "마데카소사이드·센텔라 아시아티카 진정 성분",
+     "pH 4.2~6 약산성 밸런싱",
+     "리뷰 포인트 보상"
+    ]
+   },
+   "copy": {
+    "main": "마데시카 약산성 폼 클렌징",
+    "sub": "CONTAINS MADECASSOSIDE & CENTELLA ASIATICA / FOR DEEP CLEANSING WITHOUT SKIN IRRITATION",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. (텍스트후기 500원 / 포토후기 1,000원·2,000원)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 대형 브랜드 로고 후 제품 단독컷을 중앙에 배치하고, 아래로 거품 질감 클로즈업, 모델 사용컷, 패키지 연출, pH 수치 그래프, 리뷰 보상 안내, 제품 정보, 다른 제품 교차 판매 순으로 세로 흐름을 구성함.",
+   "tone": [
+    "청결·순한",
+    "미니멀·클린",
+    "차분한 신뢰감"
+   ],
+   "target": "민감하거나 자극에 예민해 순한 세안제를 찾는 20~30대 여성",
+   "why_it_hooks": "흰 배경과 보라색 포인트로 깔끔하고 순해 보이는 인상을 주며, 마데카소사이드·센텔라 등 진정 성분명과 pH 수치를 전면에 내세워 자극 걱정이 있는 소비자의 관심을 바로 끕니다.",
+   "pdp": {
+    "first_screen_hook": "상단 대형 셀리맥스 로고와 제품 단독컷으로 브랜드·제품 정체성을 먼저 각인시킨다.",
+    "sections": [
+     {
+      "name": "브랜드 헤더",
+      "role": "브랜드 각인",
+      "copy": "celimax",
+      "share": 6
+     },
+     {
+      "name": "제품 첫인상 및 제형",
+      "role": "제품 소개",
+      "copy": "DERMA NATURE RELIEF MADECICA pH BALANCING FOAM CLEANSING / CONTAINS MADECASSOSIDE & CENTELLA ASIATICA / FOR DEEP CLEANSING WITHOUT SKIN IRRITATION",
+      "share": 12
+     },
+     {
+      "name": "제형 클로즈업",
+      "role": "사용감 증명",
+      "copy": "(글자 없음, 풍성한 거품 질감 클로즈업)",
+      "share": 10
+     },
+     {
+      "name": "패키지 연출",
+      "role": "구매 욕구 자극",
+      "copy": "celimax / DERMA NATURE RELIEF MADECICA pH BALANCING FOAM CLEANSING",
+      "share": 8
+     },
+     {
+      "name": "모델 사용컷",
+      "role": "라이프스타일 공감",
+      "copy": "(글자 없음, 수건으로 얼굴을 감싼 모델)",
+      "share": 8
+     },
+     {
+      "name": "사용 연출",
+      "role": "사용감 전달",
+      "copy": "(글자 없음, 튜브에서 거품이 흘러내리는 연출)",
+      "share": 8
+     },
+     {
+      "name": "pH 근거",
+      "role": "근거 제시",
+      "copy": "ph 4.2~6 약산성존 / 건강한 피부 (산성 1~3, 문제성 피부 7~9, 알카리성 10~11 대비 그래프)",
+      "share": 12
+     },
+     {
+      "name": "리뷰 보상 안내",
+      "role": "사회적 증거·참여 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. / 텍스트후기 500원 (100자 이상) / 포토후기 1,000원 (100자 이상+사진 1장) / 포토후기 2,000원 (200자 이상+사진 1장)",
+      "share": 10
+     },
+     {
+      "name": "제품 정보 확인",
+      "role": "상품 상세 확인",
+      "copy": "마데시카 약산성 폼 클렌징 / 150ml 튜브 제품컷",
+      "share": 8
+     },
+     {
+      "name": "교차 판매",
+      "role": "추가 구매 유도",
+      "copy": "DERMA NATURE FRESH BLACKHEAD JOJOBA CLEANSING OIL / OIL CONTROL MOISTURIZING CREAM / OIL CONTROL MATTIFYING SUN STICK SPF50+ PA++++",
+      "share": 18
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 59
+    },
+    {
+     "hex": "#F9FAFF",
+     "pct": 32
+    },
+    {
+     "hex": "#5F5E5F",
+     "pct": 8
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 1
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "마데시카 폼 클렌징 150ml",
+  "height_px": 13559,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=48",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "d3a374b8298a",
+  "brand": "셀리맥스",
+  "channel": "상세페이지",
+  "source_name": "셀리맥스 국내 공식몰",
+  "page_url": "https://celimax.co.kr/product/detail.html?product_no=49",
+  "image_src": "https://celimax.co.kr/product/detail.html?product_no=49",
+  "collected_at": "2026-12-28",
+  "hash": "69168fe9c2323232",
+  "image": "images/d3a374b8298a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "셀리맥스",
+   "product": "셀리맥스 더마 네이처 글루타치온 롱래스팅 톤업크림 35ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품",
+     "리뷰·랭킹",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "DERMA NATURE GLUTATHIONE LONGLASTING TONE-UP CREAM",
+    "sub": "INSTANT SKIN TONE-UP & MOISTURIZATION / FOR ALL-DAY-LONG BRIGHT SKIN",
+    "cta": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. (텍스트후기 ₩500 / 포토후기 ₩1,000 / ₩2,000)"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "전 구간 흰색·라벤더 톤의 제품 컷을 세로로 이어 붙인 구조. 상단 대형 브랜드 로고 아래 튜브 단독컷, 질감 클로즈업, 모델 피부 컷, 제품 연출컷을 거쳐 후기 리워드 안내 후 라인업으로 마무리.",
+   "tone": [
+    "청초함",
+    "투명·맑은 피부",
+    "미니멀"
+   ],
+   "target": "칙칙함 없이 밝고 균일한 톤을 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "흰색 크림 질감 클로즈업과 라벤더 캡의 대비가 강해 한눈에 제품을 인식시킵니다. 글루타치온·톤업이라는 핵심 키워드가 제품 자체에 노출되어 기능 기대감을 만듭니다.",
+   "pdp": {
+    "first_screen_hook": "상단 대형 셀리맥스 로고와 라벤더 캡 튜브 단독컷으로 브랜드·제품 정체성을 즉시 각인시킵니다.",
+    "sections": [
+     {
+      "name": "브랜드 로고 헤더",
+      "role": "브랜드 인지",
+      "copy": "celimax",
+      "share": 6
+     },
+     {
+      "name": "제품 첫 노출",
+      "role": "제품 소개",
+      "copy": "DERMA NATURE GLUTATHIONE LONGLASTING TONE-UP CREAM",
+      "share": 8
+     },
+     {
+      "name": "텍스처 클로즈업",
+      "role": "감각적 공감",
+      "copy": "(텍스트 없음, 크림 질감 컷)",
+      "share": 12
+     },
+     {
+      "name": "모델 피부 컷",
+      "role": "결과 이미지 연상",
+      "copy": "(텍스트 없음, 모델 컷)",
+      "share": 8
+     },
+     {
+      "name": "제품 연출 컷",
+      "role": "제품 디테일",
+      "copy": "INSTANT SKIN TONE-UP & MOISTURIZATION / FOR ALL-DAY-LONG BRIGHT SKIN",
+      "share": 14
+     },
+     {
+      "name": "질감 연출 컷",
+      "role": "사용감 강조",
+      "copy": "(텍스트 없음, 크림 도포 연출)",
+      "share": 10
+     },
+     {
+      "name": "리뷰 리워드 안내",
+      "role": "사회적 증거·행동 유도",
+      "copy": "솔직한 후기는 다른 분들께 큰 도움이 됩니다. 텍스트후기 ₩500 / 포토후기 ₩1,000 / ₩2,000",
+      "share": 12
+     },
+     {
+      "name": "제품 재노출",
+      "role": "구매 결정",
+      "copy": "(제품 단독컷)",
+      "share": 6
+     },
+     {
+      "name": "라인업 크로스셀",
+      "role": "추가 구매 유도",
+      "copy": "DERMA NATURE RELIEF MADECICA pH BALANCING FOAM CLEANSING / FRESH BLACKHEAD JOJOBA CLEANSING OIL / OIL CONTROL MOISTURIZING CREAM / OIL CONTROL MATTIFYING SUN STICK",
+      "share": 18
+     },
+     {
+      "name": "브랜드 로고 푸터",
+      "role": "브랜드 마무리",
+      "copy": "celimax",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FFFFFF",
+     "pct": 59
+    },
+    {
+     "hex": "#F9FAFF",
+     "pct": 32
+    },
+    {
+     "hex": "#434344",
+     "pct": 8
+    },
+    {
+     "hex": "#FEFFFF",
+     "pct": 1
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 0
+    }
+   ]
+  },
+  "page_title": "롱래스팅 톤업크림 35ml",
+  "height_px": 14993,
+  "link_url": "https://celimax.co.kr/product/detail.html?product_no=49",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b166530967fe",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=640",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=640",
+  "collected_at": "2026-12-28",
+  "hash": "39d4d839dcdccf8e",
+  "image": "images/b166530967fe.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 인비저블 콜라겐 펩타이드 선 플루이드 (SPF 50+ PA++++, 50ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "모델·셀럽",
+    "secondary": [
+     "성분·효능",
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "Biodance / INVISIBLE COLLAGEN PEPTIDE SUN FLUID",
+    "sub": "SPF 50+ PA++++ UVA/UVB Protection · 82% 243Da Collagen Water+10 Peptides · Lightweight Serum Texture with an Invisible Finish",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상세페이지 전체가 제품 사진과 모델 컷을 번갈아 배치하며, 상단 제품 컷에서 연핑크 물결 배경 위에 제품을 세우고 중간에 텍스처·모델 사용 컷으로 흐름을 이어가며 마지막에 누끼 제품컷과 텍스트 정보를 배치함.",
+   "tone": [
+    "청초한",
+    "맑고 촉촉한",
+    "가볍고 투명한"
+   ],
+   "target": "자외선 차단은 필요하지만 끈적임과 백탁이 싫은 20~30대 여성 소비자",
+   "why_it_hooks": "연핑크 물결 배경과 투명한 젤 질감 컷이 '촉촉하고 가벼운 선크림'이라는 감각을 즉시 전달합니다. 모델이 얼굴에 제형을 바르는 장면이 사용 장면을 상상하게 만듭니다.",
+   "pdp": {
+    "first_screen_hook": "분홍빛 물결 위에 세워진 제품 사진이 맑고 촉촉한 이미지를 먼저 전달하며 시선을 제품으로 모읍니다.",
+    "sections": [
+     {
+      "name": "제품 첫 화면",
+      "role": "시선 집중",
+      "copy": "Biodance / INVISIBLE COLLAGEN PEPTIDE SUN FLUID / 50+",
+      "share": 15
+     },
+     {
+      "name": "사용 장면",
+      "role": "공감 후킹·사용 상상",
+      "copy": "모델이 얼굴에 제품을 바르는 컷 (텍스트 없음)",
+      "share": 15
+     },
+     {
+      "name": "제형 질감",
+      "role": "감각적 근거",
+      "copy": "손가락 위에 흐르는 젤 제형 (텍스트 없음)",
+      "share": 15
+     },
+     {
+      "name": "제품 연출",
+      "role": "브랜드 무드 강화",
+      "copy": "제품이 물에 쓰러지며 튀는 연출 (텍스트 없음)",
+      "share": 15
+     },
+     {
+      "name": "제형 디테일",
+      "role": "텍스처 확인",
+      "copy": "튜브에서 흘러나오는 제형 (텍스트 없음)",
+      "share": 10
+     },
+     {
+      "name": "제품 정보 요약",
+      "role": "구매 결정 정보",
+      "copy": "SPF 50+ PA++++ UVA/UVB Protection · 82% 243Da Collagen Water+10 Peptides · Lightweight Serum Texture with an Invisible Finish · NET 1.69 fl.oz. (50 ml)",
+      "share": 20
+     },
+     {
+      "name": "마무리 제품컷",
+      "role": "구매 유도",
+      "copy": "Biodance 로고와 제품 (텍스트 없음)",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#E5C1BD",
+     "pct": 33
+    },
+    {
+     "hex": "#F1E2E4",
+     "pct": 19
+    },
+    {
+     "hex": "#F9F0F1",
+     "pct": 19
+    },
+    {
+     "hex": "#A47D78",
+     "pct": 16
+    },
+    {
+     "hex": "#FBF7F8",
+     "pct": 13
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 6020,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=640",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "708d279b6ec9",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=279",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=279",
+  "collected_at": "2026-12-28",
+  "hash": "8fe08e1789086cf1",
+  "image": "images/708d279b6ec9.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "리얼 딥 마스크 시트 (하이드로 세라마이드, 래디언트 비타 나이아신, 리프레싱 씨 켈프, 바이오 콜라겐)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "미니멀한 패키지 디자인과 파스텔 컬러 라인업으로 시선 집중",
+    "secondary": [
+     "제품 컬러 구분을 활용한 라인업 제시",
+     "투명 소재 시트와 물방울·우주 배경 등 촉촉한 연출",
+     "신정 연휴 배송 안내로 구매 시점 환기"
+    ]
+   },
+   "copy": {
+    "main": "Biodance / REAL DEEP MASK",
+    "sub": "Hydro Ceramide, Radiant Vita Niacinamide, Refreshing Sea Kelp, Bio-Collagen (4 SHEETS x 1.19 oz (34 g))",
+    "cta": "일반배송 12/30(수) 16:00까지 / 오늘출발 오후 4시까지"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "미니멀 화이트 배경 위에 패키지를 입체적으로 배치하고, 하단으로 갈수록 시트 제품과 연출 이미지, 마지막에 배송 안내 카드를 배치",
+   "tone": [
+    "미니멀",
+    "청량",
+    "신뢰"
+   ],
+   "target": "간결하고 세련된 디자인의 시트 마스크로 수분·진정 케어를 원하는 20~30대 여성 소비자",
+   "why_it_hooks": "여백이 많은 화이트 배경과 파스텔 컬러 패키지가 시선을 모으며, 제품 자체가 디자인 아이템처럼 보여 브랜드 감성을 빠르게 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "흰 배경 위 파스텔 컬러 패키지 4종을 입체적으로 배치해 라인업과 디자인 완성도를 한눈에 보여줍니다.",
+    "sections": [
+     {
+      "name": "브랜드·라인업 인트로",
+      "role": "공감 후킹",
+      "copy": "Biodance / REAL DEEP MASK 패키지 라인업",
+      "share": 12
+     },
+     {
+      "name": "제품 디테일 컷",
+      "role": "제품 확인",
+      "copy": "개별 시트 패키지 4종 (컬러별 구분)",
+      "share": 10
+     },
+     {
+      "name": "시트 질감 연출",
+      "role": "해결책 제시",
+      "copy": "투명 소재 시트와 흰 마스크 형태 클로즈업",
+      "share": 10
+     },
+     {
+      "name": "패키지 재노출",
+      "role": "제품 확인",
+      "copy": "박스형 패키지 4종 재배치",
+      "share": 8
+     },
+     {
+      "name": "성분 라인업 소개",
+      "role": "근거",
+      "copy": "Balance/Refreshing 등 토너·세럼·크림 라인 연관 제품 노출",
+      "share": 12
+     },
+     {
+      "name": "감성 연출 1",
+      "role": "해결책 제시",
+      "copy": "우주·물결 배경 위 제품 부유 연출",
+      "share": 14
+     },
+     {
+      "name": "감성 연출 2",
+      "role": "해결책 제시",
+      "copy": "빛 번짐 속 제품 연출",
+      "share": 10
+     },
+     {
+      "name": "감성 연출 3",
+      "role": "브랜드 신뢰",
+      "copy": "투명 트럭 형태 패키지 연출",
+      "share": 8
+     },
+     {
+      "name": "배송 안내",
+      "role": "행동 유도",
+      "copy": "신정 연휴 배송 안내 / 일반배송 12/30(수) 16:00까지, 오늘출발 오후 4시까지",
+      "share": 16
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#E7E7E6",
+     "pct": 28
+    },
+    {
+     "hex": "#A3A4A3",
+     "pct": 26
+    },
+    {
+     "hex": "#ECECED",
+     "pct": 21
+    },
+    {
+     "hex": "#D5D9CE",
+     "pct": 13
+    },
+    {
+     "hex": "#F0F2F3",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 5375,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=279",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "d4c63d3fa33c",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.co.kr/product/detail.html?product_no=586",
+  "image_src": "https://biodance.co.kr/product/detail.html?product_no=586",
+  "collected_at": "2026-12-28",
+  "hash": "0de89e2331ec63b0",
+  "image": "images/d4c63d3fa33c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 리얼 딥 마스크 (시트 마스크 제품군, 20매 / 4매입 박스 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "1위 랭킹·판매량 증명 (원조 겔 마스크 1위, 올리브영 1위, 2억장 판매돌파)",
+    "secondary": [
+     "한정·마감 (연휴 배송 마감 안내)",
+     "신제품·라인업 확장 (5종 컬러 제품군)",
+     "루틴 제안 (스킨케어 라인 연계)"
+    ]
+   },
+   "copy": {
+    "main": "원조 겔 마스크 1위",
+    "sub": "공식몰 판매 1위 · Best Seller NO.1 amazon · 브랜드 기준 쇼피 1위 · 2024·2025 올리브영 어워즈 WINNER · hwahae awards 1위 · 올리브영 1위(전체 랭킹) · 2억장 판매돌파",
+    "cta": "일반배송 12/30(수) 16:00까지 · 오늘출발 오후 4시까지 · 순차 배송 1/4(월)부터"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단 첫 화면에 '원조 겔 마스크 1위' 헤드라인과 수상·랭킹 뱃지를 배치하고, 하단에 5종 시트 제품 파우치를 나란히 배열해 제품 라인업을 보여주는 구조. 섹션별로 제품 사진, 연출 컷, 배송 캘린더 순으로 이어짐.",
+   "tone": [
+    "청량·산뜻",
+    "프리미엄 미니멀",
+    "신뢰감 있는 세일즈"
+   ],
+   "target": "시트 마스크를 자주 사용하는 20~30대 여성 소비자로, 검증된 인기 제품을 찾는 구매자",
+   "why_it_hooks": "첫 화면의 큰 '1' 오브젝트와 여러 어워드·판매 1위 뱃지가 한 번에 보여 신뢰와 인기를 즉시 전달합니다. 파스텔 5색 파우치 배열이 시각적으로 화사해 스크롤을 멈추게 합니다.",
+   "pdp": "{\"first_screen_hook\": \"분홍빛 대형 '1' 오브젝트와 '원조 겔 마스크 1위' 헤드라인, 아마존·올리브영 등 랭킹 뱃지로 인기와 신뢰를 한눈에 제시한다.\", \"sections\": [{\"name\": \"첫 화면 랭킹 헤더\", \"role\": \"사회적 증거\", \"copy\": \"원조 겔 마스크 1위 · 공식몰 판매 1위 · Best Seller NO.1 amazon · 올리브영 어워즈 WINNER · hwahae awards 1위\", \"share\": 12}, {\"name\": \"5종 제품 라인업\", \"role\": \"제품 소개\", \"copy\": \"Refreshing Sea Kelp · Hydro-Ceramide · Bio Collagen · Rejuvenating Caviar PDRN · Radiant Vita Niacinamide Real Deep Mask\", \"share\": 10}, {\"name\": \"박스 패키지 소개\", \"role\": \"제품 구성 안내\", \"copy\": \"Biodance 리얼 딥 마스크 4매입 박스 · 2억장 판매돌파\", \"share\": 8}, {\"name\": \"제품 질감 연출\", \"role\": \"제품 감성 연출\", \"copy\": \"시트 질감 클로즈업 이미지(텍스트 없음)\", \"share\": 5}, {\"name\": \"스킨케어 라인 연계\", \"role\": \"루틴 제안\", \"copy\": \"Pore Perfecting Collagen Peptide Cream · Tone Perfecting Collagen Toner 등 라인업 노출\", \"share\": 10}, {\"name\": \"배송 안내 캘린더\", \"role\": \"행동 유도·마감 안내\", \"copy\": \"신정 연휴 배송 안내 · 일반배송 12/30(수) 16:00까지 · 순차 배송 1/4(월)부터\", \"share\": 18}, {\"name\": \"올리브영 1위 헤더\", \"role\": \"사회적 증거 전환\", \"copy\": \"올리브영 1등!\", \"share\": 5}, {\"name\": \"원조 겔 마스크 랭킹 섹션\", \"role\": \"구매 결정\", \"copy\": \"원조 겔 마스크 · 공식몰 1위 · Best Seller NO.1 amazon · 브랜드 기준 쇼피 1위 · 2024·2025 올리브영 어워즈 · hwahae 1위 · 올리브영 1위(전체 랭킹) · 5종 시트 제품 파우치\", \"share\": 22}], \"proofs\": {\"임상 시험\": false, \"성분 설명\": false, \"비포애프터\": false, \"리뷰 캡처\": false, \"수상·랭킹\": true, \"전문가 추천\": false, \"인증 마크\": false, \"모델·셀럽\": false}}}",
+   "palette": [
+    {
+     "hex": "#A39BB3",
+     "pct": 36
+    },
+    {
+     "hex": "#ECECED",
+     "pct": 24
+    },
+    {
+     "hex": "#32252A",
+     "pct": 18
+    },
+    {
+     "hex": "#F0F2F3",
+     "pct": 12
+    },
+    {
+     "hex": "#CCD4BB",
+     "pct": 10
+    }
+   ]
+  },
+  "page_title": "바이오던스 | Biodance",
+  "height_px": 7984,
+  "link_url": "https://biodance.co.kr/product/detail.html?product_no=586",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
   "id": "d0bf3386a450",
   "brand": "메디큐브",
   "channel": "상세페이지",
