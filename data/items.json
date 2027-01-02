@@ -1,5 +1,2231 @@
 [
  {
+  "id": "7d2704a4c4fc",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=143",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=143",
+  "collected_at": "2027-01-02",
+  "hash": "3e5c5c93e35bedad",
+  "image": "images/7d2704a4c4fc.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 마일드 선 크림 (SPF50+ PA++++)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "저분자 히알루론산 함유 순한 선크림",
+    "secondary": [
+     "SPF50+ PA++++ 자외선 차단",
+     "친환경 재활용 튜브(CLEAN & VEGAN)",
+     "신제품 세트 구성",
+     "YOUR SKIN IS OUR PLANET 브랜드 메시지"
+    ]
+   },
+   "copy": {
+    "main": "DIVE IN Mild Sun Cream",
+    "sub": "Low Molecular Hyaluronic Acid / SPF50+ PA++++",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "흰색·하늘색 톤의 튜브 제품을 중심에 배치하고, 상단에 브랜드 로고와 제품명을 정갈하게 두며, 하단 성분명으로 정보를 정리한 구조. 세트 구성 컷은 전개된 박스와 함께 보여준다.",
+   "tone": [
+    "청량·수분감",
+    "미니멀",
+    "클린 뷰티"
+   ],
+   "target": "자외선 차단제의 끈적임과 자극이 부담스러운 민감성·건성 피부 사용자 및 데일리 선크림을 찾는 20~30대 여성",
+   "why_it_hooks": "밝고 투명한 하늘색 포인트와 흰 배경이 깔끔해 상세페이지 첫 화면에서 청결하고 가벼운 인상을 준다. 저분자 히알루론산이라는 성분명이 제품 본체 바로 아래에 노출되어 기능 기대감을 키운다.",
+   "pdp": {
+    "first_screen_hook": "흰 튜브와 하늘색 캡을 한눈에 보여주는 제품 클로즈업으로, 순하고 수분감 있는 선크림이라는 인상을 첫 화면에서 전달한다.",
+    "sections": [
+     {
+      "name": "제품 첫인상 컷",
+      "role": "공감 후킹",
+      "copy": "YOUR SKIN IS OUR PLANET / CLEAN & VEGAN RECYCLED TUBE",
+      "share": 10
+     },
+     {
+      "name": "제품 정면 클로즈업",
+      "role": "해결책 제시",
+      "copy": "DIVE IN Mild Sun Cream / Low Molecular Hyaluronic Acid / SPF50+ PA++++",
+      "share": 15
+     },
+     {
+      "name": "세트 구성 및 패키지",
+      "role": "구매 결정",
+      "copy": "DIVE INTO POSITIVE MOMENT / 세트 구성품(샘플·미니어처·본품 박스)",
+      "share": 25
+     },
+     {
+      "name": "제품 박스 디테일",
+      "role": "근거",
+      "copy": "Low Molecular Hyaluronic Acid / SPF50+ PA++++ / 60ml 1.02 fl.oz.",
+      "share": 15
+     },
+     {
+      "name": "2병 제품 연출컷",
+      "role": "행동 유도",
+      "copy": "DIVE IN Mild Sun Cream / SPF50+ PA++++ / Low Molecular Hyaluronic Acid",
+      "share": 20
+     },
+     {
+      "name": "스크롤 마감 컷",
+      "role": "브랜드 신뢰",
+      "copy": "Torriden 로고",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#6E6C63",
+     "pct": 33
+    },
+    {
+     "hex": "#3F3C40",
+     "pct": 20
+    },
+    {
+     "hex": "#959791",
+     "pct": 19
+    },
+    {
+     "hex": "#B9B9B3",
+     "pct": 16
+    },
+    {
+     "hex": "#DBD9CE",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 3870,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=143",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "6eeb8d61e2dc",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2285",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2285",
+  "collected_at": "2027-01-02",
+  "hash": "fe9ea00fe32d0707",
+  "image": "images/6eeb8d61e2dc.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 저분자 히알루론산 수분 마스크 (HYDRATE & GLOW)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "흡수력 3배 강화 속수분 충전 (세럼 한 병의 수분감을 마스크 한 장에)",
+    "secondary": [
+     "3중 수분 밀착",
+     "속보습 혁신 마스크",
+     "1등 속수분 플럼핑 마스크팩 10매",
+     "겉수분 134.16%·속수분 9.23% 증가 수치"
+    ]
+   },
+   "copy": {
+    "main": "세럼 한 병의 꽉 찬 수분감 고기능 수분 마스크",
+    "sub": "흡수력 3배 강화한 속수분 충전 → 더 깊고 풍부해진 수분 플럼핑 → 원단 무게의 7배 수분핏 시트",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 마스크 한 장 제품컷과 헤드카피를 배치하고, 우측에 3단계 원형 도식(흡수력 3배 → 수분 플럼핑 → 7배 수분핏)으로 효능 흐름을 제시. 중반부는 겉수분·속수분 비교 이미지와 수치, 하단은 제품 사용 컷과 자르기 안내 순으로 구성.",
+   "tone": [
+    "청량",
+    "신뢰감",
+    "수분 집중"
+   ],
+   "target": "건조함과 속당김으로 수분 케어를 강화하고 싶은 20~30대 여성 스킨케어 소비자",
+   "why_it_hooks": "파란 그라데이션과 물방울 연출로 '수분'이라는 직관적 이미지를 즉시 전달하고, 큰 헤드카피와 '3배', '7배' 등 구체적 수치가 시선을 멈추게 합니다.",
+   "pdp": {
+    "first_screen_hook": "파란 배경 위 마스크 팩 제품컷과 '세럼 한 병의 꽉 찬 수분감' 헤드카피, 원형 도식 3단계가 수분 충전 효능을 한눈에 전달한다.",
+    "sections": [
+     {
+      "name": "헤드 카피 및 제품 소개",
+      "role": "공감 후킹",
+      "copy": "마스크 한 장에 담아낸 세럼 한 병의 꽉 찬 수분감 고기능 수분 마스크 / #속보습혁신마스크 #3중수분밀착",
+      "share": 12
+     },
+     {
+      "name": "3단계 효능 도식",
+      "role": "해결책 제시",
+      "copy": "흡수력 3배 강화한 속수분 충전 → 더 깊고 풍부해진 수분 플럼핑 → 원단 무게의 7배 수분핏 시트",
+      "share": 8
+     },
+     {
+      "name": "흡수 원리 설명",
+      "role": "근거",
+      "copy": "피부 속까지 촘촘히 전달됐을까요? 수분 흡수력에 집중했어요.",
+      "share": 8
+     },
+     {
+      "name": "수분 수치 비교",
+      "role": "근거",
+      "copy": "겉수분 134.16% 증가 / 속수분 9.23% 증가",
+      "share": 10
+     },
+     {
+      "name": "제품 사용 이미지",
+      "role": "제품 신뢰 강화",
+      "copy": "DIVE IN HYDRATE & GLOW + 5D Hyaluronic Acid + Allantoin + Panthenol",
+      "share": 10
+     },
+     {
+      "name": "컨셉 메시지",
+      "role": "공감 후킹",
+      "copy": "끈적임은 줄이고 속수분은 채워 속당김 피부 집중 케어",
+      "share": 8
+     },
+     {
+      "name": "임상 시험 출처 고지",
+      "role": "근거",
+      "copy": "1) 즉각적 피부 수분 개선 인체적용시험 ~ 5) 민감성 피부 자극 인체적용시험 (프로엠 피부임상연구센터, 2026.03 진행)",
+      "share": 12
+     },
+     {
+      "name": "실사용 사진 및 제품 구성",
+      "role": "사회적 증거",
+      "copy": "1등 속수분 플럼핑 마스크팩 10매 / 자르기 안내",
+      "share": 20
+     },
+     {
+      "name": "제품 클로즈업",
+      "role": "행동 유도",
+      "copy": "고수분 밀착 / 27ml | 0.91fl.oz.",
+      "share": 12
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#1C71D0",
+     "pct": 27
+    },
+    {
+     "hex": "#B5E4F6",
+     "pct": 22
+    },
+    {
+     "hex": "#DDEEF9",
+     "pct": 20
+    },
+    {
+     "hex": "#63B7E2",
+     "pct": 19
+    },
+    {
+     "hex": "#EDFAFE",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 8226,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2285",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "29e691b1ba3f",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=205",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=205",
+  "collected_at": "2027-01-02",
+  "hash": "daf29b80c0d8dc80",
+  "image": "images/29e691b1ba3f.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "솔리드인 립 에센스",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "올리브영 어워즈 3관왕 수상",
+    "secondary": [
+     "올리브영 리뷰 평점 4.8/5",
+     "임상 시험 수치(입술 보습 38.15% 개선)",
+     "5D 복합 세라마이드 성분"
+    ]
+   },
+   "copy": {
+    "main": "솔리드인 립 에센스",
+    "sub": "올리브영 립케어 부문 3년 연속, 3관왕! 2026 올리브영 어워즈 립케어 부문 1위 / 2025 올리브영 어워즈 립케어 부문 1위 / 2024 올리브영 어워즈 립케어 부문 위너",
+    "cta": "누적 생산량 0개 돌파! (이미지 내 수치 미표기)"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "첫 화면에 수상 문구와 대형 제목을 배치하고, 제품 튜브와 큰 '1' 모양 젤리 오브제를 중앙에 둔 뒤 어워즈 뱃지를 우측에 나열. 이후 비포애프터, 성분 설명, 임상 수치, 제품 클로즈업 순으로 긴 세로 흐름.",
+   "tone": [
+    "밝고 상쾌한",
+    "고보습·촉촉함",
+    "신뢰·임상 기반"
+   ],
+   "target": "건조하고 거친 입술 관리를 원하며, 올리브영 어워즈 등 검증된 제품을 찾는 20~30대 여성",
+   "why_it_hooks": "노란색 그라데이션과 큰 '1' 오브제가 첫 화면에서 강한 존재감을 주고, 3년 연속 수상이라는 명확한 신뢰 신호가 구매 욕구를 자극합니다.",
+   "pdp": {
+    "first_screen_hook": "'3년 연속, 3관왕!' 수상 문구와 큰 '1' 젤리 오브제, 제품 튜브가 한 화면에 들어와 랭킹 신뢰감을 즉시 전달",
+    "sections": [
+     {
+      "name": "타이틀·수상 이력",
+      "role": "사회적 증거",
+      "copy": "올리브영 립케어 부문 3년 연속, 3관왕! / 솔리드인 립 에센스",
+      "share": 12
+     },
+     {
+      "name": "비포애프터·고객 리뷰",
+      "role": "공감 후킹",
+      "copy": "올리브영 리뷰 평점 4.8/5 #보습밀착립에센스 / 사용 전후 입술 비교 / 고객 후기 '촉촉하게 유지'",
+      "share": 10
+     },
+     {
+      "name": "문제 제기",
+      "role": "공감 후킹",
+      "copy": "들뜬 각질을 잠재우는 고보습 립 에센스 / 입술 피부의 보습 유지력, 왜 중요할까요?",
+      "share": 10
+     },
+     {
+      "name": "성분 설명",
+      "role": "근거",
+      "copy": "5D 복합 세라마이드 흡수 설계 / STEP01~03 보습·각질·거칠기 개선 흐름",
+      "share": 12
+     },
+     {
+      "name": "고함량 성분 반문",
+      "role": "해결책 제시",
+      "copy": "고함량 성분에도 피부 고민이 나아지지 못했다면? / 흡수를 확인하세요",
+      "share": 8
+     },
+     {
+      "name": "기술 설명",
+      "role": "근거",
+      "copy": "5D 복합 세라마이드 X 딥 액티브 시스템(Deep-Active System)",
+      "share": 10
+     },
+     {
+      "name": "임상 수치",
+      "role": "근거",
+      "copy": "입술 보습 개선 0.00% 표기 이미지 / 입술 각질량·거칠기 개선 / 인체적용시험 결과",
+      "share": 12
+     },
+     {
+      "name": "원료 설명",
+      "role": "성분 설명",
+      "copy": "제주산 톳 추출물(입술 보습 개선) / 호호바씨오일(수분 손실 방지)",
+      "share": 8
+     },
+     {
+      "name": "안전성·임상 인증",
+      "role": "인증·신뢰",
+      "copy": "연한 입술 피부도 안심하고 사용하는 진짜 고보습 립 에센스 / Clinically Tested 체크리스트",
+      "share": 10
+     },
+     {
+      "name": "보습·각질 시너지 정리",
+      "role": "구매 결정",
+      "copy": "건조한 각질은 눌러주고 보습은 잡아주는 수분 보습 시너지",
+      "share": 8
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": true,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#FDF8E2",
+     "pct": 26
+    },
+    {
+     "hex": "#E4B74A",
+     "pct": 25
+    },
+    {
+     "hex": "#E8D890",
+     "pct": 20
+    },
+    {
+     "hex": "#F0ECC1",
+     "pct": 18
+    },
+    {
+     "hex": "#FCF0D8",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 19698,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=205",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "b67bc2de1530",
+  "brand": "토리든",
+  "channel": "상세페이지",
+  "source_name": "토리든 국내 공식몰",
+  "page_url": "https://torriden.com/goods/goods_view.php?goodsNo=2285&mtn=2%5E%7C%5EBest+Products%5E%7C%5En",
+  "image_src": "https://torriden.com/goods/goods_view.php?goodsNo=2285&mtn=2%5E%7C%5EBest+Products%5E%7C%5En",
+  "collected_at": "2027-01-02",
+  "hash": "bea08f87c0e890f0",
+  "image": "images/b67bc2de1530.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "토리든",
+   "product": "토리든 다이브인 마스크 (Torriden DIVE IN Mask, HYDRATE & GLOW, 5D 히알루론산 + 알란토인 + 판테놀)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "비포애프터",
+     "인증·임상",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "세럼 한 병의 꽉 찬 수분감 고기능 수분 마스크",
+    "sub": "흡수력 3배 강화한 속보습 충전 → 더 깊고 풍부해진 수분 플럼핑 → 원단 무게의 7배 수분핏 시트",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "혼합",
+   "layout": "상단에 마스크 카피와 해시태그, 중단에 제품 패키지와 3단계 원형 도식, 하단으로 갈수록 임상 수치·성분 구조·브랜드 스토리를 순차 배치하는 긴 세로형 구성",
+   "tone": [
+    "청량한",
+    "과학적 신뢰",
+    "수분 집중"
+   ],
+   "target": "건조함과 수분 부족을 느끼는 20~40대 여성 중 성분과 임상 근거를 따지는 소비자",
+   "why_it_hooks": "전체가 물방울·수분 질감의 푸른 톤으로 통일되어 첫 화면에서 '수분'이라는 메시지가 즉시 전달됩니다. 큰 헤드라인과 '흡수력 3배', '수분 플럼핑' 같은 수치형 문구가 결합해 기대감을 높입니다.",
+   "pdp": {
+    "first_screen_hook": "파란 물결 배경 위 기울어진 마스크 패키지와 '세럼 한 병의 꽉 찬 수분감' 헤드라인, '#3중수분밀착' 말풍선이 한눈에 수분 마스크임을 전달합니다.",
+    "sections": [
+     {
+      "name": "첫 화면 제품 소개",
+      "role": "공감 후킹",
+      "copy": "마스크 한 장에 담아낸 세럼 한 병의 꽉 찬 수분감 고기능 수분 마스크",
+      "share": 8
+     },
+     {
+      "name": "흡수력 3단계 도식",
+      "role": "해결책 제시",
+      "copy": "흡수력 3배 강화한 속보습 충전 → 더 깊고 풍부해진 수분 플럼핑 → 원단 무게의 7배 수분핏 시트",
+      "share": 7
+     },
+     {
+      "name": "흡수 비교 문제 제기",
+      "role": "공감 후킹",
+      "copy": "피부 속까지 촘촘히 전달됐을까요?",
+      "share": 7
+     },
+     {
+      "name": "흡수 수치 근거",
+      "role": "근거",
+      "copy": "겉수분 134.16% 증가 / 속수분 9.23% 증가",
+      "share": 6
+     },
+     {
+      "name": "신제품 업그레이드 소개",
+      "role": "해결책 제시",
+      "copy": "3배 더 강력해진 속보습의 혁신, NEW 다이브인 마스크",
+      "share": 7
+     },
+     {
+      "name": "핵심 스펙 요약",
+      "role": "근거",
+      "copy": "5D HA, 독자 설계 성분, 수분 플럼핑, 촉촉 수분결, 4종 자극 진정",
+      "share": 8
+     },
+     {
+      "name": "임상 결과 수치",
+      "role": "근거",
+      "copy": "수분 플럼핑 14.76%, 붉은기 진정 67.81%, 건조 각질 개선 90.07%, 사용 전후 비교",
+      "share": 10
+     },
+     {
+      "name": "흡수 한계 공감 및 브랜드 메시지",
+      "role": "공감 후킹",
+      "copy": "고함량 성분에도 피부 고민이 나아지지 못했다면? 이제는 흡수를 확인하세요! DEEP DIVE INTO YOUR SKIN",
+      "share": 9
+     },
+     {
+      "name": "성분 구조 설명",
+      "role": "근거",
+      "copy": "T-Percent 5D H.A Complex, 고·중·저분자 5가지 히알루론산과 시너지 성분 배합",
+      "share": 10
+     },
+     {
+      "name": "딥 액티브 시스템 설명",
+      "role": "근거",
+      "copy": "5D 핵심 성분과 Deep-Active System 결합으로 속까지 흡수",
+      "share": 8
+     },
+     {
+      "name": "히알루론산 흡수 비교 실험",
+      "role": "근거",
+      "copy": "저분자·고분자 히알루론산 대비 T-Percent 5D HA 피부 속까지 고른 흡수",
+      "share": 8
+     },
+     {
+      "name": "브랜드 스토리 및 임상 출처",
+      "role": "구매 결정",
+      "copy": "토리든은 토리든이 만듭니다 / 흡수설계 뷰티 토리든 / 임상 시험 주석",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": true,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#1C71D0",
+     "pct": 28
+    },
+    {
+     "hex": "#B5E4F6",
+     "pct": 21
+    },
+    {
+     "hex": "#DDEEF9",
+     "pct": 20
+    },
+    {
+     "hex": "#64B8E2",
+     "pct": 19
+    },
+    {
+     "hex": "#EDFAFE",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "토리든 Torriden",
+  "height_px": 17972,
+  "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2285&mtn=2%5E%7C%5EBest+Products%5E%7C%5En",
+  "region": "국내",
+  "category": "화장품",
+  "from_banner": "9543dbc80309"
+ },
+ {
+  "id": "60f742d3b743",
+  "brand": "달바",
+  "channel": "상세페이지",
+  "source_name": "달바 국내 공식몰",
+  "page_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000521",
+  "image_src": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000521",
+  "collected_at": "2027-01-02",
+  "hash": "8fc494b0f0926b69",
+  "image": "images/60f742d3b743.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "달바",
+   "product": "달바 화이트 트러플 리턴 오일 크림 클렌저(튜브형) 100ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "정품 인증",
+    "secondary": [
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "정품 인증 라벨 도입 안내",
+    "sub": "최근 국내 화장품 가품 유통 사례가 확인됨에 따라, 달바 제품을 이용해 주시는 고객님께서 더욱 안심하고 사용하실 수 있도록 일부 제품에 정품 인증 라벨을 적용하고 있습니다.",
+    "cta": "확인하기"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "텍스트",
+   "layout": "상단에 d'Alba SIGNATURE PROFESSIONAL HAIR 대형 타이포 블록을 배치하고, 중단부에 정품 인증 라벨 3종 비교, 하단에 STEP별 인증 절차와 제품 컷을 순서대로 배치한 세로 긴 구성",
+   "tone": [
+    "신뢰감",
+    "모노톤 프리미엄",
+    "안내형"
+   ],
+   "target": "가품 유통을 우려하는 달바 기존 구매 고객 및 온라인에서 제품을 구매하는 소비자",
+   "why_it_hooks": "흑백 대형 타이포와 '정품' 키워드가 강하게 대비되어 눈에 띄며, 가품 우려라는 구매자의 불안을 직접 건드려 끝까지 읽게 만듭니다.",
+   "pdp": {
+    "first_screen_hook": "검정 배경 위 흰색 대형 'd'Alba SIGNATURE' 타이포가 시선을 끌고, 이어지는 PROFESSIONAL HAIR 문구로 정품 브랜드임을 강조합니다.",
+    "sections": [
+     {
+      "name": "브랜드 타이포 헤더",
+      "role": "브랜드 각인",
+      "copy": "d'Alba SIGNATURE / d'Alba PROFESSIONAL HAIR",
+      "share": 12
+     },
+     {
+      "name": "정품 인증 라벨 도입 안내",
+      "role": "공감 후킹",
+      "copy": "최근 국내 화장품 가품 유통 사례가 확인됨에 따라 정품 인증 라벨을 적용합니다.",
+      "share": 10
+     },
+     {
+      "name": "라벨 종류 및 적용 범위",
+      "role": "근거 제시",
+      "copy": "원형 라벨 / 정품인증라벨(어플 인증) / 정품인증라벨(카메라 인증), 일부 제품 해당, 2026년 1월부터 원형 라벨과 병행",
+      "share": 8
+     },
+     {
+      "name": "어플 정품 인증 방법",
+      "role": "해결책 제시",
+      "copy": "STEP1 앱 설치 / STEP2 d'Alba(달바) 검색 / STEP3 확인하기로 라벨 스캔",
+      "share": 14
+     },
+     {
+      "name": "스캔 결과 안내",
+      "role": "근거 제시",
+      "copy": "정품 / Retry / Fake 판정 기준 안내, 10회 이상 동일 번호 스캔 시 가품 인식 가능",
+      "share": 10
+     },
+     {
+      "name": "카메라 정품 인증 방법",
+      "role": "해결책 제시",
+      "copy": "동영상 모드 플래시 ON 후 골드 로고 확인, 개봉 후 교환 환불 불가",
+      "share": 12
+     },
+     {
+      "name": "유의 사항",
+      "role": "신뢰 보완",
+      "copy": "스캔 결과가 정품확인불가로 표시되거나 확인이 필요한 경우 달바 카카오 플러스 친구 또는 신고하기로 문의",
+      "share": 6
+     },
+     {
+      "name": "제품 소개 컷",
+      "role": "구매 결정",
+      "copy": "화이트 트러플 리턴 오일 크림 클렌저 / UV 에센스 워터풀 플러스 선크림 제품 이미지",
+      "share": 14
+     },
+     {
+      "name": "공통 안내",
+      "role": "신뢰 보완",
+      "copy": "라벨 형태와 관계없이 달바 공식 채널 판매 제품은 정품",
+      "share": 6
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": false,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 54
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 22
+    },
+    {
+     "hex": "#BBB8B8",
+     "pct": 10
+    },
+    {
+     "hex": "#303030",
+     "pct": 8
+    },
+    {
+     "hex": "#F5F5F5",
+     "pct": 6
+    }
+   ]
+  },
+  "page_title": "화이트 트러플 리턴 오일 크림 클렌저(튜브형) 100ml - 달바부티크",
+  "height_px": 8742,
+  "link_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000521",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f6f6e2a93a00",
+  "brand": "달바",
+  "channel": "상세페이지",
+  "source_name": "달바 국내 공식몰",
+  "page_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000784",
+  "image_src": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000784",
+  "collected_at": "2027-01-02",
+  "hash": "d4c0e8f8f4e4f4d4",
+  "image": "images/f6f6e2a93a00.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "달바",
+   "product": "달바 비타 토닝 안티에이징 스프레이 세럼 8퍼센트 70ml",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "성분·효능",
+     "임상·인증",
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "가격 인하 안내 · 15% DOWN 38,000원 → 32,000원",
+    "sub": "2026 신형 리뉴얼 · 피부를 환하게 밝히는 브라이트닝 생기 미스트 / 단 2주, 주름 25.81%, 피부 리프팅 49.58%, 피부톤 1.15% 개선",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "카드뉴스형",
+   "visual_focus": "혼합",
+   "layout": "상단 가격 인하 공지 카드에서 15% DOWN 배지와 할인 가격을 크게 배치한 뒤, 하단으로 내려가며 신형 리뉴얼 소개, 모델 사용컷, 제품 비교표, 임상 그래프, 성분·인증, 제품 정보 순으로 긴 세로 스토리를 구성함",
+   "tone": [
+    "고급스러움",
+    "황금빛 따뜻함",
+    "신뢰감 있는 과학"
+   ],
+   "target": "가격 부담을 느끼면서도 안티에이징·브라이트닝 효과와 가벼운 스프레이 사용감을 원하는 20~40대 여성",
+   "why_it_hooks": "상단의 큰 '15% DOWN' 배지와 할인가가 즉각적인 구매 이유를 주고, 황금빛 컬러 톤과 화이트 트러플 이미지가 고급스러움을 동시에 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "검은 원형 '15% DOWN' 배지와 38,000원→32,000원 할인 가격을 화면 상단에 최대 크기로 배치해 첫 시선을 즉시 가격 혜택으로 끌어옵니다.",
+    "sections": [
+     {
+      "name": "가격 인하 안내",
+      "role": "공감 후킹·가격 혜택 제시",
+      "copy": "고객님의 부담을 덜어드리기 위해 가격 인하 진행 / 15% DOWN 38,000원 → 32,000원",
+      "share": 12
+     },
+     {
+      "name": "신형 리뉴얼 소개",
+      "role": "신제품 후킹·제품 정의",
+      "copy": "2026 신형 리뉴얼 / 피부를 환하게 밝히는 브라이트닝 생기 미스트 / 비타 토닝 나이아신아마이드 5퍼센트 / 액티브 세럼 8%, 비타 세럼 비타민나무수 58%",
+      "share": 8
+     },
+     {
+      "name": "텍스처·사용감 지표",
+      "role": "제품 특성 설명",
+      "copy": "영양·광채감, 보습감, 마무리감(산뜻함~리치함) 5단계 그래프로 제품 사용감 시각화",
+      "share": 6
+     },
+     {
+      "name": "타깃 고민 공감 및 사용 장면",
+      "role": "공감 후킹·사용 장면 제시",
+      "copy": "기미, 잡티케어가 필요한 칙칙한 피부 / 피부에 수분과 브라이트닝 케어를 동시에 선사해 맑고 환한 피부로 가꿔주는 비타 미스트 세럼",
+      "share": 10
+     },
+     {
+      "name": "타사 비교표",
+      "role": "차별화 근거",
+      "copy": "달바 라인업 5종 비교: 액티브 세럼 함량, 주요 성분, 피부 고민별 효과 (5%~10%) 비교",
+      "share": 10
+     },
+     {
+      "name": "임상 결과",
+      "role": "효능 근거",
+      "copy": "TEST 01 브라이트닝 / TEST 02 안티에이징(피부 리프팅) 개선, 2주 사용 후 49.58% 감소 (피시험자 분석 사진, 개인차 有)",
+      "share": 12
+     },
+     {
+      "name": "핵심 포인트 소개",
+      "role": "해결책 제시·차별화",
+      "copy": "Point 2 단 2주 주름 25.81%, 피부 리프팅 49.58%, 피부톤 1.15% 개선 / Point 3 오일 8% 컨디션 부스팅 / Point 4 생기 케어 독자 성분 Truvita™ / Point 5 깃털처럼 내려앉는 섬세한 안개 분사 / Point 6 계면활성제 FREE 비건 멀티 케어",
+      "share": 20
+     },
+     {
+      "name": "성분 스토리",
+      "role": "성분 신뢰 형성",
+      "copy": "주름 개선은 물론 안면 리프팅, 피부톤 개선까지 토탈 얼리 안티에이징 케어 솔루션 / White Truffle 핵심 원료 / 비타민나무수 58%",
+      "share": 8
+     },
+     {
+      "name": "인증·안전성",
+      "role": "신뢰 근거",
+      "copy": "V-LABEL 비건 인증, 인체 피부 일차자극(저자극) 인체적용시험 완료, FSC 친환경 패키지 인증",
+      "share": 5
+     },
+     {
+      "name": "사용법·제품 정보",
+      "role": "구매 전 정보 제공·구매 결정 지원",
+      "copy": "How to USE: 세안 직후 3~5회 흔들어 10~20cm 떨어져 분사 후 가볍게 두드려 흡수 / 용량 70ml, 사용기한, 전성분, 기능성 화장품 심사 정보",
+      "share": 9
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#F8E9B3",
+     "pct": 23
+    },
+    {
+     "hex": "#FCF7DE",
+     "pct": 22
+    },
+    {
+     "hex": "#FFFBF2",
+     "pct": 21
+    },
+    {
+     "hex": "#FFFFFE",
+     "pct": 18
+    },
+    {
+     "hex": "#C8AD75",
+     "pct": 17
+    }
+   ]
+  },
+  "page_title": "비타 토닝 안티에이징 스프레이 세럼 8퍼센트 70ml - 달바부티크",
+  "height_px": 39175,
+  "link_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000784",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "483526391557",
+  "brand": "달바",
+  "channel": "상세페이지",
+  "source_name": "달바 국내 공식몰",
+  "page_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000581",
+  "image_src": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000581",
+  "collected_at": "2027-01-02",
+  "hash": "8d4d6a2b0768697d",
+  "image": "images/483526391557.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "달바",
+   "product": "달바 비타 토닝 세럼 토너 나이아신아마이드 5% 180ml (라인업 제품 일부 포함)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "Vita Toning Serum Toner",
+    "sub": "Peptide Exosome 5% · Niacinamide 5% / Hydration brightening toner for clear and radiant skin",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "각 섹션마다 제품 단품을 중앙에 배치하고, 주변에 성분 수치(5%)와 짧은 효능 문구를 작은 텍스트로 배치한 세로 나열형 구조. 첫 화면은 골드 캡의 토너 병을 크게 배치.",
+   "tone": [
+    "고급스러운",
+    "투명·맑음",
+    "프리미엄 클린"
+   ],
+   "target": "맑고 생기 있는 피부 톤을 원하면서 성분과 제형을 꼼꼼히 비교하는 20~40대 여성 소비자",
+   "why_it_hooks": "골드 캡과 노란 투명 액상이 고급스럽게 대비되며, 페이지 상단에서 '5%'라는 구체적 함량 수치를 내세워 성분 중심의 신뢰를 먼저 줍니다.",
+   "pdp": {
+    "first_screen_hook": "골드 캡과 노란 세럼 토너 병을 화면 중앙에 크게 배치하고, 'Peptide Exosome 5% · Niacinamide 5%' 수치로 성분 기반 효능을 즉시 전달합니다.",
+    "sections": [
+     {
+      "name": "제품 히어로",
+      "role": "첫인상·제품 각인",
+      "copy": "d'Alba piedmont VITA TONING SERUM TONER / Peptide Exosome 5% Niacinamide 5% / Hydration brightening toner for clear and radiant skin",
+      "share": 20
+     },
+     {
+      "name": "라인업 소개 - 세럼",
+      "role": "해결책 제시",
+      "copy": "VITA TONING ANTI-AGING SERUM 8% / Hydrates and nourishes for glowing, radiant skin",
+      "share": 15
+     },
+     {
+      "name": "라인업 소개 - 선크림 쿠션",
+      "role": "루틴 확장",
+      "copy": "WATERFULL FRESH SUN CUSHION / Lightweight Vegan Sunscreen Blocks UV Rays, And Protects Skin / SPF50+ PA++++",
+      "share": 15
+     },
+     {
+      "name": "라인업 소개 - 클렌저",
+      "role": "루틴 확장",
+      "copy": "WHITE TRUFFLE RETURN OIL CREAM CLEANSER / Oil Cream to Foam Cleanser / Soft and smart oil cream to foam cleanser cleans skin once with soft oil cream and once again with rich foam.",
+      "share": 15
+     },
+     {
+      "name": "라인업 소개 - 자외선 차단제",
+      "role": "루틴 완성·행동 유도",
+      "copy": "UV ESSENCE WATERFULL+ / Lightweight Sunscreen UV-A, UV-B Ray Protection for Sensitive Skin / MILD 100% MINERAL FILTER / SPF 50+ PA++++",
+      "share": 20
+     },
+     {
+      "name": "브랜드 마무리",
+      "role": "구매 결정",
+      "copy": "d'Alba piedmont 로고 및 제품 라인업 재노출",
+      "share": 15
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 38
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 36
+    },
+    {
+     "hex": "#EBE2C7",
+     "pct": 17
+    },
+    {
+     "hex": "#766F66",
+     "pct": 6
+    },
+    {
+     "hex": "#000002",
+     "pct": 3
+    }
+   ]
+  },
+  "page_title": "비타 토닝 세럼 토너 나이아신아마이드 5퍼센트 180ml - 달바부티크",
+  "height_px": 4300,
+  "link_url": "https://dalba.co.kr/goods/goods_view.php?goodsNo=1000000581",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "71d073c29d77",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.com/products/biodance-bio-collagen-real-deep-mask",
+  "image_src": "https://biodance.com/products/biodance-bio-collagen-real-deep-mask",
+  "collected_at": "2027-01-02",
+  "hash": "ec6c33f08a2ec8c8",
+  "image": "images/71d073c29d77.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 Bio Collagen-Real Deep Mask (바이오 콜라겐 리얼 딥 마스크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "1위 베스트셀러 콜라겐 마스크 (OG 틱톡 바이럴 마스크, 70M+ 사랑받음)",
+    "secondary": [
+     "1 Night 글로우: 하룻밤 사용 광채",
+     "임상 수치: 수분 204%↑, 탄력 34%↑, 모공 83%↓",
+     "3-4시간 흡수 후 투명해지는 무잔여 시트",
+     "3스텝 루틴 제안 (세럼→크림→마스크)"
+    ]
+   },
+   "copy": {
+    "main": "#1 Best-Selling Collagen Mask",
+    "sub": "Just 1 Night is Enough to Glow",
+    "cta": "Recommended for... Seeking special at-home care / Revitalizing dull skin / Focus on pore care / Desiring improved skin elasticity and a radiant glow"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 패키지를 크게 배치하고, 모델 컷과 큰 헤드라인 카피를 번갈아 배치하는 세로 스토리형 구성. 첫 화면에서는 모델 얼굴 위에 '#1 Best-Selling' 문구와 원형 뱃지(OG Tiktok Viral Mask, 70M+ Loved, no.1 인증, 4 HOURS)를 배치.",
+   "tone": [
+    "청초·투명 글로우",
+    "핑크 파스텔",
+    "신뢰감 있는 임상 톤"
+   ],
+   "target": "모공·탄력·칙칙함 고민이 있어 집에서 집중 케어용 마스크를 찾는 20~30대 여성",
+   "why_it_hooks": "노란·핑크 그라데이션 배경 위 투명한 시트를 쓴 모델 얼굴과 대형 '#1 Best-Selling' 카피가 첫눈에 들어오고, 원형 뱃지의 숫자(70M+, 4 HOURS)가 신뢰와 호기심을 동시에 자극합니다. 브랜드 패키지의 핑크 컬러가 상세 전체에 일관되게 반복됩니다.",
+   "pdp": {
+    "first_screen_hook": "모델이 투명 시트를 얼굴에 붙인 컷 위에 '#1 Best-Selling Collagen Mask'와 'OG TikTok Viral Mask · 70M+ Loved' 원형 뱃지를 겹쳐 사회적 증거와 판매 1위를 동시에 제시합니다.",
+    "sections": [
+     {
+      "name": "패키지 & 첫 화면 후킹",
+      "role": "공감 후킹",
+      "copy": "OG Tiktok Viral Mask / 70M+ Loved / #1 Best-Selling Collagen Mask / 4 HOURS",
+      "share": 12
+     },
+     {
+      "name": "흡수 시간 설명",
+      "role": "해결책 제시",
+      "copy": "3-4 hours Absorbed without watery residue on the skin's surface and turns transparent",
+      "share": 6
+     },
+     {
+      "name": "효과 약속",
+      "role": "해결책 제시",
+      "copy": "#Overnight Mask / Just 1 Night is Enough to Glow",
+      "share": 8
+     },
+     {
+      "name": "베네핏 요약",
+      "role": "해결책 제시",
+      "copy": "Benefits: Deep Hydration, Pore Minimizing, Firming, Radiance",
+      "share": 6
+     },
+     {
+      "name": "임상 결과",
+      "role": "근거",
+      "copy": "Clinically Proven: Skin moisture Increased by 204%, Skin elasticity Increased by 34%, Pore size Decreased by 83%",
+      "share": 12
+     },
+     {
+      "name": "핵심 성분",
+      "role": "근거",
+      "copy": "243Da Collagen Peptide (Minimizes pores and increases skin elasticity) / Galactomyces (Improves skin tone and texture) / Oligo Hyaluronic Acid (Penetrates into deeper layers) / Niacinamide (Brightens the skin and improves wrinkles)",
+      "share": 16
+     },
+     {
+      "name": "사용 후기 체감",
+      "role": "사회적 증거",
+      "copy": "100% agreed, Skin feels visibly radiant after use / Preps and smooths the skin for enhanced makeup application / Pores feel refined",
+      "share": 10
+     },
+     {
+      "name": "루틴 제안",
+      "role": "해결책 제시",
+      "copy": "The Perfect Combination for Intensive Pore Care: STEP1 Collagen Peptide Serum → STEP2 Collagen Peptide Cream → STEP3 Bio Collagen Mask",
+      "share": 12
+     },
+     {
+      "name": "타깃 지정 & 행동 유도",
+      "role": "구매 결정",
+      "copy": "Recommended for... Seeking special at-home care / Revitalizing dull skin / Focus on pore care / Desiring improved skin elasticity and a radiant glow",
+      "share": 8
+     },
+     {
+      "name": "다른 마스크 비교 (라인업)",
+      "role": "구매 결정",
+      "copy": "Which mask is right for you? Bio Collagen(Pore Care·Radiance), Rejuvenating Caviar PDRN(Firming·Skin Renewal), Hydro Cera-nol(Hydration·Soothing), Radiant Vita Niacinamide(Even Skin Tone·Smoothness), Refreshing Sea Kelp(Blemish Care·Sebum Control)",
+      "share": 10
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#D8AEA0",
+     "pct": 35
+    },
+    {
+     "hex": "#F9F5F1",
+     "pct": 23
+    },
+    {
+     "hex": "#F0D6C1",
+     "pct": 23
+    },
+    {
+     "hex": "#9B6D65",
+     "pct": 14
+    },
+    {
+     "hex": "#F3EEE9",
+     "pct": 5
+    }
+   ]
+  },
+  "page_title": "Bio Collagen-Real Deep Mask – Biodance | Unmask Your Own Glow",
+  "height_px": 9460,
+  "link_url": "https://biodance.com/products/biodance-bio-collagen-real-deep-mask",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "91f26059c40c",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.com/products/rejuvenating-caviar-pdrn-real-deep-mask",
+  "image_src": "https://biodance.com/products/rejuvenating-caviar-pdrn-real-deep-mask",
+  "collected_at": "2027-01-02",
+  "hash": "febf217c98fd7fdc",
+  "image": "images/91f26059c40c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "바이오던스 리쥬버네이팅 캐비어 PDRN 리얼 딥 마스크 (시트 마스크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상 수치(수분 +87%, 붉은기 -62%)와 캐비어·PDRN 이중 성분",
+    "secondary": [
+     "캐비어 복합 600,000ppm 함량 강조",
+     "3.5x faster 피부 재생 속도",
+     "4시간 밀착 후 투명하게 흡수되는 제형",
+     "모델 유리(Yuri Lee) 추천 메시지",
+     "베스트셀러 랭킹 배지(no.1) 및 제품 라인업 안내"
+    ]
+   },
+   "copy": {
+    "main": "Biodance's Exclusive New Gel Mask / Revitalizes the skin and strengthens its barrier from within",
+    "sub": "Caviar & PDRN Dual Action / Clinically Proven: Caviar + PDRN Work Better Together",
+    "cta": "Which mask is right for you?"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 패키지와 해시태그 카피를 배치하고, 모델 컷과 큰 수치 카피를 교차 배치한 긴 세로형 상세페이지. 하단에는 라인업을 5개 카드로 정렬.",
+   "tone": [
+    "럭셔리",
+    "임상 신뢰",
+    "투명·맑음"
+   ],
+   "target": "건조하거나 탄력·광채 저하가 고민인 20~40대 여성으로, 성분과 임상 근거를 중시하는 소비자",
+   "why_it_hooks": "보라색 통일된 배경과 제품 패키지가 강하게 시선을 끌고, 캐비어 알과 투명 젤 질감이 고급스러운 인상을 줍니다. '+87%', '-62%' 같은 큰 임상 수치가 구매 이유를 한눈에 전달합니다.",
+   "pdp": {
+    "first_screen_hook": "보라색 패키지와 '#Dual-Action Rejuvenating Mask' 해시태그, 그리고 'Caviar Complex 600,000ppm' 원형 배지가 모델 컷과 함께 첫 화면에서 성분 함량을 부각합니다.",
+    "sections": [
+     {
+      "name": "제품 첫인상",
+      "role": "주목 유도",
+      "copy": "Biodance / Rejuvenating Caviar PDRN Real Deep Mask, 4 Sheets x 1.19 oz",
+      "share": 8
+     },
+     {
+      "name": "히어로 후킹",
+      "role": "핵심 혜택 제시",
+      "copy": "#Dual-Action Rejuvenating Mask / Caviar Complex 600,000ppm / no.1 Sheet Masks Online in the US",
+      "share": 10
+     },
+     {
+      "name": "신제품 콘셉트",
+      "role": "브랜드 차별점 제시",
+      "copy": "Biodance's Exclusive New Gel Mask / Revitalizes the skin and strengthens its barrier from within",
+      "share": 6
+     },
+     {
+      "name": "효능 요약",
+      "role": "기대 효과 정리",
+      "copy": "Benefits: Skin Renewal, Natural Skin Recovery, Skin Firming, Radiance",
+      "share": 8
+     },
+     {
+      "name": "핵심 성분 설명",
+      "role": "성분 근거",
+      "copy": "Caviar Water & Extract: 단백질·영양 공급 / PDRN & Salmon Egg Extract: 피부 회복과 재생 지원",
+      "share": 10
+     },
+     {
+      "name": "작용 원리",
+      "role": "해결책 제시",
+      "copy": "Caviar & PDRN Dual Action / Step 1 Surface Care with Caviar Extract, Step 2 Skin Support with PDRN / Boosts natural skin renewal 3.5x faster",
+      "share": 12
+     },
+     {
+      "name": "임상 결과",
+      "role": "객관적 근거",
+      "copy": "Clinically Proven: Hydration +87%, Visible Redness -62%, Moisture Retention +61%, Free Radicals Damage -21% (21명 아시안 여성 대상 임상, 전후 비교)",
+      "share": 14
+     },
+     {
+      "name": "사용감·제형",
+      "role": "사용 경험 설명",
+      "copy": "3-4 hours: Absorbed without watery residue on the skin's surface and turns transparent / 4 HOURS",
+      "share": 8
+     },
+     {
+      "name": "셀럽 추천",
+      "role": "신뢰 확보",
+      "copy": "I can't wait for you to experience this super glow for yourselves. XO Yuri Lee",
+      "share": 8
+     },
+     {
+      "name": "라인업 비교·구매 유도",
+      "role": "대안 제시와 선택 유도",
+      "copy": "Which mask is right for you? Bio Collagen / Rejuvenating Caviar PDRN / Hydro Cera-nol / Radiant Vita Niacinamide / Refreshing Sea Kelp",
+      "share": 16
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#EDE3F2",
+     "pct": 26
+    },
+    {
+     "hex": "#E0C7D3",
+     "pct": 23
+    },
+    {
+     "hex": "#94768F",
+     "pct": 20
+    },
+    {
+     "hex": "#F9F4EE",
+     "pct": 19
+    },
+    {
+     "hex": "#F3F2EE",
+     "pct": 12
+    }
+   ]
+  },
+  "page_title": "Biodance – Biodance | Unmask Your Own Glow",
+  "height_px": 8600,
+  "link_url": "https://biodance.com/products/rejuvenating-caviar-pdrn-real-deep-mask",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "63ea49a55c12",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.com/products/radiant-vita-niacinamide-real-deep-mask",
+  "image_src": "https://biodance.com/products/radiant-vita-niacinamide-real-deep-mask",
+  "collected_at": "2027-01-02",
+  "hash": "b6ccc9acbec2c1dc",
+  "image": "images/63ea49a55c12.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "Radiant Vita Niacinamide Real Deep Mask (래디언트 비타 나이아신아마이드 리얼 딥 마스크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "임상·인증",
+     "리뷰·랭킹",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "#Dark Spot Correcting Mask",
+    "sub": "Biodance's Brightening Gel Mask for Reducing Dullness & Unevenness",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "모델·라이프스타일컷",
+   "visual_focus": "혼합",
+   "layout": "첫 화면에 모델이 시트 마스크를 들어 올린 컷을 크게 배치하고, 좌상단에 노란색 해시태그 카피를 얹었으며, 우하단에 no.1 인증 배지를 둠. 이후 제품 패키지·성분 설명·임상 수치 순으로 세로 나열되는 구조.",
+   "tone": [
+    "맑고 화사함",
+    "부드러운 스킨케어",
+    "깔끔한 미니멀"
+   ],
+   "target": "칙칙함과 잡티·색소침착이 고민이며 자극 없이 화사한 피부 톤을 원하는 20~30대 여성",
+   "why_it_hooks": "노란색 패키지와 모델의 맑은 피부 컷이 화사한 톤을 직관적으로 전달하고, '#Dark Spot Correcting Mask'와 'no.1' 배지가 효능과 신뢰를 동시에 준다.",
+   "pdp": {
+    "first_screen_hook": "노란 패키지와 맑은 피부의 모델 컷에 '#Dark Spot Correcting Mask' 해시태그를 얹어 기미·잡티 케어 효능을 첫 화면에서 제시한다.",
+    "sections": [
+     {
+      "name": "히어로·제품 첫인상",
+      "role": "공감 후킹",
+      "copy": "#Dark Spot Correcting Mask / Biodance's Brightening Gel Mask for Reducing Dullness & Unevenness",
+      "share": 12
+     },
+     {
+      "name": "베네핏 요약",
+      "role": "해결책 제시",
+      "copy": "Benefits: Dark Spot Care, Even Skin Tone, Exfoliation, Radiance",
+      "share": 6
+     },
+     {
+      "name": "핵심 성분 설명",
+      "role": "근거",
+      "copy": "Niacinamide(과색소침착 개선), Pineapple Water(부드러운 각질 케어), Glutathione(잠재 색소 케어)",
+      "share": 12
+     },
+     {
+      "name": "흡수·사용감",
+      "role": "근거",
+      "copy": "3-4 hours, Absorbed without watery residue on the skin's surface and turns transparent",
+      "share": 8
+     },
+     {
+      "name": "임상 수치",
+      "role": "근거",
+      "copy": "Clinically Proven: Hyperpigmentation Reduction 13.71%, Skin Clarity improvement 105%, Surface & Inner Melasma Improvement 100%",
+      "share": 14
+     },
+     {
+      "name": "사용자 체감",
+      "role": "사회적 증거",
+      "copy": "100% agreed, Skin feels a radiant glow / Skin feels deeply hydrated",
+      "share": 8
+     },
+     {
+      "name": "추천 대상",
+      "role": "구매 결정",
+      "copy": "Recommended for: dull and uneven skin tone, clearer smoother texture, glowing complexion, gentle tone and dark spot care",
+      "share": 10
+     },
+     {
+      "name": "라인업 비교",
+      "role": "구매 결정",
+      "copy": "Which mask is right for you? Bio Collagen / Rejuvenating Caviar PDRN / Hydro Cera-nol / Radiant Vita Niacinamide / Refreshing Sea Kelp",
+      "share": 20
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": true,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F7F4EE",
+     "pct": 35
+    },
+    {
+     "hex": "#E4D097",
+     "pct": 30
+    },
+    {
+     "hex": "#F0EDDF",
+     "pct": 19
+    },
+    {
+     "hex": "#A58171",
+     "pct": 13
+    },
+    {
+     "hex": "#F7F6F1",
+     "pct": 4
+    }
+   ]
+  },
+  "page_title": "Radiant Vita Niacinamide Real Deep Mask – Biodance | Unmask Your Own Glow",
+  "height_px": 8600,
+  "link_url": "https://biodance.com/products/radiant-vita-niacinamide-real-deep-mask",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "2b2f420af992",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.com/products/biodance-hydro-ceranol-real-deep-mask",
+  "image_src": "https://biodance.com/products/biodance-hydro-ceranol-real-deep-mask",
+  "collected_at": "2027-01-02",
+  "hash": "f4a8ef7c5a8ef6fe",
+  "image": "images/2b2f420af992.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "Hydro Cera-nol Real Deep Mask (하이드로 세라놀 리얼 딥 마스크)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "임상·수치 기반 보습·진정 효과",
+    "secondary": [
+     "#Icing Mask 감각 어필",
+     "no.1 판매 랭킹",
+     "4시간 흡수·투명 발림 경험",
+     "루틴 제안(토너→세럼→마스크)"
+    ]
+   },
+   "copy": {
+    "main": "NEW LOOK, SAME DEEP HYDRATION",
+    "sub": "Biodance's Second Hydrogel Mask for irritated, sensitive skin / Clinically Proven: Skin Moisture increased by 951.31%, Skin Redness decreased by 121%, Skin Temperature decreased by 41.2°F",
+    "cta": "Perfect Routine for irritated skin / Which mask is right for you?"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 패키지와 모델을 함께 배치하고, 이후 섹션마다 제품 사진·하이드로겔 질감 클로즈업·임상 수치 박스·루틴 3단계 이미지를 세로로 교차 배치하는 구조.",
+   "tone": [
+    "청량",
+    "진정·신뢰",
+    "미니멀"
+   ],
+   "target": "건조하고 민감·자극받은 피부를 가진 20~40대 소비자로, 즉각적인 진정과 장벽 케어를 원하는 사람",
+   "why_it_hooks": "파란색 패키지와 투명한 하이드로겔 질감이 '시원함·촉촉함'을 시각적으로 즉시 전달하며, 951.31%·121% 같은 구체적 수치가 호기심과 신뢰를 동시에 끌어냅니다.",
+   "pdp": {
+    "first_screen_hook": "파란 패키지를 든 모델의 얼굴 위 'no.1' 랭킹 배지와 '#Icing Mask' 문구가 청량한 첫인상과 신뢰를 동시에 준다.",
+    "sections": [
+     {
+      "name": "첫 화면·제품 소개",
+      "role": "공감 후킹",
+      "copy": "NEW LOOK, SAME DEEP HYDRATION / #Icing Mask",
+      "share": 12
+     },
+     {
+      "name": "랭킹 및 하이드로겔 소개",
+      "role": "사회적 증거",
+      "copy": "no.1 Sheet Masks Online in the US / Biodance's Second Hydrogel Mask for irritated, sensitive skin",
+      "share": 12
+     },
+     {
+      "name": "흡수감·질감 증명",
+      "role": "근거",
+      "copy": "3-4 hours Absorbed without watery residue... turns transparent",
+      "share": 8
+     },
+     {
+      "name": "임상 수치",
+      "role": "근거",
+      "copy": "Clinically Proven: 951.31% / 121% / 41.2°F",
+      "share": 10
+     },
+     {
+      "name": "핵심 성분 설명",
+      "role": "해결책 제시",
+      "copy": "D-Panthenol / 5-Layer Ceramide / Oligo Hyaluronic Acid",
+      "share": 12
+     },
+     {
+      "name": "효과 요약",
+      "role": "구매 결정",
+      "copy": "100% agreed, 피부 온도 즉각 냉각 / 150시간 보습 지속 (24명 대상 자가평가)",
+      "share": 10
+     },
+     {
+      "name": "루틴 제안",
+      "role": "해결책 제시",
+      "copy": "Perfect Routine for irritated skin: STEP1 토너 / STEP2 세럼 / STEP3 마스크",
+      "share": 12
+     },
+     {
+      "name": "추천 대상",
+      "role": "공감 후킹",
+      "copy": "Recommended for... 진정·장벽 강화·딥 보습·빠른 진정을 원하는 피부",
+      "share": 10
+     },
+     {
+      "name": "라인업 비교",
+      "role": "행동 유도",
+      "copy": "Which mask is right for you? 5종 라인업 (Hydro Cera-nol: Hydration·Soothing)",
+      "share": 14
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": true,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": true
+    }
+   },
+   "palette": [
+    {
+     "hex": "#F7F4EE",
+     "pct": 34
+    },
+    {
+     "hex": "#FFFBEF",
+     "pct": 26
+    },
+    {
+     "hex": "#7B7B92",
+     "pct": 20
+    },
+    {
+     "hex": "#DDE2E6",
+     "pct": 16
+    },
+    {
+     "hex": "#FAF8F3",
+     "pct": 4
+    }
+   ]
+  },
+  "page_title": "Hydro Cera-nol Real Deep Mask – Biodance | Unmask Your Own Glow",
+  "height_px": 10320,
+  "link_url": "https://biodance.com/products/biodance-hydro-ceranol-real-deep-mask",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "fc61272f5b3b",
+  "brand": "바이오던스",
+  "channel": "상세페이지",
+  "source_name": "바이오던스 국내 공식몰",
+  "page_url": "https://biodance.com/products/biodance-collagen-gel-toner-pad-60ea-1",
+  "image_src": "https://biodance.com/products/biodance-collagen-gel-toner-pad-60ea-1",
+  "collected_at": "2027-01-02",
+  "hash": "f41c0c9ce266ccc4",
+  "image": "images/fc61272f5b3b.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "바이오던스",
+   "product": "콜라겐 젤 토너 패드 (Collagen Gel Toner Pads, 60매)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "자극 제로(Zero irritation)와 젤 텍스처 토너 패드라는 신제품 차별점",
+    "secondary": [
+     "모공 개선 임상 수치(-16.03% 평균 모공 크기 등)",
+     "피부 자극 지수 0.00 테스트",
+     "마찰 84.1% 감소",
+     "만족도 설문(100% 매끈함·탄탄함 체감)",
+     "아침·저녁 루틴 제안(콜라겐 리얼 딥 마스크 연계)"
+    ]
+   },
+   "copy": {
+    "main": "The First Ever Gel-Type Toner Pads",
+    "sub": "Unique Bouncy GEL Texture + Skin Irritation Index 0.00 Tested + Soft & Safe For Sensitive Skin",
+    "cta": "Recommended Routine / Pore care"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 제품 패키지를 크게 배치하고, 하단으로 내려갈수록 젤 텍스처 클로즈업, 자극 테스트 그래픽, 임상 수치, 사용법, 루틴 제안 순으로 정보 밀도를 높이는 세로 스크롤 구조. 전반적으로 핑크 톤 배경과 여백을 활용",
+   "tone": [
+    "맑고 부드러움",
+    "청결·순한 케어",
+    "임상 신뢰감"
+   ],
+   "target": "민감성 피부를 포함해 자극 없이 모공 케어와 탄력 관리를 원하는 20~40대 여성",
+   "why_it_hooks": "첫 화면의 투명한 핑크 젤 질감과 \"The First Ever Gel-Type Toner Pads\" 문구가 신선한 신제품 느낌을 주고, 'Zero irritation' 배지가 민감성 피부 사용자의 불안을 바로 해소해 관심을 끕니다.",
+   "pdp": {
+    "first_screen_hook": "투명한 핑크 젤이 출렁이는 클로즈업 위에 제품을 띄우고 'The First Ever Gel-Type Toner Pads'와 'Zero irritation' 배지로 신제품성과 무자극을 동시에 전달",
+    "sections": [
+     {
+      "name": "제품 첫인상",
+      "role": "제품 노출",
+      "copy": "Biodance / COLLAGEN GEL TONER PADS / 60 pads / NET WT. 4.93 oz. (140g)",
+      "share": 5
+     },
+     {
+      "name": "신제품 차별화 후킹",
+      "role": "공감 후킹",
+      "copy": "The First Ever Gel-Type Toner Pads",
+      "share": 8
+     },
+     {
+      "name": "텍스처·자극 안심",
+      "role": "해결책 제시",
+      "copy": "Unique Bouncy GEL Texture / Skin Irritation Index 0.00 Tested / Soft & Safe For Sensitive Skin",
+      "share": 7
+     },
+     {
+      "name": "무자극 근거",
+      "role": "근거",
+      "copy": "Zero Irritation / Friction Reduced by 84.1% Compared to our previous pads / 젤 에센스가 패드 원단 위에서 피부에 닿는 구조 비교 도식",
+      "share": 12
+     },
+     {
+      "name": "주요 효능 제안",
+      "role": "효능 제안",
+      "copy": "Benefits: Perfecting Pores / Improve Elasticity / Improve Uneven Skin Tone",
+      "share": 6
+     },
+     {
+      "name": "임상 수치",
+      "role": "근거",
+      "copy": "Clinically Proven: 평균 모공 크기 -16.03%, 모공 수 -15.52%, 총 모공 부피 -27.65%, 모공 충전 수준 +15.73% 등 / Tested by Human Skin Clinical Research Center (2024.7~8)",
+      "share": 14
+     },
+     {
+      "name": "사용자 만족도",
+      "role": "사회적 증거",
+      "copy": "100% agreed: Skin feels smoother and firmer, Makeup adheres seamlessly / 95.7% agreed: Skin feels noticeably more radiant, hydrated, Pores appear improved (23명 대상 자가 설문)",
+      "share": 10
+     },
+     {
+      "name": "사용 장면·특징 요약",
+      "role": "라이프스타일 연출",
+      "copy": "ZERO Irritation / Quick & Easy Intensive Care / For All Skin Type",
+      "share": 8
+     },
+     {
+      "name": "핵심 성분",
+      "role": "성분 설명",
+      "copy": "243Da Collagen Peptide (모공 최소화·탄력) / Galactomyces Ferment Filtrate (톤·결 개선) / Oligo Hyaluronic Acid (보습)",
+      "share": 10
+     },
+     {
+      "name": "사용법·주의",
+      "role": "사용 가이드",
+      "copy": "How to Use: 15–20분 후 패드가 하얗게 변하면 가볍게 닦아내기 / 20분 초과 사용 금지 / 자르지 말고 접어서 사용 권장",
+      "share": 7
+     },
+     {
+      "name": "루틴 제안",
+      "role": "행동 유도",
+      "copy": "Recommended Routine: 모닝 Collagen Gel Toner Pads (#Quick & Easy #Immediate Pore tightening) / 오버나이트 Bio Collagen Real Deep Mask (#Overnight Firming #Beauty Sleep Mask)",
+      "share": 8
+     },
+     {
+      "name": "추천 대상·구매 유도",
+      "role": "구매 결정",
+      "copy": "Recommended for: 자극 있는 패드가 불편할 때 / 바쁜 아침 빠른 정돈 / 매일 아침·저녁 모공 케어 / 메이크업 전 콜라겐 부스트",
+      "share": 1
+     }
+    ],
+    "proofs": {
+     "임상 시험": true,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#EDBABF",
+     "pct": 33
+    },
+    {
+     "hex": "#F9F4EE",
+     "pct": 28
+    },
+    {
+     "hex": "#F2D6DB",
+     "pct": 18
+    },
+    {
+     "hex": "#C78E92",
+     "pct": 16
+    },
+    {
+     "hex": "#F7F6F3",
+     "pct": 5
+    }
+   ]
+  },
+  "page_title": "Collagen Gel Toner Pads – Biodance | Unmask Your Own Glow",
+  "height_px": 10320,
+  "link_url": "https://biodance.com/products/biodance-collagen-gel-toner-pad-60ea-1",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "f6abf9f28ad1",
+  "brand": "웰라쥬",
+  "channel": "공식몰",
+  "source_name": "웰라쥬 국내 공식몰",
+  "page_url": "https://wellage.com/",
+  "image_src": "https://wellage.com/wp-content/uploads/logo-wellage-senior-living.png",
+  "collected_at": "2027-01-02",
+  "hash": "ce466ca0eb4b9515",
+  "image": "images/f6abf9f28ad1.jpg",
+  "analysis": null,
+  "alt": "Logo - WellAge Senior Living",
+  "link_url": "https://wellage.com/",
+  "slot": "팝업",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "761745967ce0",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/green-tea-moisturizing-skin-care-set-thumb-00-07.webp",
+  "collected_at": "2027-01-02",
+  "hash": "806d6d4c4f471700",
+  "image": "images/761745967ce0.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "그린티 수분 토너·로션·크림 라인 (200ml 토너, 200ml 로션, 60ml 크림, 20ml 미니 토너·로션 구성)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "제품 구성 자체를 보여주는 라인업 컷",
+    "secondary": []
+   },
+   "copy": {
+    "main": "",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "검은 배경 위에 토너·로션·크림과 미니 사이즈 제품을 계단식으로 배치하고, 대형 용기를 중심에 두어 라인 전체를 한눈에 보여줌",
+   "tone": [
+    "청량",
+    "자연친화",
+    "미니멀"
+   ],
+   "target": "그린티 수분 케어 라인을 처음 시도하거나 용량별 구성으로 토너·로션·크림을 함께 사고 싶은 20~30대 여성 소비자",
+   "why_it_hooks": "어두운 배경 위에 연두빛 민트 톤 용기가 또렷하게 떠올라 시선이 바로 제품으로 향합니다. 같은 디자인의 크기 다른 제품을 나란히 보여줘 라인업 구성을 직관적으로 전달합니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 54
+    },
+    {
+     "hex": "#CCD9C8",
+     "pct": 35
+    },
+    {
+     "hex": "#8A978A",
+     "pct": 8
+    },
+    {
+     "hex": "#010001",
+     "pct": 4
+    },
+    {
+     "hex": "#000001",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "(SET) 그린티 2종 세트 + 그린티 수분크림 60ml 이미지",
+  "link_url": "https://tonymoly.com/set/products/green-tea-moisturizing-skin-care-set.do?i_sProductcd=TM20251028000152319",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "2a92822fce76",
+  "brand": "토니모리",
+  "channel": "공식몰",
+  "source_name": "토니모리 국내 공식몰",
+  "page_url": "https://www.tonystreet.com/",
+  "image_src": "https://d384glw2wph2ce.cloudfront.net/pure-cotton-sheet-thumb-00-02.webp",
+  "collected_at": "2027-01-02",
+  "hash": "00030007333b3300",
+  "image": "images/2a92822fce76.jpg",
+  "analysis": {
+   "is_brand_ad": false,
+   "brand_detected": "토니모리",
+   "product": "토니모리 순면 화장솜 (Pure Cotton Sheet, 80매)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "신제품"
+    ]
+   },
+   "copy": {
+    "main": "토니모리 순면 화장솜",
+    "sub": "부드러운 느낌의 천연 코튼 100% 화장솜",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "제품",
+   "layout": "검은 배경 위 제품 패키지를 정면 중앙에 배치하고, 좌상단에 80PCS 수량 표기, 상단 중앙에 브랜드 로고를 둔 구성",
+   "tone": [
+    "깔끔",
+    "청결",
+    "미니멀"
+   ],
+   "target": "자극 없이 부드러운 화장솜으로 클렌징·토너 작업을 하려는 민감성 또는 일상 스킨케어 사용자",
+   "why_it_hooks": "파란색 면 패키지와 흰 바탕의 대비가 선명해 매대나 피드에서 바로 눈에 띕니다. 큼직한 80PCS 수량과 '순면 100%' 문구가 실용적인 구매 이유를 한눈에 전달합니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 71
+    },
+    {
+     "hex": "#E6E9F4",
+     "pct": 17
+    },
+    {
+     "hex": "#2C92C4",
+     "pct": 10
+    },
+    {
+     "hex": "#010001",
+     "pct": 2
+    },
+    {
+     "hex": "#000001",
+     "pct": 0
+    }
+   ]
+  },
+  "alt": "순면 화장솜 이미지",
+  "link_url": "https://tonymoly.com/products/pure-cotton-sheet.do?i_sProductcd=TM20230502000145512",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "ac8b88352b34",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/event/20261231/be2e5b74-b8d4-4437-a13a-570019d81616.webp",
+  "collected_at": "2027-01-02",
+  "hash": "03078c8e9a931aba",
+  "image": "images/ac8b88352b34.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "그린티 세라마이드 크림, 그린티 세라마이드 밀크, 디텍신 CICA 리페어 앰플, 그린티 PDRN 플럼프 & 퍼밍 크림 (라인업)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "신제품",
+     "성분·효능"
+    ]
+   },
+   "copy": {
+    "main": "1월 특가 ~50%",
+    "sub": "",
+    "cta": ""
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "좌측에 대형 할인 문구(1월 특가 ~50%)를 배치하고, 우측에 제품 4종을 계단식으로 모아 세웠으며, 'NEW' 뱃지를 제품 상단에 겹쳐 신제품을 부각했다.",
+   "tone": [
+    "생기발랄",
+    "청량",
+    "자연주의"
+   ],
+   "target": "할인 혜택에 민감하며 그린티 성분 기반 수분·장벽 케어 제품을 찾는 20~30대 여성 소비자",
+   "why_it_hooks": "노란색 배경과 초록 제품이 강한 보색 대비를 이뤄 시선을 즉시 끌고, 가장 큰 글자인 '~50%' 할인 숫자가 첫 시선을 가져갑니다. 여기에 NEW 뱃지와 미니 쇼핑카트 소품이 신제품과 구매 행위를 연상시켜 클릭 동기를 높입니다.",
+   "palette": [
+    {
+     "hex": "#EEB31A",
+     "pct": 41
+    },
+    {
+     "hex": "#273F1A",
+     "pct": 30
+    },
+    {
+     "hex": "#F8CD5C",
+     "pct": 10
+    },
+    {
+     "hex": "#D6A928",
+     "pct": 10
+    },
+    {
+     "hex": "#878226",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "이니슾 1월 특가모음👀  ~50%+증정 혜택",
+  "link_url": "https://www.innisfree.com/kr/ko/ca/event/107102",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "2eb30f3c05f4",
+  "brand": "이니스프리",
+  "channel": "공식몰",
+  "source_name": "이니스프리 국내 공식몰",
+  "page_url": "https://www.innisfree.com/kr/ko/",
+  "image_src": "https://inm-cdn.innisfree.com/origin-image/event/20261231/d7a83934-190e-4b10-964a-25c7f69fca3c.png",
+  "collected_at": "2027-01-02",
+  "hash": "012c272545478f2c",
+  "image": "images/2eb30f3c05f4.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "이니스프리",
+   "product": "첫구매 쿠폰 혜택 (제품 미노출)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "할인율 강조",
+    "secondary": [
+     "첫구매 혜택",
+     "최대 1만원 할인"
+    ]
+   },
+   "copy": {
+    "main": "최대 1만원 할인 첫구매 혜택",
+    "sub": "COUPON 20%",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "텍스트",
+   "layout": "좌측에 '최대 1만원 할인 첫구매 혜택' 카피를 배치하고, 우측에 그린 쿠폰 티켓 2장(20%)을 겹쳐 강조하며, 검은 리본 띠 장식으로 상단과 하단을 감쌈",
+   "tone": [
+    "선명함",
+    "혜택 강조",
+    "그린 브랜드 컬러"
+   ],
+   "target": "이니스프리 첫 구매를 고민 중인 온라인 쇼핑 고객",
+   "why_it_hooks": "검은 배경 위 밝은 그린 쿠폰과 큰 '20%' 숫자가 대비를 이뤄 즉각 눈에 띕니다. '최대 1만원 할인'이라는 구체적 금액이 첫 구매 혜택을 직관적으로 전달합니다.",
+   "palette": [
+    {
+     "hex": "#000000",
+     "pct": 48
+    },
+    {
+     "hex": "#159C6E",
+     "pct": 19
+    },
+    {
+     "hex": "#1D3B31",
+     "pct": 16
+    },
+    {
+     "hex": "#52AC8E",
+     "pct": 9
+    },
+    {
+     "hex": "#020000",
+     "pct": 9
+    }
+   ]
+  },
+  "alt": "공식몰 첫구매 혜택🎉  20%쿠폰+1천원딜!",
+  "link_url": "https://www.innisfree.com/kr/ko/ca/event/100001",
+  "slot": "중간 배너",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "d934c1d2bbe9",
+  "brand": "클리오",
+  "channel": "공식몰",
+  "source_name": "클럽클리오 국내 공식몰",
+  "page_url": "https://clubclio.co.kr/",
+  "image_src": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/958777779_18485256826184669_1923864174316263368_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=s0icDhaHb18Q7kNvwFGjwYq&_nc_oc=AdorLVenaBz3TBiyhkfAIIy9HKD9U0Gz1sh_-eVaAKX4FS0RlocFu-_PHw1XQ2RgwvE&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=d7vL1JMaDlXN3BJ_6vRJLA&_nc_ct=FQQlFBUKLDwVChUEAAAA&oh=00_AQbXRc1Z-WevESEiEmz_b4Ew2NizyXStFd7ymgsLwvH1kA&oe=6B3D3B3A",
+  "collected_at": "2027-01-02",
+  "hash": "1b5bea69e8d4d469",
+  "image": "images/d934c1d2bbe9.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "클리오",
+   "product": "행운템 뽑기 이벤트 (2027 신년 운세 카드)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "루틴 제안",
+    "secondary": [
+     "리뷰·랭킹",
+     "한정·마감"
+    ]
+   },
+   "copy": {
+    "main": "Pick Your Luck!",
+    "sub": "가장 끌리는 행운템을 골라보세요",
+    "cta": "운세 확인하기 >>"
+   },
+   "ad_format": "배너형",
+   "visual_focus": "혼합",
+   "layout": "상단에 2027 신년 카피를 크게 배치하고, 중앙에 5장의 동일한 타로풍 카드를 고르게 나열해 선택을 유도하며, 하단에 검정 둥근 CTA 버튼을 둠",
+   "tone": [
+    "신년 행운",
+    "몽환적",
+    "고급스러움"
+   ],
+   "target": "새해 운을 가볍게 즐기며 이벤트 참여와 제품 구매에 관심 있는 20~30대 여성 고객",
+   "why_it_hooks": "와인 레드 배경과 은백색 카드 디자인이 신년 분위기를 살리면서 동시에 고급스럽게 보입니다. 카드를 직접 고르는 게임형 구조라 호기심을 자극하고 클릭을 유도합니다.",
+   "palette": [
+    {
+     "hex": "#5B0F25",
+     "pct": 27
+    },
+    {
+     "hex": "#A3626F",
+     "pct": 23
+    },
+    {
+     "hex": "#7A2C3F",
+     "pct": 22
+    },
+    {
+     "hex": "#CE8D99",
+     "pct": 16
+    },
+    {
+     "hex": "#E4B7BF",
+     "pct": 11
+    }
+   ]
+  },
+  "alt": "",
+  "link_url": "https://www.instagram.com/p/DhorfJaIzx4/",
+  "slot": "인스타 연동",
+  "region": "국내",
+  "category": "화장품"
+ },
+ {
+  "id": "cc1a1f07f09c",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 미국 공식몰",
+  "page_url": "https://medicube.us/products/booster-pro-x2",
+  "image_src": "https://medicube.us/products/booster-pro-x2",
+  "collected_at": "2027-01-02",
+  "hash": "233315731972b4a4",
+  "image": "images/cc1a1f07f09c.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "Booster Pro X2 (메디큐브 부스터 프로 X2, 7-in-1 글래스 글로우 디바이스)",
+   "product_type": "디바이스",
+   "hooks": {
+    "primary": "전문의 추천 + Global No.1 랭킹(3M+ Sold)",
+    "secondary": [
+     "7가지 모드 올인원",
+     "임상 시험 결과 수치(피부 광채 28.3%, 보습 69.2%)",
+     "마스크 모드 흡수 강화",
+     "듀얼 헤드 기술"
+    ]
+   },
+   "copy": {
+    "main": "The Device Dermatologists Choose / Booster Pro X2",
+    "sub": "Seven Modes in One Device. All-in-one Skin Solution. / Glass-Like Glow. Smooth-Looking Skin / 7 IN 1 Total Skin Solutions",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "제품컷",
+   "visual_focus": "혼합",
+   "layout": "상단에 모델과 디바이스의 빛 효과를 크게 배치하고, 중단에 전문의 인용과 3인 의사 사진을 나열한 뒤, 하단에 랭킹 배지와 듀얼헤드 제품 컷으로 마무리하는 세로 긴 스크롤 구성",
+   "tone": [
+    "프리미엄",
+    "클리니컬(전문의 신뢰)",
+    "글로우 미용"
+   ],
+   "target": "집에서 피부 관리 기기로 흡수력과 결 개선, 광채 있는 피부를 원하는 20~40대 미국 뷰티 소비자",
+   "why_it_hooks": "붉은 LED 빛 효과와 글로우 피부 클로즈업이 첫 화면에서 기기의 작동감을 직관적으로 보여주고, 피부과 전문의 추천과 3M+ 판매 배지가 신뢰 신호를 동시에 제공해 스크롤을 멈추게 합니다.",
+   "pdp": {
+    "first_screen_hook": "붉은 LED 광선이 퍼지는 디바이스와 글로우 피부의 모델 클로즈업으로 기기 효과를 즉시 시각화하고 'The Device Dermatologists Choose'로 전문가 신뢰를 건넨다.",
+    "sections": [
+     {
+      "name": "히어로 비주얼",
+      "role": "공감 후킹",
+      "copy": "The Device Dermatologists Choose / Booster Pro X2 / Global No.1 / 3M+ Sold / Glass-Like Glow. Smooth-Looking Skin / Dual-Head Tech 7 Modes · 6 Intensity Levels",
+      "share": 12
+     },
+     {
+      "name": "전문의 추천",
+      "role": "사회적 증거",
+      "copy": "Seven Modes in One Device. All-in-one Skin Solution. — DR. GREENEY 인용 / 3인 피부과 전문의(Dr. Danny Guo, Dr. Greeney, Dr. Wallace Nozile)",
+      "share": 10
+     },
+     {
+      "name": "7 in 1 모드 소개",
+      "role": "해결책 제시",
+      "copy": "7 IN 1 Total Skin Solutions / Care for Real Result / 2X Upgraded Care Experience: Booster X2(Absorption Boosting), MC X2(Texture Refining), Derma Shot X2(Facial Massage Care), Air Shot X2(Skin Prep Care)",
+      "share": 14
+     },
+     {
+      "name": "마스크 모드 신규 기능",
+      "role": "기능 설명",
+      "copy": "NEW MASK MODE / Better Mask Absorption / More Hydration with Less Waste** (임상 시험 각주 포함)",
+      "share": 10
+     },
+     {
+      "name": "결 개선·흡수 효과",
+      "role": "비포애프터",
+      "copy": "SMOOTHER-LOOKING SKIN TEXTURE & BETTER ABSORPTION / Before · After 사진",
+      "share": 8
+     },
+     {
+      "name": "듀얼 모드 소개",
+      "role": "기능 설명",
+      "copy": "NEW DUAL MODE / Absorption & Facial Massage Care / Better Multi Care: Two Modes in Less Time / Absorption Boost Routine (MC X2 + Booster X2 등 조합)",
+      "share": 12
+     },
+     {
+      "name": "임상 결과 수치",
+      "role": "근거",
+      "copy": "Clinically Tested for Smoother-Looking Texture / 28.3%* Skin Radiance / 69.2%* Skincare Hydration / 임상 각주(Global Institute of Dermatological Sciences, 21명)",
+      "share": 10
+     },
+     {
+      "name": "사용 가이드",
+      "role": "구매 결정 보조",
+      "copy": "Button Guide: 1. MODE / INTENSITY 2. LANGUAGE (버튼 조작 안내)",
+      "share": 6
+     },
+     {
+      "name": "루틴 제안 및 구성품",
+      "role": "행동 유도",
+      "copy": "BOOST YOUR ROUTINE: Pair with Booster Pro or Mini Booster Plus / Elevate Your Daily Skincare Ritual / Smooth-Looking Texture Care / The Perfect Neck Skincare Pair (PDRN Pink Vita Cream 연계)",
+      "share": 10
+     },
+     {
+      "name": "충전 및 구성품",
+      "role": "구매 결정",
+      "copy": "HOW TO CHARGE: USB Type-C, DC 5V, max 2A / Device x1, User Manual x1, Charging Cable x1 / 컬러 라인업(핑크·화이트) 및 모드별 LED 색상",
+      "share": 8
+     }
+    ]
+   },
+   "palette": [
+    {
+     "hex": "#170F13",
+     "pct": 30
+    },
+    {
+     "hex": "#784B41",
+     "pct": 20
+    },
+    {
+     "hex": "#FFFFFF",
+     "pct": 20
+    },
+    {
+     "hex": "#C4B7B0",
+     "pct": 18
+    },
+    {
+     "hex": "#F8F0EB",
+     "pct": 11
+    }
+   ]
+  },
+  "page_title": "medicube Booster Pro X2 | 7-in-1 Glass Glow Device | Dual & Mask Mode",
+  "height_px": 12900,
+  "link_url": "https://medicube.us/products/booster-pro-x2",
+  "region": "미국",
+  "category": "화장품"
+ },
+ {
+  "id": "852a0fc7991a",
+  "brand": "메디큐브",
+  "channel": "상세페이지",
+  "source_name": "메디큐브 미국 공식몰",
+  "page_url": "https://medicube.us/products/pdrn-pink-peptide-toner-1",
+  "image_src": "https://medicube.us/products/pdrn-pink-peptide-toner-1",
+  "collected_at": "2027-01-02",
+  "hash": "87cfd6b8611d8ccc",
+  "image": "images/852a0fc7991a.jpg",
+  "analysis": {
+   "is_brand_ad": true,
+   "brand_detected": "메디큐브",
+   "product": "메디큐브 PDRN 핑크 시카 수딩 토너 (250ml)",
+   "product_type": "화장품",
+   "hooks": {
+    "primary": "성분·효능",
+    "secondary": [
+     "리뷰·랭킹",
+     "루틴 제안"
+    ]
+   },
+   "copy": {
+    "main": "Dedicated to real results",
+    "sub": "PDRN(Sodium DNA) · Cica | Sodium Hyaluronate · Soothing and glowing · Calming and moisturization",
+    "cta": "<UNKNOWN>"
+   },
+   "ad_format": "리뷰·후기형",
+   "visual_focus": "제품",
+   "layout": "제품 박스와 병을 손에 든 실사용 컷이 연속 배치되고, 하단에 성분 라벨(PDRN, Cica)을 작게 노출하는 구성",
+   "tone": [
+    "클린·신뢰",
+    "진정·수딩",
+    "일상 리얼"
+   ],
+   "target": "붉어짐·자극과 칙칙한 피부톤이 고민인 20~30대 여성 중 순한 토너로 루틴을 정리하려는 소비자",
+   "why_it_hooks": "핑크빛 토너 병과 흰색 미니멀 박스가 화면에서 색 대비를 만들어 시선을 끕니다. 실사용자 손에 든 사진이 광고 느낌보다 믿음을 줘 구매 의향을 높입니다.",
+   "pdp": {
+    "first_screen_hook": "흰 박스 위 'Dedicated to real results' 문구와 PDRN·5 Types Peptide 성분 라벨이 핑크 포인트 라인과 함께 첫 화면에서 제품 정체성을 전달합니다.",
+    "sections": [
+     {
+      "name": "제품 박스 첫인상",
+      "role": "공감 후킹",
+      "copy": "Dedicated to real results / PDRN PINK PEPTIDE TONER / ROSE PDRN(Sodium DNA) Soothing and glowing / 5 Types Peptide Complex Smoothing uneven skin texture",
+      "share": 10
+     },
+     {
+      "name": "핑크 병 실사용",
+      "role": "제품 신뢰",
+      "copy": "medicube PDRN PINK PEPTIDE TONER 250ml / 8.45 fl. oz.",
+      "share": 10
+     },
+     {
+      "name": "PDRN 핑크 시카 제품 소개",
+      "role": "해결책 제시",
+      "copy": "PDRN(Sodium DNA) / Cica | Sodium Hyaluronate",
+      "share": 15
+     },
+     {
+      "name": "욕실 실사용 컷",
+      "role": "라이프스타일 연출",
+      "copy": "PDRN PINK CICA SOOTHING TONER 250 ml / 8.45 fl. oz. (욕실 배경)",
+      "share": 15
+     },
+     {
+      "name": "텍스처·컬러 클로즈업",
+      "role": "근거 제시",
+      "copy": "제형 색감과 병 속 기포 이미지 중심 (텍스트 최소)",
+      "share": 15
+     },
+     {
+      "name": "박스 + 제품 결합",
+      "role": "구매 결정",
+      "copy": "PDRN(Sodium DNA) Soothing and glowing / Cica | Sodium Hyaluronate Calming and moisturization",
+      "share": 15
+     },
+     {
+      "name": "최종 제품 컷",
+      "role": "행동 유도",
+      "copy": "PDRN PINK CICA SOOTHING TONER (텍스트 최소, 제품 중심 컷)",
+      "share": 20
+     }
+    ],
+    "proofs": {
+     "임상 시험": false,
+     "성분 설명": true,
+     "비포애프터": false,
+     "리뷰 캡처": false,
+     "수상·랭킹": false,
+     "전문가 추천": false,
+     "인증 마크": false,
+     "모델·셀럽": false
+    }
+   },
+   "palette": [
+    {
+     "hex": "#966F62",
+     "pct": 24
+    },
+    {
+     "hex": "#51362F",
+     "pct": 23
+    },
+    {
+     "hex": "#BAAE9F",
+     "pct": 22
+    },
+    {
+     "hex": "#C7C4B9",
+     "pct": 21
+    },
+    {
+     "hex": "#E0D6CA",
+     "pct": 10
+    }
+   ]
+  },
+  "page_title": "medicube PDRN CICA Soothing Toner | Uneven Skin Tone & Soothing Care",
+  "height_px": 8029,
+  "link_url": "https://medicube.us/products/pdrn-pink-peptide-toner-1",
+  "region": "미국",
+  "category": "화장품"
+ },
+ {
   "id": "2a3cfa8a224a",
   "brand": "토리든",
   "channel": "상세페이지",
@@ -166819,7 +169045,8 @@
   "link_url": "https://torriden.com/goods/goods_view.php?goodsNo=2285&mtn=2%5E%7C%5EBest+Products%5E%7C%5En",
   "slot": "메인 배너",
   "region": "국내",
-  "category": "화장품"
+  "category": "화장품",
+  "linked_pdp": "b67bc2de1530"
  },
  {
   "id": "cf6cf282bff4",
